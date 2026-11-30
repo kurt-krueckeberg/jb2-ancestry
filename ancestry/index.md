@@ -58,13 +58,13 @@ registers contain neither an index nor a table of contents.
 
 ## Their Family Relationship
 
-We know that Johann Heinrich Krückeberg, who immigrated to Adams CO Indiana
-in 1849, was related to Carl Friedrich Krückeberg, who arrived there the
-next year, because he tell us so. While there are many clues to their
-familial relationship in the records of the Petzen church registers, we can quote Carl
-Friedrich Krückeberg himself on this topic. When he petitioned the
-Schaumburg-Lippe Rentkammer (fiscal chamber), on September 11, 1850,
-requesting to [sell his holding at no. 18 Berenbusch](xref:nla/146/carl-fried-supplication-to-sell), he wrote:
+We know that Johann Heinrich Krückeberg, who immigrated to Adams CO Indiana in 1849, was
+related to Carl Friedrich Krückeberg, who arrived there the next year, because he tell us so.
+While there are many other clues to their familial relationship in the records of the Petzen
+church registers, we can quote Carl Friedrich Krückeberg himself on this topic. When he
+petitioned the Schaumburg-Lippe Rentkammer (fiscal chamber), on September 11, 1850, requesting
+to [sell his holding at no. 18 Berenbusch](xref:nla/146/carl-fried-supplication-to-sell), he
+wrote:
 
 > As I intend to emigrate to America with my entire family, **where several
 > relatives of mine already reside** and are doing quite well, I have sold my
