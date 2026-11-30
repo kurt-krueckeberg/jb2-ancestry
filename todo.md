@@ -1,8 +1,10 @@
 # Plan
 
-Change the conversion logic in `~/adoc-to-myst/adoc2jb1` to convert AsciiDoc tables with
-cells that span rows or columns to flat-tables rather than raw html
-tables.
+## Improve the text of laws/laws.md
+
+This page discusses Meirrecht and Anerbenrecht, Leibzücjter, etc.
+Rationalize its content with explanation of Meierrecht and Anerbenrecht in the nla project
+in the folder `background-staette-kolonat-kolon.md`
 
 ## Moving the `~/antora-genealogy/m/persons` files to `~/anc`
 
