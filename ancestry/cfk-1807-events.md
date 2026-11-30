@@ -242,7 +242,7 @@ Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg
   - Evesen
   - 
   - 
-  - Mrs. Kruckeberg and
+  - Mrs. Kruckeberg and\
     Weyland from Berenbusch
   - Father: Einlieger
   - [1803 Christine Philippine Krückeberg Birth](xref:genealogy/petzen/pet-b-1803c)
@@ -256,11 +256,9 @@ Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg
   - 14
   - tailor
   - Father’s status: Einlieger
-  - 1st son, 2nd child
-    
-    Father is **Einlieger**
-    
-    Mother from # 11 Evesen
+  - + 1st son, 2nd child
+    + Father is **Einlieger**
+    + Mother from # 11 Evesen
   - [1807 Carl Friedrich Krückeberg Baptism](xref:genealogy/petzen/pet-b-1807a)
 * - Ba
   - 24 May 1807
@@ -271,13 +269,12 @@ Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg
   - Berenbusch
   - 14
   - tailor
-  -                     Hans Heinrich Wilharm, n. 11 Evesen
-                      
-                      
-                        Johann Heinrich Deerberg, n. [6] Evesen
-                      
-                      
-                        Jobst Heinrich Krückeberg, Bärenbusch
+  - + Hans Heinrich Wilharm,\
+      n. 11 Evesen
+    + Johann Heinrich Deerberg,\
+      n. [6] Evesen
+    + Jobst Heinrich Krückeberg,\
+      Bärenbusch
   - Father is **Einlieger**
     
     Mother from # 11 Evesen
@@ -303,10 +300,10 @@ Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg
   - Berenbusch
   - 18
   - 
-  -                     Marie Dorothee Deerberg, n. 6 Evesen
-                      
-                      
-                        Caroline Charolitte Sieckmeier, n. 4 in Evesen.
+  - + Marie Dorothee Deerberg,\
+      n. 6 Evesen
+    + Caroline Charolitte Sieckmeier,\
+      n. 4 in Evesen.
   - [Nachträge exists for her and her father](#nachtraege)
   - [1812 Carloline Dorothee Krückeberg Baptism](xref:genealogy/petzen/pet-b-1812a)
 * - C
