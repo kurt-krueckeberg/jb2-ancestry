@@ -21,31 +21,34 @@ the information is given in its opening sentence:
 church register). The parish village of **Petzen** is identified at the
 bottom of the document:
 
-> The foregoing statements are hereby certified as conforming to the local
-> church registers and are issued to the emigrants with best wishes for
-> God’s blessing, under pastoral authority.
->
-> **Petzen**, 23 September 1850.\
-> The parish being vacant,\
-> the acting pastor.
->
-> Principality of Schaumburg-Lippe.
->
-> L. Schwerdtmann of Bergkirchen.
->
-> **Original German:**
->
-> Die Übereinstimmung vorstehender Angaben mit den hiesigen
-> Kirchenbuechern bescheinigt den Auswanderern unter Anwuenschung
-> des goettlichen Segens—sub fide pastorali
->
-> **Petzen** d. 23sten September 1850\
-> Pede vacanti\
-> der vikarirende Prediger
->
-> Fürstentum Schaumburg Lippe.
->
-> L. Schwerdtmann von Bergkirchen.
+:::{admonition} Certification of the Petzen pastor, 1850
+:icon: false
+The foregoing statements are hereby certified as conforming to the local
+church registers and are issued to the emigrants with best wishes for
+God’s blessing, under pastoral authority.
+
+Petzen, 23 September 1850.\
+The parish being vacant,\
+the acting pastor.
+
+Principality of Schaumburg-Lippe.
+
+L. Schwerdtmann of Bergkirchen.
+
+**Original German:**
+
+Die Übereinstimmung vorstehender Angaben mit den hiesigen
+Kirchenbuechern bescheinigt den Auswanderern unter Anwuenschung
+des goettlichen Segens—sub fide pastorali
+
+Petzen d. 23sten September 1850\
+Pede vacanti\
+der vikarirende Prediger
+
+Fürstentum Schaumburg Lippe.
+
+L. Schwerdtmann von Bergkirchen.
+:::
 
 Both documents are strictly religous profiles composed soley from the
 contents of the Petzen church register records involving the family
