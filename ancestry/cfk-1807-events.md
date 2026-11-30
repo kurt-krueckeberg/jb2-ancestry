@@ -1,3 +1,9 @@
+---
+site:
+  hide_toc: true
+  hide_outline: true
+---
+
 # Carl Friedrich Krückeberg (b. 1807) Family Events
 
 ## Event Table for Family of Carl Friedrich Krückeberg (1807-185?)
@@ -28,6 +34,7 @@ This event table is based exclusively on the information found in the
 
 ```{list-table} Derived Record Event Table for Carl Friedrich Krückeberg Family
 :header-rows: 1
+:class: col-page
 
 * - Event
   - Event Date
@@ -206,6 +213,7 @@ Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg
 
 ```{list-table} Petzen Parish Records Event Table for Carl Friedrich Krückeberg Family
 :header-rows: 1
+:class: col-page
 
 * - Event Type
   - Event Date

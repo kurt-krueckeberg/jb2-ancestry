@@ -127,6 +127,27 @@ project:
             military/funeral-sermons-for-3-killed-at-the-battle-of-leuthen-petzen.md
         - file: military/battle-of-leuthen.md
 site:
+  nav:
+    - title: Krückeberg Ancestry
+      children:
+        - title: Overview
+          url: /ancestry
+        - title: Event Tables
+          url: /ancestry/event-tables
+        - title: 'Branch I: Carl Friedrich'
+          url: /ancestry/cfk-branch
+        - title: 'Branch II: Johann Heinrich'
+          url: /ancestry/jhk-branch
+        - title: Merging the Two Lines
+          url: /ancestry/merging-the-two-lines
+    - title: Case Studies
+      children:
+        - title: Johann Heinrich Identity Problem
+          url: /ancestry-studies/johann-heinrich-krueckeberg-identity-problem
+        - title: Soldier Weiland
+          url: /ancestry-studies/soldier-weiland
+    - title: Federal Land Records
+      url: /federal-land-records
   options:
     folders: true
     style: _static/overrides.css
