@@ -65,16 +65,12 @@ This event table is based exclusively on the information found in the
   - Evesen
   - 11
   - tailor
-  -                     Hans Heinrich Wilharm,
-    #11 Evesen
-                      
-                      
-                        Johann Heinrich Deerberg,
-    #6 Evensen,
-                      
-                      
-                        Jobst Heinrich Krückeberg,
-    Beerenbusch.
+  - + Hans Heinrich Wilharm,\
+      #11 Evesen
+    + Johann Heinrich Deerberg,\
+      #6 Evensen,
+    + Jobst Heinrich Krückeberg,\
+      Beerenbusch.
   - 
 * - B
   - 2 Jan. 1811
@@ -96,12 +92,10 @@ This event table is based exclusively on the information found in the
   - Evesen
   - #20
   - 
-  -                     Dorothea Deerberg,
-    #6 Evesen
-                      
-                      
-                        Katharine Leonore Kuhlmann,
-    #3 Evensen.
+  - + Dorothea Deerberg,\
+      #6 Evesen
+    + Katharine Leonore Kuhlmann,\
+      #3 Evensen.
   - 
 * - M
   - 16 Nov 1834
