@@ -1,4 +1,13 @@
+---
+site:
+  hide_toc: true
+  hide_outline: true
+---
+
 # Carl Friedrich Gottlieb Krückeberg (1879-1838) Family Events
+
+:::{div}
+:class: col-page wide-page
 
 To make sense of these recorded church events, it's necessary to understand the
 significance of certain terms found in the records.
@@ -17,6 +26,7 @@ Petzen Parish Records Event Table for Carl Friedrich Krückeberg Family
 
 ```{flat-table}
 :header-rows: 1
+:class: wide-table
 
 * - Event
   - Event Date
@@ -217,4 +227,4 @@ link to the prior generation, the proof of who his parent’s are.
   - Death
   - "Died 14 Dec. 1869"
 ```
-
+:::

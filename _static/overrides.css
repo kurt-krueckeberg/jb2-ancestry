@@ -137,8 +137,7 @@ img.image-override,
     margin-left: -250px;
   }
 }
-/* remove right-hand pane, too
-.bd-sidebar-secondary {
-  display: none;
-}
-*/
+
+/* On wide pages, keep everything at normal width except tables marked wide-table */
+.wide-page > * { max-width: 70ch; }
+.wide-page > :is(.wide-table, :has(.wide-table)) { max-width: none; }
