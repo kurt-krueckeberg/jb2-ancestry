@@ -27,20 +27,24 @@ bottom of the document:
 >
 > **Petzen**, 23 September 1850.\
 > The parish being vacant,\
-> the acting pastor.\
-> Principality of Schaumburg-Lippe.\
+> the acting pastor.
+>
+> Principality of Schaumburg-Lippe.
+>
 > L. Schwerdtmann of Bergkirchen.
 >
 > **Original German:**
 >
 > Die Übereinstimmung vorstehender Angaben mit den hiesigen
-> Kirchenbüchern bescheinigt den Auswanderern unter Anwünschung
-> des göttlichen Segens — sub fide pastorali
+> Kirchenbuechern bescheinigt den Auswanderern unter Anwuenschung
+> des goettlichen Segens—sub fide pastorali
 >
 > **Petzen** d. 23sten September 1850\
 > Pede vacanti\
-> der vikarirende Prediger\
-> Fürstentum Schaumburg Lippe.\
+> der vikarirende Prediger
+>
+> Fürstentum Schaumburg Lippe.
+>
 > L. Schwerdtmann von Bergkirchen.
 
 Both documents are strictly religous profiles composed soley from the
