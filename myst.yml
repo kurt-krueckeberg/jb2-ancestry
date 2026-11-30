@@ -20,9 +20,9 @@ project:
       id: book-pdf
   toc:
     - file: index.md
-    - title: Krückeberg Ancestry
+    - file: ancestry/index.md
+      title: Krückeberg Ancestry
       children:
-        - file: ancestry/index.md
         - file: ancestry/event-tables.md
         - file: ancestry/cfk-branch.md
           title: 'Branch I: Carl Friedrich Krückeberg (b. 1807) Pedigree'
