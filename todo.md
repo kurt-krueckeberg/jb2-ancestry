@@ -6,6 +6,11 @@ This page discusses Meirrecht and Anerbenrecht, Leibzücjter, etc.
 Rationalize its content with explanation of Meierrecht and Anerbenrecht in the nla project
 in the folder `background-staette-kolonat-kolon.md`
 
+This page should perhpas become part of a bakcground page, `background.md`.
+
+Also the information at `laws/landownership-resources-overview/` should be examined for
+any information of relevance or leads of relevance, and then incorposted.
+
 ## Moving the `~/antora-genealogy/m/persons` files to `~/anc`
 
 Get rid of compile errors. Simplify the structure.
