@@ -208,7 +208,7 @@ Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg
 
 ### Event Table
 
-```{list-table} Petzen Parish Records Event Table for Carl Friedrich Krückeberg Family
+```{flat-table} Petzen Parish Records Event Table for Carl Friedrich Krückeberg Family
 :header-rows: 1
 :class: wide-table
 
@@ -352,7 +352,7 @@ further births to this couples were found recorded, we have the entire family.
 
 ## Nachträge Table
 
-```{list-table} Nachträge table for [event-table-petzen-cfg-krueckeberg-family](#event-table-petzen-cfg-krueckeberg-family)
+```{flat-table} Nachträge table for [event-table-petzen-cfg-krueckeberg-family](#event-table-petzen-cfg-krueckeberg-family)
 :header-rows: 1
 
 * - Name of Subject

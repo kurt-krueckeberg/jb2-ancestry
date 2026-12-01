@@ -201,7 +201,7 @@ father’s baptism dates allows us to immediately locate his birth record and de
 where they lived—​not to mention other details his baptism record might have. It provides the connecting
 link to the prior generation, the proof of who his parent’s are.
 
-```{list-table} Nachträge table for [event-table-petzen-cfg-krueckeberg-family](#event-table-petzen-cfg-krueckeberg-family)
+```{flat-table} Nachträge table for [event-table-petzen-cfg-krueckeberg-family](#event-table-petzen-cfg-krueckeberg-family)
 :header-rows: 1
 
 * - Name of Subject
