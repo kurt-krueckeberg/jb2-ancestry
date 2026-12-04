@@ -23,9 +23,7 @@ bottom of the document, which is shown below:
 
 :::{admonition} Certification of the Petzen pastor, 1850
 :icon: false
-The foregoing statements are hereby certified as conforming to the local
-church registers and are issued to the emigrants with best wishes for
-God’s blessing, under pastoral authority.
+The accuracy of the above information, as verified against the local church records, is hereby certified to the emigrants with the invocation of God’s blessing, upon my pastoral word of honor.
 
 Petzen, 23 September 1850.\
 The parish being vacant,\
