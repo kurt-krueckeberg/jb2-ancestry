@@ -1,4 +1,4 @@
-# Research Strategy
+# Correlating Events
 
 ## ✅ Event and Nachträge Tables
 
