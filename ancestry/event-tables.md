@@ -49,7 +49,7 @@ The **Event Table** lets us:
 
 These are the columns the event tables will contain:
 
-- Event Type (B, C, M, D)
+- Event Type (B, Ba, C, M, D)
 - Event Date (exact or circa)
 - Name of subject
 - Father (as written; normalized in parentheses)
