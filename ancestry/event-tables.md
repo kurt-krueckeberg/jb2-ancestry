@@ -7,7 +7,7 @@ Schaumburg-Lippe, Johann Heinrich Krückeberg (1806-1879) and Carl Friedrich Kr�
 1807), **event tables** synthesizes the Petzen parish records involving their family of origin.
 
 Furthermore, some church register entires have addenda (Nachträge) that were later added and
-written in a smaller hand that provide the dates of earlier or later church ceremonies involving
+written in a smaller hand that provide the dates of other church ceremonies involving
 the person.
  
 By confirming the individual’s identity in earlier and later church records, the effort of
