@@ -19,7 +19,7 @@ Petzen pastor L. Schwerdtmann from Bergkirchen.  The original source for
 the information is given in its opening sentence:
 "Laut Angabe des hiesigen Kirchenbuchs…​" (according to the local
 church register). The parish village of **Petzen** is identified at the
-bottom of the document:
+bottom of the document, which is shown below:
 
 :::{admonition} Certification of the Petzen pastor, 1850
 :icon: false
