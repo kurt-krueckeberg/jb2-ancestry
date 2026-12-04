@@ -1,4 +1,4 @@
-# Correlating Events
+# Correlating Church Events
 
 ## ✅ Event and Nachträge Tables
 
