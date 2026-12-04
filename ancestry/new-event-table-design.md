@@ -8,7 +8,7 @@ residence, house number, occupation, status, parents, or sponsors reflect
 what is stated in the specific record for that event only, and
 are not harmonized across records.
 
-The table intentionally combines Kirchenbuch entries with administrative
+A new table would would intentionally combines Kirchenbuch entries with administrative
 records (e.g., Rentkammer and Vormundschaft files) in strict chronological
 order to allow the reconstruction of life occurances, status changes, and
 legal processes over time. Assertions made by the subject (e.g., in

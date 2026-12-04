@@ -16,7 +16,7 @@ This event table is based exclusively on the information found in the
 
 ### Event Codes
 
-```{list-table}
+```{flat-table}
 :header-rows: 1
 
 * - Event
@@ -35,7 +35,7 @@ This event table is based exclusively on the information found in the
 
 ### Family Record of Immigrant Event Table for Carl Friedrich Krückeberg Family
 
-```{list-table} "Family Record of Immigrant" Event Table for Carl Friedrich Krückeberg Family
+```{flat-table} "Family Record of Immigrant" Event Table for Carl Friedrich Krückeberg Family
 :header-rows: 1
 :class: wide-table
 
