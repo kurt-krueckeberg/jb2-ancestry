@@ -38,14 +38,14 @@ This event table is based exclusively on the information found in the
 ```{flat-table} "Family Record of Immigrant" Event Table for Carl Friedrich Krückeberg Family
 :header-rows: 1
 :class: wide-table
+:widths: 3 6 15 13 12 5 3 5 19 19
 
 * - Event
   - Event Date
   - Name of Subject
   - Father
   - Mother
-  - Residence/Village
-    (Ba/C only)
+  - Place
   - No.
   - Occupation
   - Sponsors
@@ -206,13 +206,14 @@ Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg
 ```{flat-table} Petzen Parish Records Event Table for Carl Friedrich Krückeberg Family
 :header-rows: 1
 :class: wide-table
+:widths: 3 6 13 14 11 5 3 5 18 14 8
 
 * - Event Type
   - Event Date
   - Name of Subject
   - Father
   - Mother
-  - Residence / Village
+  - Place
   - No.
   - Occupation
   - Sponsors
@@ -250,8 +251,9 @@ Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg
   - Berenbusch
   - 14
   - tailor
-  - Father’s status: Einlieger
-  - + 1st son, 2nd child
+  - 
+  - + Father’s status: Einlieger
+    + 1st son, 2nd child
     + Father is **Einlieger**
     + Mother from # 11 Evesen
   - [1807 Carl Friedrich Krückeberg Baptism](xref:genealogy/petzen/pet-b-1807a)
@@ -280,8 +282,10 @@ Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg
   - Berenbusch
   - 18
   - 
+  - 
   - 3rd child, 2nd daughter
-  - [Nachträge exists for her and her father](#nachtraege)
+
+    [Nachträge exists for her and her father](#nachtraege)
   - [1812 Carloline Dorothee Krückeberg Baptism](xref:genealogy/petzen/pet-b-1812a)
 * - Ba
   - 6 Dec. 1812

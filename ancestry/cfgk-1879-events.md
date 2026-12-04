@@ -27,13 +27,14 @@ Petzen Parish Records Event Table for Carl Friedrich Krückeberg Family
 ```{flat-table}
 :header-rows: 1
 :class: wide-table
+:widths: 3 6 12 13 9 9 3 5 15 18 7
 
 * - Event
   - Event Date
   - Name of Subject
   - Father
   - Mother
-  - Residence (Bap./Conf.)
+  - Place
   - No.
   - Occupation
   - Sponsors
@@ -45,7 +46,10 @@ Petzen Parish Records Event Table for Carl Friedrich Krückeberg Family
   - Carl Friedrich Gottlieb Krüceberg & Philippine Eleonore Werkmeister
   - not given
   - not given
-  - {cspan}`1` Groom: No. 10 Berenbusch Bride: no. 11 Evesen
+  - Groom: Berenbusch\
+    Bride: Evesen
+  - 10\
+    11
   - not given
   -
   - **Note:** The groom’s residence is his residence at the time of marraige, not necessarily were the couple will live.
