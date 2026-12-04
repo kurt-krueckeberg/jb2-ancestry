@@ -45,7 +45,7 @@ The **Event Table** lets us:
 - ✅ document all claims with proper citations
 - ✅ build **a defensible lineage** meeting BCG standards
 
-## ✅ What Columns the Event Table Should Contain
+## ✅ What Columns the Event Table Contain
 
 These are the columns the event tables will contain:
 
@@ -88,8 +88,9 @@ For Death / Burial events:
 The table is chronologically ordered by **Event Date**. The following one or two-letter codes
 are used for each type of event:
 
-```{list-table}
+```{flat-table}
 :header-rows: 1
+:widths: 1 2
 
 * - Event
   - Code
