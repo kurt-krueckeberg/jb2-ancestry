@@ -49,7 +49,7 @@ The **Event Table** lets us:
 
 These are the columns the event tables will contain:
 
-- Event Type Code
+- Event Type Code:
   ```{flat-table} 
   :header-rows: 1
   :widths: 1 2
