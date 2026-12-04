@@ -23,7 +23,7 @@ died 10/26/1870
 ```
 
 Since these Nachträge (addenda) reference earlier and later church record entries of the same individual,
-they eliminate the time consuming research of manually locating these other records. Furthermore, by
+they eliminate the time consuming research of manually locating these records. Furthermore, by
 confirming an individual’s identity in earlier and later church
 records, the mental effort of separately confirming the individual’s common identity across these
 records is also eliminated.
@@ -31,7 +31,7 @@ records is also eliminated.
 ## ✅ What the Event Table Is
 
 The **Event Table** is a structured list of **all genealogically relevant
-events** found in the Petzen Lutheran church records, including:
+church events** found in the Petzen Lutheran church records, including:
 
 - **Births**
 - **Baptisms**
