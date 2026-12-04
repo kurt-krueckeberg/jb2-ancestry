@@ -8,7 +8,7 @@ Schaumburg-Lippe, Johann Heinrich Krückeberg (1806-1879) and Carl Friedrich Kr�
 
 Furthermore, some church register entires have addenda (Nachträge) that were later added and
 written in a smaller hand that provide the dates of other church ceremonies involving
-the person.
+the same person. 
  
 By confirming the individual’s identity in earlier and later church records, the effort of
 confirming the individual’s identity across these records is also eliminated.
