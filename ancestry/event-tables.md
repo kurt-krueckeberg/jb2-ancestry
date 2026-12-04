@@ -51,22 +51,19 @@ The **Event Table lets us:
 
 These are the columns the event tables will contain:
 
-```{code-block} text
-
-| Event Type (B, C, M, D)
-| Event Date (exact or circa)
-| Name of subject
-| Father (as written; normalized in parentheses)
-| Mother (as written; normalized in parentheses)
-| Residence / village
+- Event Type (B, C, M, D)
+- Event Date (exact or circa)
+- Name of subject
+- Father (as written; normalized in parentheses)
+- Mother (as written; normalized in parentheses)
+- Residence / village
   (Baptism & Confirmation only)
   (as written)
-| House number (when available)
-| Occupation (if present)
-| Sponsors / witnesses (as written)
-| Notes (abbreviations, ambiguity, ditto marks)
-| Record Page
-```
+- House number (when available)
+- Occupation (if present)
+- Sponsors / witnesses (as written)
+- Notes (abbreviations, ambiguity, ditto marks)
+- Record Page
 
 ### Usage Notes (for reference, not part of the table)
 
