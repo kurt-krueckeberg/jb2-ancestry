@@ -1,36 +1,21 @@
 # Correlating Church Events
 
-## ✅ Event and Nachträge Tables
+## ✅ Creating Event and Nachträge Tables
 
-To help identify and document the ancestry of the two Krückeberg immigrants from Schaumburg-Lippe,
-Johann Heinrich Krückeberg (1806-1879) and Carl Friedrich Krückeberg (born 1807), the **event table** below
-synthesizes the Petzen parish records involving each generation of a Krückeberg family.
+To help identify and document the ancestry of the two Krückeberg families who emigrated from
+Schaumburg-Lippe, Johann Heinrich Krückeberg (1806-1879) and Carl Friedrich Krückeberg (born
+1807), **event tables** synthesizes the Petzen parish records involving their family of origin.
 
-Furthermore, some church register entires have very helpful **Nachträge** (addenda) that provide the
-dates of earlier or later church ceremonies involving the person. The [1812 Philippine Caroline Christine Krückeberg Marriage](xref:genealogy/petzen/pet-m-1812b),
-for example, contains the date of her baptism, her future 2nd marriage and the date of her death:
-
-Addenda to marriage record of [1812 Philippine Caroline Christine Krückeberg Marriage](xref:genealogy/petzen/pet-m-1812b)
-
-```{code-block} text
-
-geb. 1.2.92; 2. Cop. 11.5.34
-gest. 26.10.70
-
-Translation:
-born 2/1/1792; 2nd marriage 5/11/1834
-died 10/26/1870
-```
-
-Since these Nachträge (addenda) reference earlier and later church record entries of the same individual,
-they eliminate the time consuming research of manually locating these records. Furthermore, by
-confirming an individual’s identity in earlier and later church
-records, the mental effort of separately confirming the individual’s common identity across these
-records is also eliminated.
+Furthermore, some church register entires have addenda (Nachträge) that were later added and
+written in a smaller hand that provide the dates of earlier or later church ceremonies involving
+the person.
+ 
+By confirming the individual’s identity in earlier and later church records, the effort of
+confirming the individual’s identity across these records is also eliminated.
 
 ## ✅ What the Event Table Is
 
-The **Event Table** is a structured list of **all genealogically relevant
+The **Event Table** is a list of **all genealogically relevant
 church events** found in the Petzen Lutheran church records, including:
 
 - **Births**
@@ -87,7 +72,7 @@ These are the columns the event tables will contain:
 
 Residence information in a church record is most meaningful for Births/Baptisms and Confirmations but
 not for marriages or deaths. Infants who are baptized and adolescents who are confirmed reside with
-their family. In the case of marriages, the "residence" give for the bride or groom is their residence
+their family. In the case of marriages, the "residence" given for the bride or groom is their residence
 at the time of marriage not necessarily their future residence (although the groom’s residence often is
 the couple’s future residence). In the case of death/burial, a residence is not alwaysy given but rather
 a "place of death". Therefore, "Residence / Village" and "No." are populated only for:
@@ -105,8 +90,8 @@ For Death / Burial events:
 - Place and time of death and burial are recorded in Notes
 - Residence / Village and No. columns remain blank unless the record explicitly states residence
 
-The table is chronologically ordered by **Event Date**. The following one or two-letter codes are used for each type of
-event:
+The table is chronologically ordered by **Event Date**. The following one or two-letter codes
+are used for each type of event:
 
 ```{list-table}
 :header-rows: 1
