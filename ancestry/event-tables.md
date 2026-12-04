@@ -49,24 +49,23 @@ The **Event Table** lets us:
 
 These are the columns the event tables will contain:
 
-- Event Type (B, Ba, C, M, D)
+- Event Type (B, Ba, C, M, D)\
+  ```{flat-table}
+  :header-rows: 1
+  :widths: 1 2
   
-   ```{flat-table}
-   :header-rows: 1
-   :widths: 1 2
-   
-   * - Event
-     - Code
-   * - **Birth**
-     - **B**
-   * - **Baptism**
-     - **Ba**
-   * - **Confirmation**
-     - **C**
-   * - **Marriage**
-     - **M**
-   * - **Death / Burial**
-     - **D**
+  * - Event
+    - Code
+  * - **Birth**
+    - **B**
+  * - **Baptism**
+    - **Ba**
+  * - **Confirmation**
+    - **C**
+  * - **Marriage**
+    - **M**
+  * - **Death / Burial**
+    - **D**
   ```
 - Event Date (exact or circa)
 - Name of subject
