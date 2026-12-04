@@ -50,6 +50,24 @@ The **Event Table** lets us:
 These are the columns the event tables will contain:
 
 - Event Type (B, Ba, C, M, D)
+  
+   ```{flat-table}
+   :header-rows: 1
+   :widths: 1 2
+   
+   * - Event
+     - Code
+   * - **Birth**
+     - **B**
+   * - **Baptism**
+     - **Ba**
+   * - **Confirmation**
+     - **C**
+   * - **Marriage**
+     - **M**
+   * - **Death / Burial**
+     - **D**
+  ```
 - Event Date (exact or circa)
 - Name of subject
 - Father (as written; normalized in parentheses)
@@ -85,23 +103,4 @@ For Death / Burial events:
 - Place and time of death and burial are recorded in Notes
 - Residence / Village and No. columns remain blank unless the record explicitly states residence
 
-The table is chronologically ordered by **Event Date**. The following one or two-letter codes
-are used for each type of event:
-
-```{flat-table}
-:header-rows: 1
-:widths: 1 2
-
-* - Event
-  - Code
-* - **Birth**
-  - **B**
-* - **Baptism**
-  - **Ba**
-* - **Confirmation**
-  - **C**
-* - **Marriage**
-  - **M**
-* - **Death / Burial**
-  - **D**
-```
+The table is chronologically ordered by **Event Date**. 
