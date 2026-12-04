@@ -6,12 +6,10 @@ To help identify and document the ancestry of the two Krückeberg families who e
 Schaumburg-Lippe, Johann Heinrich Krückeberg (1806-1879) and Carl Friedrich Krückeberg (born
 1807), **event tables** synthesizes the Petzen parish records involving their family of origin.
 
-Furthermore, some church register entires have addenda (Nachträge) that were later added and
-written in a smaller hand that provide the dates of other church ceremonies involving
-the same person. 
- 
-By confirming the individual’s identity in earlier and later church records, the effort of
-confirming the individual’s identity across these records is also eliminated.
+Furthermore, some church register entires have marginal addenda (Nachträge) that were later
+added and written in a smaller hand that provide the dates of other church ceremonies involving
+the same person. They confirm the individual’s identity in the earlier and later church
+records they mention.
 
 ## ✅ What the Event Table Is
 
@@ -106,24 +104,3 @@ are used for each type of event:
 * - **Death / Burial**
   - **D**
 ```
-
-## ✅ Nachträge Tables
-
-### What is Nachträge?
-
-Nachträge are later marginal addenda added to entries in German church registers that record additional
-life events such as a person’s confirmation, marriage, death, or migration.
-
-They link multiple church records to the same individual and confirm their identity over their lifetime.
-
-### Why the Nachträge is Important
-
-Nachträge are critical identity evidence because they confirm, say, that the child baptized in a specific record
-is the same person who later:
-
-- married on a particular date,
-- died in a particular year,
-- or underwent another recorded ceremony.
-
-Because these marginal notes link multiple life events to the same individual, they prevent mistaken identity—especially
-in villages where names repeat across families.
