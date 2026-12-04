@@ -141,3 +141,13 @@ img.image-override,
 /* On wide pages, keep everything at normal width except tables marked wide-table */
 .wide-page > * { max-width: 70ch; }
 .wide-page > :is(.wide-table, :has(.wide-table)) { max-width: none; }
+
+/* Event-table pages (div with class "wide-page"): use nearly the full screen
+   width. col-page stops short of the screen edges; screen-inset runs to within
+   half a rem of each edge, so both the text and the tables move left and the
+   tables can extend further right. Only affects pages that use wide-page. */
+.wide-page.col-page {
+  grid-column: screen-inset;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
