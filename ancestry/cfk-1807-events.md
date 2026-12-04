@@ -68,12 +68,9 @@ This event table is based exclusively on the information found in the
   - Evesen
   - 11
   - tailor
-  - + Hans Heinrich Wilharm,\
-      #11 Evesen
-    + Johann Heinrich Deerberg,\
-      #6 Evensen,
-    + Jobst Heinrich Krückeberg,\
-      Beerenbusch.
+  - + Hans Heinrich Wilharm, #11 Evesen
+    + Johann Heinrich Deerberg, #6 Evensen,
+    + Jobst Heinrich Krückeberg, Beerenbusch.
   - 
 * - B
   - 2 Jan. 1811
@@ -95,10 +92,8 @@ This event table is based exclusively on the information found in the
   - Evesen
   - #20
   - 
-  - + Dorothea Deerberg,\
-      #6 Evesen
-    + Katharine Leonore Kuhlmann,\
-      #3 Evensen.
+  - + Dorothea Deerberg, #6 Evesen
+    + Katharine Leonore Kuhlmann, #3 Evensen.
   - 
 * - M
   - 16 Nov 1834
@@ -269,12 +264,9 @@ Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg
   - Berenbusch
   - 14
   - tailor
-  - + Hans Heinrich Wilharm,\
-      n. 11 Evesen
-    + Johann Heinrich Deerberg,\
-      n. [6] Evesen
-    + Jobst Heinrich Krückeberg,\
-      Bärenbusch
+  - + Hans Heinrich Wilharm, n. 11 Evesen
+    + Johann Heinrich Deerberg, n. [6] Evesen
+    + Jobst Heinrich Krückeberg, Bärenbusch
   - Father is **Einlieger**
     
     Mother from # 11 Evesen
@@ -300,10 +292,8 @@ Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg
   - Berenbusch
   - 18
   - 
-  - + Marie Dorothee Deerberg,\
-      n. 6 Evesen
-    + Caroline Charolitte Sieckmeier,\
-      n. 4 in Evesen.
+  - + Marie Dorothee Deerberg, n. 6 Evesen
+    + Caroline Charolitte Sieckmeier, n. 4 in Evesen.
   - [Nachträge exists for her and her father](#nachtraege)
   - [1812 Carloline Dorothee Krückeberg Baptism](xref:genealogy/petzen/pet-b-1812a)
 * - C
