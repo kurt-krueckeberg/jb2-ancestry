@@ -21,28 +21,41 @@ project:
   toc:
     - file: index.md
     - file: ancestry/index.md
-      title: Krückeberg Ancestry
+      title: 'Krückeberg Ancestry (Work in Progress)'
       children:
         - file: ancestry/event-tables.md
+          title: 'The Method: Event Tables and Nachträge Tables'
         - file: ancestry/cfk-branch.md
-          title: 'Branch I: Carl Friedrich Krückeberg (b. 1807) Pedigree'
+          title: 'Analysis I: Carl Friedrich Krückeberg (b. 1807)'
           children:
             - file: ancestry/cfk-1807-events.md
+              title: 'Event Table: Carl Friedrich (b. 1807)'
             - file: ancestry/cfgk-1879-events.md
+              title: 'Event Table: Carl Friedrich Gottlieb (d. 1838)'
         - file: ancestry/jhk-branch.md
-          title: 'Branch II: Johann Heinrich Krückeberg (1806-1879) Pedigree'
+          title: 'Analysis II: Johann Heinrich Krückeberg (b. 1806)'
           children:
             - file: ancestry/jhk-1806-events.md
+              title: 'Event Table: Johann Heinrich (1806–1879)'
             - file: ancestry/jobst-hk-1765-events.md
+              title: 'Event Table: Jobst Heinrich (1765–1822)'
             - file: ancestry/jhk-1767-events.md
+              title: 'Event Table: Johann Heinrich (1767–1805)'
         - file: ancestry/merging-the-two-lines.md
+          title: 'Open Question: How Are the Two Families Related?'
           children:
             - file: ancestry/no-10-berenbusch-residents.md
+              title: 'Every Record for No. 10 Berenbusch'
             - file: ancestry/two-jobsts.md
+              title: 'Hypothesis A: Two Jobst Heinrichs by 1808'
             - file: ancestry/one-jobst.md
+              title: 'Hypothesis B: Only One Jobst Heinrich'
             - file: ancestry/one-or-two-jobst-heinrichs.md
+              title: 'Weighing A vs. B'
             - file: ancestry/who-is-the-father-of-jobst-heinrich.md
+              title: "Who Was Jobst Heinrich's Father?"
             - file: ancestry/jhk-1744-events.md
+              title: 'Event Table: Johann Heinrich (1744–1822)'
         - file: ancestry/proof-arg-philippine-eleonore-werkmeister.md
     - title: Case Studies
       children:
@@ -132,13 +145,13 @@ site:
       children:
         - title: Overview
           url: /ancestry
-        - title: Event Tables
+        - title: 'The Method'
           url: /ancestry/event-tables
-        - title: 'Branch I: Carl Friedrich'
+        - title: 'Analysis I: Carl Friedrich'
           url: /ancestry/cfk-branch
-        - title: 'Branch II: Johann Heinrich'
+        - title: 'Analysis II: Johann Heinrich'
           url: /ancestry/jhk-branch
-        - title: Merging the Two Lines
+        - title: 'Open Question'
           url: /ancestry/merging-the-two-lines
     - title: Case Studies
       children:
