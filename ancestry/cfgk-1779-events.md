@@ -4,7 +4,7 @@ site:
   hide_outline: true
 ---
 
-# Carl Friedrich Gottlieb Krückeberg (1879-1838) Family Events
+# Carl Friedrich Gottlieb Krückeberg (1779-1838) Family Events
 
 :::{div}
 :class: col-page wide-page
