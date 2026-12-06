@@ -1,5 +1,16 @@
 # Plan
 
+## Fix the Nachträge Tables
+
+Double check the content of the Nachträge tables for accuracy in these files in the ancestry/ folder:
+
+- jhk-1744-events.md
+- cfk-1807-events.md
+- jobst-hk-1765-events.md
+- jhk-1806-events.md
+- cfgk-1779-events.md
+- jhk-1767-events.md
+
 ## Improve the text of laws/laws.md
 
 This page discusses Meirrecht and Anerbenrecht, Leibzücjter, etc.
