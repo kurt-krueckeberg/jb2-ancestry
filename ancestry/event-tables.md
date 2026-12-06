@@ -7,8 +7,8 @@ Schaumburg-Lippe, Johann Heinrich Krückeberg (1806-1879) and Carl Friedrich Kr�
 1807), **event tables** synthesizes the Petzen parish records involving their family of origin.
 
 Furthermore, some church register entires have marginal addenda (Nachträge) that were later
-added and written in a smaller hand that provide the dates of other church ceremonies involving
-the same person. They confirm the individual’s identity in the earlier and later church
+added, written in a smaller hand, that provide dates of other church ceremonies involving
+the same person. They thus confirm the individual’s identity in the earlier and later church
 records they mention.
 
 ## ✅ What the Event Table Is
