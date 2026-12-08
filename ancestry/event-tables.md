@@ -75,7 +75,7 @@ These are the columns the event tables will contain:
   (Baptism & Confirmation only)
   (as written)
 - House number (when available)
-- Occupation (if present)
+- Work (if present)
 - Sponsors / witnesses (as written)
 - Notes (abbreviations, ambiguity, ditto marks)
 - Record Page

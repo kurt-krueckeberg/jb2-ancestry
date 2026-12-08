@@ -179,7 +179,7 @@ A Nachtrag written around 1790–1810 often adds:
 These additions can retroactively identify the father of a child
 baptized in 1735–1750.
 
-### **3. Occupation added later**
+### **3. Occupation/Work added later**
 
 If the pastor begins documenting occupations more consistently in the
 1760s–1780s, he sometimes goes back to older entries and adds:

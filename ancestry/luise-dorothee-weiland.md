@@ -21,7 +21,7 @@ information.
   - Mother
   - Residence / Village
   - No.
-  - Occupation
+  - Work
   - Sponsors
   - Note
   - Record Page(s)
@@ -335,7 +335,7 @@ information.
   - Mother
   - Residence / Village
   - No.
-  - Occupation
+  - Work
   - Sponsors
   - Note
   - Record Page(s)

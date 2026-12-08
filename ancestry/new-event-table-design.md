@@ -39,7 +39,7 @@ This is an example of a case file row in the table:
   - Mother
   - Residence / Village
   - House Number
-  - Occupation
+  - Work 
   - Sponsors
   - Notes
   - Record Page

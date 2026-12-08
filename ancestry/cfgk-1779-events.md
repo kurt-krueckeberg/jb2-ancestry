@@ -36,7 +36,7 @@ Petzen Parish Records Event Table for Carl Friedrich Krückeberg Family
   - Mother
   - Place
   - No.
-  - Occupation
+  - Work
   - Sponsors
   - Notes
   - Record Page(s)

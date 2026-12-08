@@ -14,7 +14,7 @@ number of #10 in Berenbusch, as well as his father’s occupation.
 
 * - Father
   - Mother
-  - Occupation
+  - Work
   - Residence
   - John Heinrich’s birth order
   - Sponsors
@@ -137,7 +137,7 @@ sponsor. She is still alive! Who would this be?
   - Mother
   - Residence / Village
   - House Number
-  - Occupation
+  - Work
   - Sponsors
   - Notes
   - Record Page
@@ -355,7 +355,7 @@ sponsor. She is still alive! Who would this be?
   - 
   - age 58
     
-    Occupation: Schusteramtsmeister
+    Work: Schusteramtsmeister
   - [1822 Jobst Heinrich Krückeberg Death](xref:genealogy/petzen/pet-d-1822b)
 ```
 
