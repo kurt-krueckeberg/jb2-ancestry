@@ -141,7 +141,7 @@ Events based on Petzen Church Records
   - Mother
   - Residence / Village
   - House Number
-  - Occupation
+  - Work
   - Sponsors
   - Notes
   - Record Page
@@ -311,7 +311,7 @@ Events based on Petzen Church Records
 
     **Husband’s Status:** Einlieger at # 13 Bärenbusch.
 
-    **Husband’s former Occupation:** Hofmeisters auf dem Reinen- Neelhof
+    **Husband’s former Job:** Hofmeisters auf dem Reinen- Neelhof
 
     **Survivors:** Husband and a daughter
 

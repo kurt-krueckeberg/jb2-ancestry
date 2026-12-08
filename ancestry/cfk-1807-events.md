@@ -47,7 +47,7 @@ This event table is based exclusively on the information found in the
   - Mother
   - Place
   - No.
-  - Occupation
+  - Work
   - Sponsors
   - Notes
 * - B
@@ -215,7 +215,7 @@ Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg
   - Mother
   - Place
   - No.
-  - Occupation
+  - Work
   - Sponsors
   - Notes
   - Record Page(s)

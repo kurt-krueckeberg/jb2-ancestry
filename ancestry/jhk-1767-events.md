@@ -54,7 +54,7 @@ Events based on Petzen Church Records
   - Mother
   - Residence / Village
   - House Number
-  - Occupation
+  - Work
   - Sponsors
   - Notes
   - Record Page

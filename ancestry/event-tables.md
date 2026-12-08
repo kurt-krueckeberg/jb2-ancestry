@@ -29,7 +29,7 @@ And it contains information concerning the:
 - **Parents (when given)**
 - **Residence indicators**
 - **House numbers (when they begin appearing)**
-- **Occupations (when given)**
+- **Work (when given)**
 - **Status of the Head of Household (when given)**
 - **Baptism Sponsor relationships**
 - **Notes to capture important details**

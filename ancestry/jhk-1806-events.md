@@ -40,7 +40,7 @@ Johann Heinrich Krückeberg.
   - Mother
   - Residence / Village
   - House Number
-  - Occupation
+  - Work
   - Sponsors / Witnesses
   - Notes
 * - B
