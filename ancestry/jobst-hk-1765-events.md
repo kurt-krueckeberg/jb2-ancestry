@@ -176,7 +176,7 @@ sponsor. She is still alive! Who would this be?
   -                     the old Krückeberg being a grandmother.
                       
                       
-                        the wife of Fahlsing of the shepards from Evensen
+                        the wife of Fahlsing of the shepards from Evesen
   - We are not told if they are tenants.
   - [1792 Philippine Caroline Christine Kruckeberg Baptism](xref:genealogy/petzen/pet-b-1792a)
 * - B
