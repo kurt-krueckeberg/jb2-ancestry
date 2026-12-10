@@ -238,7 +238,8 @@ is dated 23 September 1850. The information it contains is shown below.
 Reviewing the Petzen records from the early part of the 18th century into the early part of the 19th century, we find that
 there are not many Krückeberg records because there were not that many Krückeberg families in the Petzen parish.
 This greatly aids finding the prior generation to Johann Heinrich and Carl Friedrich Krückeberg. However, it
-doesn’t eliminate the requirement of examining every page of the church register, which is unindexed.
+doesn’t eliminate the requirement of examining every page of the church register, which is unindexed and
+has no table of contents.
 
 We can immediately look for those Krückebergs that lived at the same address, had the same parents, whose father
 has the same occupation and the same status (Stand in German), had the network of sponsors, etc.
