@@ -1,15 +1,12 @@
 # Plan
 
+## Combine the files under "Analysis II"
 
-## Duplication?
+Combine the files under "Analysis II" like I combined the files under "Analysis I".
 
-There is an event table in cfk-1807-events.md for Carl Friedrich Gottlieb Krückeberg, but isnät
-there another event table for him in cfgk-1779-events.md?
+## Clean up the navigation menu
 
-```{important}
-Maybe it makes most snes to combine both cfk-1807-events.md and cfgk-1779-events.md into one
-long page with two main event pages?
-```
+
 
 ## Fix the Nachträge Tables
 
