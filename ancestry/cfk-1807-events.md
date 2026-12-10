@@ -20,7 +20,7 @@ Each family keeps its own table, so that the pattern within one household (house
 occupation, sponsors) stays visible. **This is work in progress:** the tables assemble evidence for the
 hypothesis that Carl Friedrich Gottlieb was the father of Carl Friedrich (b. 1807); they do not yet prove it.
 
-## Event Codes
+### Event Codes
 
 ```{flat-table}
 :header-rows: 1
@@ -40,7 +40,7 @@ hypothesis that Carl Friedrich Gottlieb was the father of Carl Friedrich (b. 180
 ```
 
 (cfk-family-record-table)=
-## 1. Carl Friedrich Krückeberg (b. 1807): Family Record of the Emigrant
+## 1. Event Table for Family of Carl Friedrich Krückeberg (1807-185?)
 
 This event table is based exclusively on the information found in the
 [Family Record of the Emigrant Carl Friedrich Krückeberg](xref:genealogy/derived-church-records/fs-cfk).
@@ -223,7 +223,7 @@ is dated 23 September 1850. The information it contains is shown below.
 {sup}`*` — The **Bleeken** surname for Phlippine Leonore is in error. See
 [Proof Argument: The Identity of Philippine Eleonore, Wife of Carl Friedrich Gottlieb Krückeberg](proof-arg-philippine-eleonore-werkmeister.md).
 
-## 2. Carl Friedrich Gottlieb Krückeberg (1779–1838): Petzen Parish Records
+## 2. Petzen Records Event Table for the Carl Friedrich Gottlieb Krückeberg Family (1779–1838)
 
 (cfgk-frequency)=
 ### Frequency of Krückebergs in the Petzen Records
