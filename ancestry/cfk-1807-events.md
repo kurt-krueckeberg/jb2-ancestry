@@ -120,7 +120,7 @@ This event table is based exclusively on the information found in the
   - Carl Heinrich Wilhelm Krückeberg
   - Carl Friedrich Krückeberg
   - Luise Dorothea née Weiland
-  - 
+  - Petzen 
   - 
   - 
   - 
@@ -130,7 +130,7 @@ This event table is based exclusively on the information found in the
   - Carl Heinrich Wilhelm Krückeberg
   - Carl Friedrich Krückeberg
   - Luise Dorothea née Weiland
-  - 
+  - Petzen 
   - 
   - 
   - 
@@ -140,7 +140,7 @@ This event table is based exclusively on the information found in the
   - Caroline Philippine Krückeberg
   - Carl Friedrich Krückeberg
   - Luise Dorothea née Weiland
-  - 
+  - Petzen 
   - 
   - 
   - 
@@ -150,7 +150,7 @@ This event table is based exclusively on the information found in the
   - Caroline Philippine Krückeberg
   - Carl Friedrich Krückeberg
   - Luise Dorothea née Weiland
-  - 
+  - Petzen 
   - 
   - 
   - 
@@ -160,7 +160,7 @@ This event table is based exclusively on the information found in the
   - Caroline Philippine Sophie Krückeberg
   - Carl Friedrich Krückeberg
   - Luise Dorothea née Weiland
-  - 
+  - Petzen 
   - 
   - 
   - 
@@ -170,7 +170,7 @@ This event table is based exclusively on the information found in the
   - Caroline Philippine Sophie Krückeberg
   - Carl Friedrich Krückeberg
   - Luise Dorothea née Weiland
-  - 
+  - Petzen 
   - 
   - 
   - 
@@ -180,7 +180,7 @@ This event table is based exclusively on the information found in the
   - Wilhelmine Christine Krückeberg
   - Carl Friedrich Krückeberg
   - Luise Dorothea née Weiland
-  - 
+  - Petzen 
   - 
   - 
   - 
@@ -190,7 +190,7 @@ This event table is based exclusively on the information found in the
   - Wilhelmine Christine Krückeberg
   - Carl Friedrich Krückeberg
   - Luise Dorothea née Weiland
-  - 
+  - Petzen 
   - 
   - 
   - 
@@ -200,7 +200,7 @@ This event table is based exclusively on the information found in the
   - Friederich Wilhelm Krückeberg
   - Carl Friedrich Krückeberg
   - Luise Dorothea née Weiland
-  - 
+  - Petzen 
   - 
   - 
   - 
@@ -210,7 +210,7 @@ This event table is based exclusively on the information found in the
   - Friederich Wilhelm Krückeberg
   - Carl Friedrich Krückeberg
   - Luise Dorothea née Weiland
-  - 
+  - Petzen 
   - 
   - 
   - 
@@ -220,7 +220,7 @@ This event table is based exclusively on the information found in the
   - Carl Heinrich Wilhelm Krückeberg
   - Carl Friedrich Krückeberg
   - Luise Dorothea née Weiland
-  - 
+  - Petzen 
   - 
   - 
   - 
@@ -230,7 +230,7 @@ This event table is based exclusively on the information found in the
   - Ernst Heinrich Krückeberg
   - Carl Friedrich Krückeberg
   - Luise Dorothea née Weiland
-  - 
+  - Petzen 
   - 
   - 
   - 
@@ -240,7 +240,7 @@ This event table is based exclusively on the information found in the
   - Ernst Heinrich Krückeberg
   - Carl Friedrich Krückeberg
   - Luise Dorothea née Weiland
-  - 
+  - Petzen 
   - 
   - 
   - 
