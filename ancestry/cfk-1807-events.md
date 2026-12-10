@@ -242,7 +242,7 @@ doesn’t eliminate the requirement of examining every page of the church regist
 has no table of contents.
 
 We can immediately look for those Krückebergs that lived at the same address, had the same parents, whose father
-has the same occupation and the same status (Stand in German), had the network of sponsors, etc.
+has the same occupation and the same status (Stand in German), had common baptism sponsors, etc.
 We can use the same technique to find the prior generation.
 
 Especially helpful in confirming the individual in different records is the Nachträge (addenda) that is sometime
@@ -368,19 +368,21 @@ Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg
 
 ### Comments
 
-The event table shows that for each of the three children born to Carl Friedrich Gottlieb Krückeberg and Philippine
-Leonore Werkmeister (or to Philippine Leonore Bleeke as her name is recorded baptism records of her 2nd and 3rd
-children, a contradication that will be explained later), we find:
+The event table shows that for each of the three children born to Carl Friedrich Gottlieb
+Krückeberg and Philippine Leonore Werkmeister (or to Philippine Leonore Bleeke as her name is
+recorded baptism records of her 2nd and 3rd children, a contradication that will be explained
+later), we find:
 
 - the village of **Berenbush** is the same.
 - the father’s status as Einlieger is the same in the first two baptism records
 - the father’s occupation of tailor is the same in the 2nd and 3rd baptism records.
 
-Since the baptism records for Carl Friedrich and Caroline Dorothee Krückeberg give their birth order and their
-birth order among the sons or daughters, we know that between 1803, when their first child was born, and 1812,
-whhen their was 1812, no other children were born. While I have examined every single Petzen birth-baptism record
-between 1803 and 1813, this birth-order fact provides a double check that guarantees no other births to this couple
-were inadvertently overlooked. Furthermoe, since all baptism records after 1812 were carefully examined and no
+Since the baptism records for Carl Friedrich and Caroline Dorothee Krückeberg give their birth
+order and their birth order among the sons or daughters, we know that between 1803, when their
+first child was born, and 1812, whhen their was 1812, no other children were born. While I have
+examined every single Petzen birth-baptism record between 1803 and 1813, this birth-order fact
+provides a double check that guarantees no other births to this couple were inadvertently
+overlooked. Furthermore, since all baptism records after 1812 were carefully examined and no
 further births to this couples were found recorded, we have the entire family.
 
 ## Nachträge Table
