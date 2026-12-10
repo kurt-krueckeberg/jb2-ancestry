@@ -1,5 +1,11 @@
 # Plan
 
+
+## Duplication?
+
+There is an event table in cfk-1807-events.md for Carl Friedrich Gottlieb Krückeberg, but isnät
+there another event table for him in cfgk-1779-events.md?
+
 ## Fix the Nachträge Tables
 
 Double check the content of the Nachträge tables for accuracy in these files in the ancestry/ folder, making

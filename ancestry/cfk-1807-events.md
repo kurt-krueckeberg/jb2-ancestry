@@ -211,7 +211,7 @@ is dated 23 September 1850. The information it contains is shown below.
 {sup}`*` — The **Bleeken** surname for Phlippine Leonore is in error. See
 [Proof Argument: The Identity of Philippine Eleonore, Wife of Carl Friedrich Gottlieb Krückeberg](proof-arg-philippine-eleonore-werkmeister.md).
 
-## Original Petzen Records Event Table for the Carl Friedrich Gottlieb Krückeberg Family
+## Petzen Records Event Table for the Carl Friedrich Gottlieb Krückeberg Family
 
 ### Frequency of Krückebergs in the Petzen Records
 
