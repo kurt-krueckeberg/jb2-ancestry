@@ -295,7 +295,7 @@ Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg
   - 21 May 1807
   - Carl Friedrich Krückeberg
   - Carl Friedrich Gottlieb Krückeberg, Einlieger, tailor
-  - Philippine Lenore née Bleeken **†**
+  - Philippine Lenore née Bleeken{sup}`*`
     from # 11 Evesen
   - Berenbusch
   - 14
@@ -307,7 +307,7 @@ Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg
   - 24 May 1807
   - Carl Friedrich Krückeberg
   - Carl Friedrich Gottlieb Krückeberg, Einlieger, tailor
-  - Philippine Lenore née Bleeken **†**
+  - Philippine Lenore née Bleeken{sup}`*`
     from # 11 Evesen
   - Berenbusch
   - 14
@@ -320,7 +320,7 @@ Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg
   - 2 Dec. 1812
   - Caroline Dorothee Krückeberg
   - Carl Friedrich Gottlieb Krückeberg
-  - Philippine Leonore  née Bleeken **†**
+  - Philippine Leonore  née Bleeken{sup}`*`
     from n. 11 Evesen
   - Berenbusch
   - 18
@@ -333,7 +333,7 @@ Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg
   - 6 Dec. 1812
   - Caroline Dorothee Krückeberg
   - Carl Friedrich Gottlieb Krückeberg
-  - Philippine Leonore née Bleeken **†**
+  - Philippine Leonore née Bleeken{sup}`*`
     from n. 11 Evesen
   - Berenbusch
   - 18
@@ -363,7 +363,7 @@ Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg
   - [1821 Carl Friedrich Krückeberg Confirmation](xref:genealogy/petzen/pet-c-1821a)
 ```
 
-**†** — The **Bleeken** surname for Phlippine Leonore is in error. See
+{sup}`*` — The **Bleeken** surname for Phlippine Leonore is in error. See
 [Proof Argument: The Identity of Philippine Eleonore, Wife of Carl Friedrich Gottlieb Krückeberg](proof-arg-philippine-eleonore-werkmeister.md).
 
 ### Comments
