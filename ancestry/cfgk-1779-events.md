@@ -19,6 +19,8 @@ significance of certain terms found in the records.
 
 ## The Meierrecht and Anerbenrecht
 
+**DOES THIS SECTION STILL BELONG?**
+
 (event-table-petzen-cfg-krueckeberg-family)=
 ## Event Table for the Carl Friedrich Gottlieb Krückeberg Family
 
