@@ -1,5 +1,9 @@
 # Plan
 
+## Resolve the Issues under "What the correlation shows, and what it does not"
+
+This is at the bottom of ancestry/cfk-1807-events.md
+
 ## Combine the files under "Analysis II"
 
 Combine the files under "Analysis II" like I combined the files under "Analysis I".
