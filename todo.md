@@ -19,7 +19,7 @@ sure all the information is listed and is accurate:
 - jhk-1744-events.md
 - jobst-hk-1765-events.md
 - jhk-1806-events.md
-- cfgk-1779-events.md
+- cfk-1807-events.md (now also holds the cfgk-1779 tables)
 - jhk-1767-events.md
 
 ## Improve the text of laws/laws.md

@@ -4,9 +4,9 @@ Carl Friedrich was born in Berenbusch and emigrated with his family in 1850. The
 point is the [family record](xref:genealogy/derived-church-records/fs-cfk) certified by
 the Petzen acting pastor in 1850.
 
-Event tables in this analysis:
+The event tables for this analysis are on one page, so the two prospective families can be compared
+side by side:
 
-- [Carl Friedrich Krückeberg (b. 1807)](cfk-1807-events.md)
-- [Carl Friedrich Gottlieb Krückeberg (d. 1838)](cfgk-1879-events.md)
+- [Event Tables: Carl Friedrich (b. 1807) and Carl Friedrich Gottlieb (1779–1838)](cfk-1807-events.md)
 
 **Status:** _Work in progress._

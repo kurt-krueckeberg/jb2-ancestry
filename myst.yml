@@ -29,9 +29,7 @@ project:
           title: 'Analysis I: Carl Friedrich Krückeberg (b. 1807)'
           children:
             - file: ancestry/cfk-1807-events.md
-              title: 'Event Table: Carl Friedrich (b. 1807)'
-            - file: ancestry/cfgk-1779-events.md
-              title: 'Event Table: Carl Friedrich Gottlieb (d. 1838)'
+              title: 'Event Tables: Carl Friedrich (b. 1807) and Carl Friedrich Gottlieb (1779–1838)'
         - file: ancestry/jhk-branch.md
           title: 'Analysis II: Johann Heinrich Krückeberg (b. 1806)'
           children:
