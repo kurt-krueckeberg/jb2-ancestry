@@ -54,7 +54,7 @@ This event table is based exclusively on the information found in the
   - 21 May 1807
   - Carl Friedrich Krückeberg
   - Carl Friedrich Gottlieb Krückeberg
-  - Phlippine Leonore Bleeke **†**
+  - Phlippine Leonore Bleeken{sup}`*`
   - Evesen
   - 11
   - tailor
@@ -64,7 +64,7 @@ This event table is based exclusively on the information found in the
   - 24 May 1807
   - Carl Friedrich Krückeberg
   - Carl Friedrich Gottlieb Krückeberg
-  - Phlippine Leonore Bleeke **†**
+  - Phlippine Leonore Bleeken{sup}`*`
   - Evesen
   - 11
   - tailor
@@ -177,7 +177,7 @@ This event table is based exclusively on the information found in the
   - 
 ```
 
-**†** — The **Bleeken** surname for Phlippine Leonore is in error. See
+{sup}`*` — The **Bleeken** surname for Phlippine Leonore is in error. See
 [Proof Argument: The Identity of Philippine Eleonore, Wife of Carl Friedrich Gottlieb Krückeberg](proof-arg-philippine-eleonore-werkmeister.md).
 
 ## Original Petzen Records Event Table for the Carl Friedrich Gottlieb Krückeberg Family
