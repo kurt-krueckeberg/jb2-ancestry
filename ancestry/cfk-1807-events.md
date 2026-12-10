@@ -35,6 +35,9 @@ This event table is based exclusively on the information found in the
 
 ### Information Found in Family Record of Emigrant Carl Friedrich Krückeberg
 
+The [Family Record of the Emigrant Carl Friedrich Krückeberg](xref:genealogy/derived-church-records/fs-cfk)
+is dated 23 September 1850. A table of the information it contains is shown below.
+
 ```{flat-table} "Family Record of Immigrant" Event Table for Carl Friedrich Krückeberg Family
 :header-rows: 1
 :class: wide-table
