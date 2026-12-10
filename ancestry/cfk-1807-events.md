@@ -41,7 +41,7 @@ is dated 23 September 1850. The information it contains is shown below.
 ```{flat-table} "Family Record of Immigrant" Event Table for Carl Friedrich Krückeberg Family
 :header-rows: 1
 :class: wide-table
-:widths: 3 6 15 13 12 5 3 5 19 19
+:widths: 3 6 15 18 12 5 3 19 19
 
 * - Event
   - Event Date
@@ -50,27 +50,24 @@ is dated 23 September 1850. The information it contains is shown below.
   - Mother
   - Place
   - No.
-  - Work
   - Sponsors
   - Notes
 * - B
   - 21 May 1807
   - Carl Friedrich Krückeberg
-  - Carl Friedrich Gottlieb Krückeberg
-  - Phlippine Leonore Bleeken{sup}`*`
-  - Evesen
-  - 11
-  - tailor
+  - Carl Friedrich Gottlieb Krückeberg, tailor in Beerenbusch
+  - Phlippine Leonore Bleeken{sup}`*`, of No. 11 Evesen
+  - Beerenbusch
+  - 
   - 
   - legitimate 2nd child, 1st son
 * - Ba
   - 24 May 1807
   - Carl Friedrich Krückeberg
-  - Carl Friedrich Gottlieb Krückeberg
-  - Phlippine Leonore Bleeken{sup}`*`
-  - Evesen
-  - 11
-  - tailor
+  - Carl Friedrich Gottlieb Krückeberg, tailor in Beerenbusch
+  - Phlippine Leonore Bleeken{sup}`*`, of No. 11 Evesen
+  - Beerenbusch
+  - 
   - + Hans Heinrich Wilharm, #11 Evesen
     + Johann Heinrich Deerberg, #6 Evesen,
     + Jobst Heinrich Krückeberg, Beerenbusch.
@@ -83,27 +80,22 @@ is dated 23 September 1850. The information it contains is shown below.
   - 
   - 
   - 
-  - 
   - Confirmed on 1{sup}`st` Sunday after Easter.
 * - B
   - 2 Jan. 1811
   - Luise Dorothea Weiland
-  - Friedrich Wilhelm Weiland
+  - Friedrich Wilhelm Weiland, Kolon at No. 20 Evesen
   - Anna Katharine Drinckuth
   - Evesen
-  - #20
   - 
   - 
   - legitimate 3rd child, 3rd daughter
-    
-    **Father:** Kolon at no. 20 Evesen
 * - Ba
   - 6 Jan. 1811
   - Luise Dorothea Weiland
-  - Friedrich Wilhelm Weiland
+  - Friedrich Wilhelm Weiland, Kolon at No. 20 Evesen
   - Anna Katharine Drinckuth
   - Evesen
-  - #20
   - 
   - + Dorothea Deerberg, #6 Evesen
     + Katharine Leonore Kuhlmann, #3 Evesen.
@@ -117,14 +109,12 @@ is dated 23 September 1850. The information it contains is shown below.
   - 
   - 
   - 
-  - 
 * - B
   - 4 Feb 1835
   - Carl Heinrich Wilhelm Krückeberg
   - Carl Friedrich Krückeberg
   - Luise Dorothea née Weiland
   - Petzen 
-  - 
   - 
   - 
   - 
@@ -137,14 +127,12 @@ is dated 23 September 1850. The information it contains is shown below.
   - 
   - 
   - 
-  - 
 * - B
   - 15 Oct 1837
   - Caroline Philippine Krückeberg
   - Carl Friedrich Krückeberg
   - Luise Dorothea née Weiland
   - Petzen 
-  - 
   - 
   - 
   - 
@@ -157,14 +145,12 @@ is dated 23 September 1850. The information it contains is shown below.
   - 
   - 
   - 
-  - 
 * - B
   - 8 Sep 1840
   - Caroline Philippine Sophie Krückeberg
   - Carl Friedrich Krückeberg
   - Luise Dorothea née Weiland
   - Petzen 
-  - 
   - 
   - 
   - 
@@ -177,14 +163,12 @@ is dated 23 September 1850. The information it contains is shown below.
   - 
   - 
   - 
-  - 
 * - B
   - 6 Sep 1843
   - Wilhelmine Christine Krückeberg
   - Carl Friedrich Krückeberg
   - Luise Dorothea née Weiland
   - Petzen 
-  - 
   - 
   - 
   - 
@@ -197,14 +181,12 @@ is dated 23 September 1850. The information it contains is shown below.
   - 
   - 
   - 
-  - 
 * - B
   - 23 Jul 1846
   - Friederich Wilhelm Krückeberg
   - Carl Friedrich Krückeberg
   - Luise Dorothea née Weiland
   - Petzen 
-  - 
   - 
   - 
   - 
@@ -217,14 +199,12 @@ is dated 23 September 1850. The information it contains is shown below.
   - 
   - 
   - 
-  - 
 * - C
   - 15 Apr 1849
   - Carl Heinrich Wilhelm Krückeberg
   - Carl Friedrich Krückeberg
   - Luise Dorothea née Weiland
   - Petzen 
-  - 
   - 
   - 
   - Confirmed on 1{sup}`st` Sunday after Easter
@@ -237,7 +217,6 @@ is dated 23 September 1850. The information it contains is shown below.
   - 
   - 
   - 
-  - 
 * - Ba
   - 13 Feb 1850
   - Ernst Heinrich Krückeberg
@@ -247,10 +226,9 @@ is dated 23 September 1850. The information it contains is shown below.
   - 
   - 
   - 
-  - 
 ```
 
-{sup}`*` — The **Bleeken** surname for Phlippine Leonore is in error. See
+{sup}`*` — The **Bleeken** surname for Phlippine Leonore is in error. See
 [Proof Argument: The Identity of Philippine Eleonore, Wife of Carl Friedrich Gottlieb Krückeberg](proof-arg-philippine-eleonore-werkmeister.md).
 
 ## Original Petzen Records Event Table for the Carl Friedrich Gottlieb Krückeberg Family
@@ -279,7 +257,7 @@ Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg
 ```{flat-table} Petzen Parish Records Event Table for Carl Friedrich Krückeberg Family
 :header-rows: 1
 :class: wide-table
-:widths: 3 6 13 14 11 5 3 5 18 14 8
+:widths: 3 6 13 19 11 5 3 18 14 8
 
 * - Event Type
   - Event Date
@@ -288,63 +266,54 @@ Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg
   - Mother
   - Place
   - No.
-  - Work
   - Sponsors
   - Notes
   - Record Page(s)
 * - B
   - 7 Dec. 1803
   - Christine Philippine Krückeberg
-  - Carl Friedrich Krückeberg
+  - Carl Friedrich Krückeberg, Einlieger
   - Philippine Werkmeister
   - Evesen
   - 
   - 
   - 
-  - Father: Einlieger
   - [1803 Christine Philippine Krückeberg Birth](xref:genealogy/petzen/pet-b-1803c)
 * - Ba
   - 11 Dec. 1803
   - Christine Philippine Krückeberg
-  - Carl Friedrich Krückeberg
+  - Carl Friedrich Krückeberg, Einlieger
   - Philippine Werkmeister
   - Evesen
   - 
-  - 
   - Mrs. Kruckeberg and\
     Weyland from Berenbusch
-  - Father: Einlieger
+  - 
   - [1803 Christine Philippine Krückeberg Birth](xref:genealogy/petzen/pet-b-1803c)
 * - B
   - 21 May 1807
   - Carl Friedrich Krückeberg
-  - Carl Friedrich Gottlieb Krückeberg
+  - Carl Friedrich Gottlieb Krückeberg, Einlieger, tailor
   - Philippine Lenore née Bleeken **†**
     from # 11 Evesen
   - Berenbusch
   - 14
-  - tailor
   - 
-  - + Father’s status: Einlieger
-    + 1st son, 2nd child
-    + Father is **Einlieger**
+  - + 1st son, 2nd child
     + Mother from # 11 Evesen
   - [1807 Carl Friedrich Krückeberg Baptism](xref:genealogy/petzen/pet-b-1807a)
 * - Ba
   - 24 May 1807
   - Carl Friedrich Krückeberg
-  - Carl Friedrich Gottlieb Krückeberg
+  - Carl Friedrich Gottlieb Krückeberg, Einlieger, tailor
   - Philippine Lenore née Bleeken **†**
     from # 11 Evesen
   - Berenbusch
   - 14
-  - tailor
   - + Hans Heinrich Wilharm, n. 11 Evesen
     + Johann Heinrich Deerberg, n. [6] Evesen
     + Jobst Heinrich Krückeberg, Bärenbusch
-  - Father is **Einlieger**
-    
-    Mother from # 11 Evesen
+  - Mother from # 11 Evesen
   - [1807 Carl Friedrich Krückeberg Baptism](xref:genealogy/petzen/pet-b-1807a)
 * - B
   - 2 Dec. 1812
@@ -354,7 +323,6 @@ Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg
     from n. 11 Evesen
   - Berenbusch
   - 18
-  - 
   - 
   - 3rd child, 2nd daughter
 
@@ -368,7 +336,6 @@ Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg
     from n. 11 Evesen
   - Berenbusch
   - 18
-  - 
   - + Marie Dorothee Deerberg, n. 6 Evesen
     + Caroline Charolitte Sieckmeier, n. 4 in Evesen.
   - [Nachträge exists for her and her father](#nachtraege)
@@ -381,7 +348,6 @@ Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg
   - Berenbusch
   - 18
   - 
-  - 
   - Confirmed: Quasimodogeniti Sunday, 1817
   - [1817 Christine Philippine Krückeberg Confirmation](xref:genealogy/petzen/pet-c-1817a)
 * - C
@@ -392,12 +358,11 @@ Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg
   - Berenbusch
   - 14
   - 
-  - 
   - Confirmed: Quasimodogeniti Sunday, 1821
   - [1821 Carl Friedrich Krückeberg Confirmation](xref:genealogy/petzen/pet-c-1821a)
 ```
 
-**†** — The **Bleeken** surname for Phlippine Leonore is in error. See
+**†** — The **Bleeken** surname for Phlippine Leonore is in error. See
 [Proof Argument: The Identity of Philippine Eleonore, Wife of Carl Friedrich Gottlieb Krückeberg](proof-arg-philippine-eleonore-werkmeister.md).
 
 ### Comments
