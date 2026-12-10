@@ -74,7 +74,7 @@ This event table is based exclusively on the information found in the
   - 
 * - C
   - 29 April 1821
-  - 
+  - Carl Friedrich Krückeberg
   - 
   - 
   - 
