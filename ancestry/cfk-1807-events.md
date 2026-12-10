@@ -15,7 +15,7 @@ scrolling rather than by switching between pages:
 
 1. [Carl Friedrich Krückeberg (b. 1807)](#cfk-family-record-table): his family record table, the Petzen
    records event table, and its Nachträge table.
-2. [Carl Friedrich Gottlieb Krückeberg (1779–1838)](#event-table-petzen-cfg-krueckeberg-family): notes,
+2. [Carl Friedrich Gottlieb Krückeberg (1779–1838)](#cfgk-family-event-table): notes,
    observations and his Nachträge table. His family's events are in the Petzen records event table above.
 3. [Correlation](#cfk-cfgk-correlation): the specific points where the records agree or disagree.
 
@@ -428,9 +428,6 @@ significance of certain terms found in the records.
 
 **DOES THIS SECTION STILL BELONG?**
 
-(event-table-petzen-cfg-krueckeberg-family)=
-## Event Table for the Carl Friedrich Gottlieb Krückeberg Family
-
 ```{note}
 Caroline Dorothee Krückeberg’s confirmation record seems not to have been recorded. She would have been confirmed
 around age 13 or 14, in 1826 or 1827; however, no confirmations after 1824 are listed despite the fact that the
@@ -463,7 +460,7 @@ father’s baptism dates allows us to immediately locate his birth record and de
 where they lived—​not to mention other details his baptism record might have. It provides the connecting
 link to the prior generation, the proof of who his parent’s are.
 
-```{flat-table} Nachträge table for [event-table-petzen-cfg-krueckeberg-family](#event-table-petzen-cfg-krueckeberg-family)
+```{flat-table} Nachträge table for [](#cfgk-family-event-table)
 :header-rows: 1
 
 * - Name of Subject
