@@ -12,7 +12,7 @@ site:
 This page gathers on one page the Petzen church events for two prospective families, so they can be
 compared by scrolling rather than by switching between pages:
 
-1. [Carl Friedrich Krückeberg (b. 1807)](#cfk-family-record-table), the emigrant of 1850, as described in his 1850 family record.
+1. [Carl Friedrich Krückeberg (b. 1807)](#cfk-family-record-table), the emigrant of 1850, in two event tables: one from his 1850 family record and [one from the Petzen church records](#cfk-petzen-event-table).
 2. [Carl Friedrich Gottlieb Krückeberg (1779–1838)](#cfgk-family-event-table), his prospective father, from the Petzen parish registers.
 3. [Correlation](#cfk-cfgk-correlation): the specific points where the two families' records agree or disagree.
 
@@ -223,7 +223,116 @@ is dated 23 September 1850. The information it contains is shown below.
 {sup}`*` — The **Bleeken** surname for Phlippine Leonore is in error. See
 [Proof Argument: The Identity of Philippine Eleonore, Wife of Carl Friedrich Gottlieb Krückeberg](proof-arg-philippine-eleonore-werkmeister.md).
 
-## 2. Petzen Records Event Table for the Carl Friedrich Gottlieb Krückeberg Family (1779–1838)
+(cfk-petzen-event-table)=
+### Petzen Records Event Table for the Carl Friedrich Gottlieb Krückeberg Family
+
+This second event table for Carl Friedrich (b. 1807) is based on the actual Petzen church records.
+
+```{flat-table} Petzen Parish Records Event Table for Carl Friedrich Gottlieb Krückeberg Family
+:header-rows: 1
+:class: wide-table
+:widths: 3 6 13 19 11 8 18 14 9
+
+* - Event Type
+  - Event Date
+  - Name of Subject
+  - Father
+  - Mother
+  - Place
+  - Sponsors
+  - Notes
+  - Record Page(s)
+* - B
+  - 7 Dec. 1803
+  - Christine Philippine Krückeberg
+  - Carl Friedrich Krückeberg, Einlieger{sup}`*`
+  - Philippine Werkmeister
+  - Evesen
+  - 
+  - 
+  - [1803 Christine Philippine Krückeberg Birth](xref:genealogy/petzen/pet-b-1803c)
+* - Ba
+  - 11 Dec. 1803
+  - Christine Philippine Krückeberg
+  - Carl Friedrich Krückeberg, Einlieger{sup}`*`
+  - Philippine Werkmeister
+  - Evesen
+  - Mrs. Kruckeberg and\
+    Weyland from Berenbusch
+  - 
+  - [1803 Christine Philippine Krückeberg Birth](xref:genealogy/petzen/pet-b-1803c)
+* - B
+  - 21 May 1807
+  - Carl Friedrich Krückeberg
+  - Carl Friedrich Gottlieb Krückeberg, Einlieger{sup}`*`, tailor
+  - Philippine Lenore née Bleeken{sup}`**`
+    from # 11 Evesen
+  - Berenbusch #14
+  - 
+  - + 1st son, 2nd child
+    + Mother from # 11 Evesen
+  - [1807 Carl Friedrich Krückeberg Baptism](xref:genealogy/petzen/pet-b-1807a)
+* - Ba
+  - 24 May 1807
+  - Carl Friedrich Krückeberg
+  - Carl Friedrich Gottlieb Krückeberg, Einlieger{sup}`*`, tailor
+  - Philippine Lenore née Bleeken{sup}`**`
+    from # 11 Evesen
+  - Berenbusch #14
+  - + Hans Heinrich Wilharm, n. 11 Evesen
+    + Johann Heinrich Deerberg, n. [6] Evesen
+    + Jobst Heinrich Krückeberg, Bärenbusch
+  - Mother from # 11 Evesen
+  - [1807 Carl Friedrich Krückeberg Baptism](xref:genealogy/petzen/pet-b-1807a)
+* - B
+  - 2 Dec. 1812
+  - Caroline Dorothee Krückeberg
+  - Carl Friedrich Gottlieb Krückeberg
+  - Philippine Leonore  née Bleeken{sup}`**`
+    from n. 11 Evesen
+  - Berenbusch #18
+  - 
+  - 3rd child, 2nd daughter
+
+    [Nachträge exists for her and her father](#nachtraege)
+  - [1812 Carloline Dorothee Krückeberg Baptism](xref:genealogy/petzen/pet-b-1812a)
+* - Ba
+  - 6 Dec. 1812
+  - Caroline Dorothee Krückeberg
+  - Carl Friedrich Gottlieb Krückeberg
+  - Philippine Leonore née Bleeken{sup}`**`
+    from n. 11 Evesen
+  - Berenbusch #18
+  - + Marie Dorothee Deerberg, n. 6 Evesen
+    + Caroline Charolitte Sieckmeier, n. 4 in Evesen.
+  - [Nachträge exists for her and her father](#nachtraege)
+  - [1812 Carloline Dorothee Krückeberg Baptism](xref:genealogy/petzen/pet-b-1812a)
+* - C
+  - 6 April 1817
+  - Christine Philippine Krückeberg
+  - 
+  - 
+  - Berenbusch #18
+  - Confirmed: Quasimodogeniti Sunday, 1817
+  - [1817 Christine Philippine Krückeberg Confirmation](xref:genealogy/petzen/pet-c-1817a)
+* - C
+  - 8 April 1821
+  - Carl Friedrich Krückeberg
+  - 
+  - 
+  - Berenbusch #14
+  - Confirmed: Quasimodogeniti Sunday, 1821
+  - [1821 Carl Friedrich Krückeberg Confirmation](xref:genealogy/petzen/pet-c-1821a)
+```
+
+{sup}`*` - an Einlieger was a lodger, someone who did have a house of his own, so he and his
+           family resided on the holding of another family.\
+{sup}`**` - The **Bleeken** surname for Phlippine Leonore is in error. See
+[Proof Argument: The Identity of Philippine Eleonore, Wife of Carl Friedrich Gottlieb Krückeberg](proof-arg-philippine-eleonore-werkmeister.md).
+
+
+
+## 2. Event Table for the Carl Friedrich Gottlieb Krückeberg Family (1779–1838)
 
 (cfgk-frequency)=
 ### Frequency of Krückebergs in the Petzen Records
@@ -490,7 +599,7 @@ This table merges the two Nachträge tables that were on the former separate pag
 ## 3. Correlation
 
 The points below compare the [family record table](#cfk-family-record-table) for Carl Friedrich (b. 1807)
-with the [Petzen event table](#cfgk-family-event-table) for Carl Friedrich Gottlieb's family. Each point names
+with the [Petzen records event table](#cfk-petzen-event-table) for Carl Friedrich (b. 1807). Each point names
 the rows to compare.
 
 ```{flat-table} Correlation of the 1850 Family Record with the Petzen Parish Records
