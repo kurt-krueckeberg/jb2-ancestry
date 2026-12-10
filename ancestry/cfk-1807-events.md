@@ -93,7 +93,7 @@ This event table is based exclusively on the information found in the
   - 
   - legitimate 3rd child, 3rd daughter
     
-    **Father:** Kolon
+    **Father:** Kolon at no. 20 Evesen
 * - Ba
   - 6 Jan. 1811
   - Luise Dorothea Weiland
