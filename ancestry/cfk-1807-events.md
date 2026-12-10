@@ -30,6 +30,7 @@ This event table is based exclusively on the information found in the
 
 ```{flat-table}
 :header-rows: 1
+:width: 40%
 
 * - Event
   - Code
