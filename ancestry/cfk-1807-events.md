@@ -262,6 +262,18 @@ table](#nachtraege).
   - Sponsors
   - Notes
   - Record Page(s)
+* - M
+  - 13 Mar. 1803
+  - Carl Friedrich Gottlieb Krüceberg & Philippine Eleonore Werkmeister
+  - not given
+  - not given
+  - Groom: Berenbusch #10\
+    Bride: Evesen #11
+  - 
+  - **Note:** The groom’s residence is his residence at the time of marraige, not necessarily were the couple will live.
+
+    [Nachträge exists for the bride and groom](#nachtraege)
+  - [1803 Carl Friedrich Gottlieb Krückeberg Marriage](xref:genealogy/petzen/pet-m-1803a)
 * - B
   - 7 Dec. 1803
   - Christine Philippine Krückeberg
