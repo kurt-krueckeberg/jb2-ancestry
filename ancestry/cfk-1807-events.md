@@ -45,6 +45,8 @@ hypothesis that Carl Friedrich Gottlieb was the father of Carl Friedrich (b. 180
 This event table is based exclusively on the information found in the
 [Family Record of the Emigrant Carl Friedrich Krückeberg](xref:genealogy/derived-church-records/fs-cfk).
 
+### Information Found in Family Record of Emigrant Carl Friedrich Krückeberg
+
 The [Family Record of the Emigrant Carl Friedrich Krückeberg](xref:genealogy/derived-church-records/fs-cfk)
 is dated 23 September 1850. The information it contains is shown below.
 
