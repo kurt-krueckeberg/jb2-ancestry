@@ -59,7 +59,7 @@ This event table is based exclusively on the information found in the
   - 11
   - tailor
   - 
-  - 2nd child, 1st son
+  - legitimate 2nd child, 1st son
 * - Ba
   - 24 May 1807
   - Carl Friedrich Krückeberg
@@ -81,7 +81,7 @@ This event table is based exclusively on the information found in the
   - #20
   - 
   - 
-  - 3rd child, 3rd daughter
+  - legitimate 3rd child, 3rd daughter
     
     **Father:** Kolon
 * - Ba
