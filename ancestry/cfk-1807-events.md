@@ -56,7 +56,8 @@ is dated 23 September 1850. The information it contains is shown below.
 :class: wide-table
 :widths: 3 7 15 18 12 5 20 20
 
-* - Event
+* - Event\
+    Type
   - Event Date
   - Name of Subject
   - Father
