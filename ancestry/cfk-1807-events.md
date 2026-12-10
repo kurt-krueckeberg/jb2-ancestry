@@ -20,6 +20,12 @@ Each family keeps its own table, so that the pattern within one household (house
 occupation, sponsors) stays visible. **This is work in progress:** the tables assemble evidence for the
 hypothesis that Carl Friedrich Gottlieb was the father of Carl Friedrich (b. 1807); they do not yet prove it.
 
+(cfk-family-record-table)=
+## 1. Event Table for Family of Carl Friedrich Krückeberg (1807-185?)
+
+This event table is based exclusively on the information found in the
+[Family Record of the Emigrant Carl Friedrich Krückeberg](xref:genealogy/derived-church-records/fs-cfk).
+
 ### Event Codes
 
 ```{flat-table}
@@ -38,12 +44,6 @@ hypothesis that Carl Friedrich Gottlieb was the father of Carl Friedrich (b. 180
 * - **Death / Burial**
   - **D**
 ```
-
-(cfk-family-record-table)=
-## 1. Event Table for Family of Carl Friedrich Krückeberg (1807-185?)
-
-This event table is based exclusively on the information found in the
-[Family Record of the Emigrant Carl Friedrich Krückeberg](xref:genealogy/derived-church-records/fs-cfk).
 
 ### Information Found in Family Record of Emigrant Carl Friedrich Krückeberg
 
