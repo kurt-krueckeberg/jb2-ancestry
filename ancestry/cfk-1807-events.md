@@ -108,13 +108,13 @@ This event table is based exclusively on the information found in the
 * - M
   - 16 Nov 1834
   - Carl Friedrich Krückeberg & Luise Dorothea Weiland
-  - same as birth
-  - same as birth
-  - TODO
-  - TODO
-  - TODO
-  - TODO
-  - TODO
+  - 
+  - 
+  - Petzen
+  - 
+  - 
+  - 
+  - 
 * - B
   - 4 Feb 1835
   - Carl Heinrich Wilhelm Krückeberg
