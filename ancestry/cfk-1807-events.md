@@ -273,7 +273,7 @@ Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg
 * - B
   - 7 Dec. 1803
   - Christine Philippine Krückeberg
-  - Carl Friedrich Krückeberg, Einlieger
+  - Carl Friedrich Krückeberg, Einlieger{sup}`**`
   - Philippine Werkmeister
   - Evesen
   - 
@@ -283,7 +283,7 @@ Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg
 * - Ba
   - 11 Dec. 1803
   - Christine Philippine Krückeberg
-  - Carl Friedrich Krückeberg, Einlieger
+  - Carl Friedrich Krückeberg, Einlieger{sup}`**`
   - Philippine Werkmeister
   - Evesen
   - 
@@ -294,7 +294,7 @@ Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg
 * - B
   - 21 May 1807
   - Carl Friedrich Krückeberg
-  - Carl Friedrich Gottlieb Krückeberg, Einlieger, tailor
+  - Carl Friedrich Gottlieb Krückeberg, Einlieger{sup}`**`, tailor
   - Philippine Lenore née Bleeken{sup}`*`
     from # 11 Evesen
   - Berenbusch
@@ -306,7 +306,7 @@ Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg
 * - Ba
   - 24 May 1807
   - Carl Friedrich Krückeberg
-  - Carl Friedrich Gottlieb Krückeberg, Einlieger, tailor
+  - Carl Friedrich Gottlieb Krückeberg, Einlieger{sup}`**`, tailor
   - Philippine Lenore née Bleeken{sup}`*`
     from # 11 Evesen
   - Berenbusch
@@ -365,7 +365,8 @@ Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg
 
 {sup}`*` — The **Bleeken** surname for Phlippine Leonore is in error. See
 [Proof Argument: The Identity of Philippine Eleonore, Wife of Carl Friedrich Gottlieb Krückeberg](proof-arg-philippine-eleonore-werkmeister.md).
-
+{sup}`**` — an Einlieger was a lodger, someone who did have a house of his own, so he and his
+           family resided on the holding of another family.
 ### Comments
 
 The event table shows that for each of the three children born to Carl Friedrich Gottlieb
