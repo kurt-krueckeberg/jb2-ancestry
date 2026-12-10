@@ -125,8 +125,8 @@ This event table is based exclusively on the information found in the
   - 
   - 
   - 
-* - C
-  - 15 Apr 1849
+* - Ba
+  - 8 Feb 1835
   - Carl Heinrich Wilhelm Krückeberg
   - Carl Friedrich Krückeberg
   - Luise Dorothea née Weiland
@@ -134,9 +134,19 @@ This event table is based exclusively on the information found in the
   - 
   - 
   - 
-  - Confirmed on Quasimodogeniti Sunday
+  - 
 * - B
   - 15 Oct 1837
+  - Caroline Philippine Krückeberg
+  - Carl Friedrich Krückeberg
+  - Luise Dorothea née Weiland
+  - 
+  - 
+  - 
+  - 
+  - 
+* - Ba
+  - 22 Oct 1837
   - Caroline Philippine Krückeberg
   - Carl Friedrich Krückeberg
   - Luise Dorothea née Weiland
@@ -155,8 +165,28 @@ This event table is based exclusively on the information found in the
   - 
   - 
   - 
+* - Ba
+  - 13 Sep 1840
+  - Caroline Philippine Sophie Krückeberg
+  - Carl Friedrich Krückeberg
+  - Luise Dorothea née Weiland
+  - 
+  - 
+  - 
+  - 
+  - 
 * - B
   - 6 Sep 1843
+  - Wilhelmine Christine Krückeberg
+  - Carl Friedrich Krückeberg
+  - Luise Dorothea née Weiland
+  - 
+  - 
+  - 
+  - 
+  - 
+* - Ba
+  - 14 Sep 1843
   - Wilhelmine Christine Krückeberg
   - Carl Friedrich Krückeberg
   - Luise Dorothea née Weiland
@@ -175,8 +205,38 @@ This event table is based exclusively on the information found in the
   - 
   - 
   - 
+* - Ba
+  - 30 Jul 1846
+  - Friederich Wilhelm Krückeberg
+  - Carl Friedrich Krückeberg
+  - Luise Dorothea née Weiland
+  - 
+  - 
+  - 
+  - 
+  - 
+* - C
+  - 15 Apr 1849
+  - Carl Heinrich Wilhelm Krückeberg
+  - Carl Friedrich Krückeberg
+  - Luise Dorothea née Weiland
+  - 
+  - 
+  - 
+  - 
+  - Confirmed on 1{sup}`st` Sunday after Easter
 * - B
   - 6 Feb 1850
+  - Ernst Heinrich Krückeberg
+  - Carl Friedrich Krückeberg
+  - Luise Dorothea née Weiland
+  - 
+  - 
+  - 
+  - 
+  - 
+* - Ba
+  - 13 Feb 1850
   - Ernst Heinrich Krückeberg
   - Carl Friedrich Krückeberg
   - Luise Dorothea née Weiland
