@@ -416,18 +416,6 @@ further births to this couples were found recorded, we have the entire family.
 
 **Carl Friedrich Gottlieb Krückeberg (1779-1838) Family Events** (the sections below are from the former page for Carl Friedrich Gottlieb Krückeberg)
 
-To make sense of these recorded church events, it's necessary to understand the
-significance of certain terms found in the records.
-
-**TODO:** Read:
-
-- [Background History of Schaumburg-Lippe](https://chatgpt.com/share/6aea106d-5a0c-83e9-853a-9d47211ec0ed)
-- [Meierrecht and Anerbenrechs](../laws/laws.md).
-
-## The Meierrecht and Anerbenrecht
-
-**DOES THIS SECTION STILL BELONG?**
-
 ```{note}
 Caroline Dorothee Krückeberg’s confirmation record seems not to have been recorded. She would have been confirmed
 around age 13 or 14, in 1826 or 1827; however, no confirmations after 1824 are listed despite the fact that the
