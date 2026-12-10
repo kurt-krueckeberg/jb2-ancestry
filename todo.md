@@ -2,10 +2,10 @@
 
 ## Fix the Nachträge Tables
 
-Double check the content of the Nachträge tables for accuracy in these files in the ancestry/ folder:
+Double check the content of the Nachträge tables for accuracy in these files in the ancestry/ folder, making
+sure all the information is listed and is accurate:
 
 - jhk-1744-events.md
-- cfk-1807-events.md
 - jobst-hk-1765-events.md
 - jhk-1806-events.md
 - cfgk-1779-events.md
