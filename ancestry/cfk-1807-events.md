@@ -361,7 +361,7 @@ table](#nachtraege).
 ```
 
 {sup}`*` - an Einlieger was a lodger, someone who did have a house of his own, so he and his
-           family resided on the holding of another family.
+           family resided on the holding of another family.\
 {sup}`**` - The **Bleeken** surname for Phlippine Leonore is in error. See
 [Proof Argument: The Identity of Philippine Eleonore, Wife of Carl Friedrich Gottlieb Krückeberg](proof-arg-philippine-eleonore-werkmeister.md).
 
