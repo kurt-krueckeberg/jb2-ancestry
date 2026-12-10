@@ -221,7 +221,7 @@ is dated 23 September 1850. The information it contains is shown below.
   - 
 ```
 
-{sup}`*` — The **Bleeken** surname for Phlippine Leonore is in error. See
+{sup}`*` - The **Bleeken** surname for Phlippine Leonore is in error. See
 [Proof Argument: The Identity of Philippine Eleonore, Wife of Carl Friedrich Gottlieb Krückeberg](proof-arg-philippine-eleonore-werkmeister.md).
 
 ## Petzen Records Event Table for the Family of Origin of Carl Friedrich Krückeberg
@@ -229,20 +229,22 @@ is dated 23 September 1850. The information it contains is shown below.
 (cfgk-frequency)=
 ### Frequency of Krückebergs in the Petzen Records
 
-Reviewing the Petzen records from the early part of the 18th century into the early part of the 19th century, we find that
-there are not many Krückeberg records because there were not that many Krückeberg families in the Petzen parish.
-This greatly aids finding the prior generation to Johann Heinrich and Carl Friedrich Krückeberg. However, it
-doesn’t eliminate the requirement of examining every page of the church register, which is unindexed and
-has no table of contents.
+Reviewing the Petzen records from the early part of the 18th century into the early part of the
+19th century, we find that there are not many Krückeberg records. This greatly aids in
+determing the prior generation to Johann Heinrich and Carl Friedrich Krückeberg. However, it doesn’t
+eliminate the requirement of examining every page of the church register, which is unindexed
+and has no table of contents.
 
-We can immediately look for those Krückebergs that lived at the same address, had the same parents, whose father
-has the same occupation and the same status (Stand in German), had common baptism sponsors, etc.
-We can use the same technique to find the prior generation.
+**TODO**: Rewrite the paragraph below using Shannon Green critieria.
 
-Especially helpful in confirming the individual in different records is the Nachträge (addenda) that is sometime
-occurred in the margins of a record that references past of future church ceremonies involving a individual
-and sometimes their parents. So in addition to the event table, we also have a separate [Nachträge
-table](#nachtraege).
+We can immediately look for those Krückebergs that lived at the same address, had the same
+parents, whose father has the same occupation and the same status (Stand in German), had common
+baptism sponsors, etc.  We can use the same technique to find the prior generation.
+
+Especially helpful in confirming the individual in different records is the Nachträge (addenda)
+that is sometime occurred in the margins of a record that references past of future church
+ceremonies involving a individual and sometimes their parents. So in addition to the event
+table, we also have a separate [Nachträge table](#nachtraege).
 
 (cfgk-family-event-table)=
 ### Event Table
