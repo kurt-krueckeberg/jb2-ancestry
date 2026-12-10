@@ -235,7 +235,7 @@ table](#nachtraege).
 ```{flat-table} Petzen Parish Records Event Table for Carl Friedrich Gottlieb Krückeberg Family
 :header-rows: 1
 :class: wide-table
-:widths: 3 6 13 19 11 5 3 18 14 8
+:widths: 3 6 13 19 11 8 18 14 9
 
 * - Event Type
   - Event Date
