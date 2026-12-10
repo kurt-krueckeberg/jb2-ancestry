@@ -9,9 +9,7 @@ site:
 ::::{div}
 :class: col-page wide-page
 
-This page puts on one page every event table from the former pages for Carl Friedrich Krückeberg (b. 1807)
-and his prospective father Carl Friedrich Gottlieb Krückeberg (1779–1838), so they can be compared by
-scrolling rather than by switching between pages:
+This page contains: 
 
 1. [Carl Friedrich Krückeberg (b. 1807)](#cfk-family-record-table): his family record table, the Petzen
    records event table, and its Nachträge table.
