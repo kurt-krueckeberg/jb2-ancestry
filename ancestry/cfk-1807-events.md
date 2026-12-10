@@ -12,7 +12,7 @@ site:
 ## Event Table for Family of Carl Friedrich Krückeberg (1807-185?)
 
 This event table is based exclusively on the information found in the
-[family record of the emigrant Carl Friedrich Krückeberg](xref:genealogy/derived-church-records/fs-cfk).
+[Family Record of the Emigrant Carl Friedrich Krückeberg](xref:genealogy/derived-church-records/fs-cfk).
 
 ### Event Codes
 
