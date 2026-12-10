@@ -41,7 +41,7 @@ is dated 23 September 1850. The information it contains is shown below.
 ```{flat-table} "Family Record of Immigrant" Event Table for Carl Friedrich Krückeberg Family
 :header-rows: 1
 :class: wide-table
-:widths: 3 6 15 18 12 5 3 19 19
+:widths: 3 7 15 18 12 5 20 20
 
 * - Event
   - Event Date
@@ -49,7 +49,6 @@ is dated 23 September 1850. The information it contains is shown below.
   - Father
   - Mother
   - Place
-  - No.
   - Sponsors
   - Notes
 * - B
