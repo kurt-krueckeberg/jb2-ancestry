@@ -1,8 +1,8 @@
 version: 1
 project:
   title: Krückeberg Ancestry Research
-  authors:
-    - name: Kurt Krueckeberg
+  #authors:
+  #  - name: Kurt Krueckeberg
   github: kurt-krueckeberg/jb2-ancestry
   references:
     genealogy: https://gen.krueckeberg.org/
