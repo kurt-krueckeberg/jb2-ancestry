@@ -246,7 +246,7 @@ has the same occupation and the same status (Stand in German), had common baptis
 We can use the same technique to find the prior generation.
 
 Especially helpful in confirming the individual in different records is the Nachträge (addenda) that is sometime
-occurance in the margins of a record that references past of future church ceremonies involving a individual
+occurred in the margins of a record that references past of future church ceremonies involving a individual
 and sometimes their parents. So in addition to the event table, we also have a separate [Nachträge
 table](#nachtraege).
 
@@ -255,7 +255,7 @@ Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg
 
 ### Event Table
 
-```{flat-table} Petzen Parish Records Event Table for Carl Friedrich Gootlieb Krückeberg Family
+```{flat-table} Petzen Parish Records Event Table for Carl Friedrich Gottlieb Krückeberg Family
 :header-rows: 1
 :class: wide-table
 :widths: 3 6 13 19 11 5 3 18 14 8
