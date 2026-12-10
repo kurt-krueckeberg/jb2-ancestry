@@ -243,7 +243,6 @@ table](#nachtraege).
   - Father
   - Mother
   - Place
-  - No.
   - Sponsors
   - Notes
   - Record Page(s)
@@ -255,7 +254,6 @@ table](#nachtraege).
   - Evesen
   - 
   - 
-  - 
   - [1803 Christine Philippine Krückeberg Birth](xref:genealogy/petzen/pet-b-1803c)
 * - Ba
   - 11 Dec. 1803
@@ -263,7 +261,6 @@ table](#nachtraege).
   - Carl Friedrich Krückeberg, Einlieger{sup}`*`
   - Philippine Werkmeister
   - Evesen
-  - 
   - Mrs. Kruckeberg and\
     Weyland from Berenbusch
   - 
@@ -274,8 +271,7 @@ table](#nachtraege).
   - Carl Friedrich Gottlieb Krückeberg, Einlieger{sup}`*`, tailor
   - Philippine Lenore née Bleeken{sup}`**`
     from # 11 Evesen
-  - Berenbusch
-  - 14
+  - Berenbusch #14
   - 
   - + 1st son, 2nd child
     + Mother from # 11 Evesen
@@ -286,8 +282,7 @@ table](#nachtraege).
   - Carl Friedrich Gottlieb Krückeberg, Einlieger{sup}`*`, tailor
   - Philippine Lenore née Bleeken{sup}`**`
     from # 11 Evesen
-  - Berenbusch
-  - 14
+  - Berenbusch #14
   - + Hans Heinrich Wilharm, n. 11 Evesen
     + Johann Heinrich Deerberg, n. [6] Evesen
     + Jobst Heinrich Krückeberg, Bärenbusch
@@ -299,8 +294,7 @@ table](#nachtraege).
   - Carl Friedrich Gottlieb Krückeberg
   - Philippine Leonore  née Bleeken{sup}`**`
     from n. 11 Evesen
-  - Berenbusch
-  - 18
+  - Berenbusch #18
   - 
   - 3rd child, 2nd daughter
 
@@ -312,8 +306,7 @@ table](#nachtraege).
   - Carl Friedrich Gottlieb Krückeberg
   - Philippine Leonore née Bleeken{sup}`**`
     from n. 11 Evesen
-  - Berenbusch
-  - 18
+  - Berenbusch #18
   - + Marie Dorothee Deerberg, n. 6 Evesen
     + Caroline Charolitte Sieckmeier, n. 4 in Evesen.
   - [Nachträge exists for her and her father](#nachtraege)
@@ -323,9 +316,7 @@ table](#nachtraege).
   - Christine Philippine Krückeberg
   - 
   - 
-  - Berenbusch
-  - 18
-  - 
+  - Berenbusch #18
   - Confirmed: Quasimodogeniti Sunday, 1817
   - [1817 Christine Philippine Krückeberg Confirmation](xref:genealogy/petzen/pet-c-1817a)
 * - C
@@ -333,9 +324,7 @@ table](#nachtraege).
   - Carl Friedrich Krückeberg
   - 
   - 
-  - Berenbusch
-  - 14
-  - 
+  - Berenbusch #14
   - Confirmed: Quasimodogeniti Sunday, 1821
   - [1821 Carl Friedrich Krückeberg Confirmation](xref:genealogy/petzen/pet-c-1821a)
 ```
