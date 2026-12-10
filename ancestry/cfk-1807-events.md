@@ -355,7 +355,7 @@ further births to this couples were found recorded, we have the entire family.
 
 ## Nachträge Table
 
-```{flat-table} Nachträge table for [event-table-petzen-cfg-krueckeberg-family](#event-table-petzen-cfg-krueckeberg-family)
+```{flat-table} Nachträge table for [](#event-table-petzen-cfg-krueckeberg-family)
 :header-rows: 1
 
 * - Name of Subject
