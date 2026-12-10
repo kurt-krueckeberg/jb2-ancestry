@@ -230,6 +230,7 @@ occurred in the margins of a record that references past of future church ceremo
 and sometimes their parents. So in addition to the event table, we also have a separate [Nachträge
 table](#nachtraege).
 
+(cfgk-family-event-table)=
 ### Event Table
 
 ```{flat-table} Petzen Parish Records Event Table for Carl Friedrich Gottlieb Krückeberg Family
@@ -355,7 +356,7 @@ further births to this couples were found recorded, we have the entire family.
 
 ## Nachträge Table
 
-```{flat-table} Nachträge table for [](#event-table-petzen-cfg-krueckeberg-family)
+```{flat-table} Nachträge table for [](#cfgk-family-event-table)
 :header-rows: 1
 
 * - Name of Subject
