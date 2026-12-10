@@ -58,7 +58,6 @@ is dated 23 September 1850. The information it contains is shown below.
   - Phlippine Leonore Bleeken{sup}`*`, of No. 11 Evesen
   - Beerenbusch
   - 
-  - 
   - legitimate 2nd child, 1st son
 * - Ba
   - 24 May 1807
@@ -66,7 +65,6 @@ is dated 23 September 1850. The information it contains is shown below.
   - Carl Friedrich Gottlieb Krückeberg, tailor in Beerenbusch
   - Phlippine Leonore Bleeken{sup}`*`, of No. 11 Evesen
   - Beerenbusch
-  - 
   - + Hans Heinrich Wilharm, #11 Evesen
     + Johann Heinrich Deerberg, #6 Evesen,
     + Jobst Heinrich Krückeberg, Beerenbusch.
@@ -74,7 +72,6 @@ is dated 23 September 1850. The information it contains is shown below.
 * - C
   - 29 April 1821
   - Carl Friedrich Krückeberg
-  - 
   - 
   - 
   - 
@@ -87,7 +84,6 @@ is dated 23 September 1850. The information it contains is shown below.
   - Anna Katharine Drinckuth
   - Evesen
   - 
-  - 
   - legitimate 3rd child, 3rd daughter
 * - Ba
   - 6 Jan. 1811
@@ -95,7 +91,6 @@ is dated 23 September 1850. The information it contains is shown below.
   - Friedrich Wilhelm Weiland, Kolon at No. 20 Evesen
   - Anna Katharine Drinckuth
   - Evesen
-  - 
   - + Dorothea Deerberg, #6 Evesen
     + Katharine Leonore Kuhlmann, #3 Evesen.
   - 
@@ -107,14 +102,12 @@ is dated 23 September 1850. The information it contains is shown below.
   - Petzen
   - 
   - 
-  - 
 * - B
   - 4 Feb 1835
   - Carl Heinrich Wilhelm Krückeberg
   - Carl Friedrich Krückeberg
   - Luise Dorothea née Weiland
   - Petzen 
-  - 
   - 
   - 
 * - Ba
@@ -125,14 +118,12 @@ is dated 23 September 1850. The information it contains is shown below.
   - Petzen 
   - 
   - 
-  - 
 * - B
   - 15 Oct 1837
   - Caroline Philippine Krückeberg
   - Carl Friedrich Krückeberg
   - Luise Dorothea née Weiland
   - Petzen 
-  - 
   - 
   - 
 * - Ba
@@ -143,14 +134,12 @@ is dated 23 September 1850. The information it contains is shown below.
   - Petzen 
   - 
   - 
-  - 
 * - B
   - 8 Sep 1840
   - Caroline Philippine Sophie Krückeberg
   - Carl Friedrich Krückeberg
   - Luise Dorothea née Weiland
   - Petzen 
-  - 
   - 
   - 
 * - Ba
@@ -161,14 +150,12 @@ is dated 23 September 1850. The information it contains is shown below.
   - Petzen 
   - 
   - 
-  - 
 * - B
   - 6 Sep 1843
   - Wilhelmine Christine Krückeberg
   - Carl Friedrich Krückeberg
   - Luise Dorothea née Weiland
   - Petzen 
-  - 
   - 
   - 
 * - Ba
@@ -179,14 +166,12 @@ is dated 23 September 1850. The information it contains is shown below.
   - Petzen 
   - 
   - 
-  - 
 * - B
   - 23 Jul 1846
   - Friederich Wilhelm Krückeberg
   - Carl Friedrich Krückeberg
   - Luise Dorothea née Weiland
   - Petzen 
-  - 
   - 
   - 
 * - Ba
@@ -197,14 +182,12 @@ is dated 23 September 1850. The information it contains is shown below.
   - Petzen 
   - 
   - 
-  - 
 * - C
   - 15 Apr 1849
   - Carl Heinrich Wilhelm Krückeberg
   - Carl Friedrich Krückeberg
   - Luise Dorothea née Weiland
   - Petzen 
-  - 
   - 
   - Confirmed on 1{sup}`st` Sunday after Easter
 * - B
@@ -215,14 +198,12 @@ is dated 23 September 1850. The information it contains is shown below.
   - Petzen 
   - 
   - 
-  - 
 * - Ba
   - 13 Feb 1850
   - Ernst Heinrich Krückeberg
   - Carl Friedrich Krückeberg
   - Luise Dorothea née Weiland
   - Petzen 
-  - 
   - 
   - 
 ```
