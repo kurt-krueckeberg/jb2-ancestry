@@ -99,7 +99,7 @@ is dated 23 September 1850. The information it contains is shown below.
   - + Dorothea Deerberg, #6 Evesen
     + Katharine Leonore Kuhlmann, #3 Evesen.
   -
- * - C
+* - C
   - 29 April 1821
   - Carl Friedrich Krückeberg
   - 
