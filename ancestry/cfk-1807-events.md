@@ -95,7 +95,7 @@ This event table is based exclusively on the information found in the
     
     **Father:** Kolon
 * - Ba
-  - 2 Jan. 1811
+  - 6 Jan. 1811
   - Luise Dorothea Weiland
   - Friedrich Wilhelm Weiland
   - Anna Katharine Drinckuth
