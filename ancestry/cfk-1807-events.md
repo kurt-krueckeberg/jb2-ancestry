@@ -222,7 +222,7 @@ is dated 23 September 1850. The information it contains is shown below.
   - 
 ```
 
-{sup}`*` - The **Bleeken** surname for Phlippine Leonore is in error. See
+{sup}`*` The **Bleeken** surname for Phlippine Leonore is in error. See
 [Proof Argument: The Identity of Philippine Eleonore, Wife of Carl Friedrich Gottlieb Krückeberg](proof-arg-philippine-eleonore-werkmeister.md).
 
 ## Petzen Records Event Table for the Family of Origin of Carl Friedrich Krückeberg
@@ -359,9 +359,9 @@ table, we also have a separate [Nachträge table](#nachtraege).
   - [1821 Carl Friedrich Krückeberg Confirmation](xref:genealogy/petzen/pet-c-1821a)
 ```
 
-{sup}`*` - an Einlieger was a lodger, someone who did have a house of his own, so he and his
+{sup}`*` an Einlieger was a lodger, someone who did have a house of his own, so he and his
            family resided on the holding of another family.\
-{sup}`**` - The **Bleeken** surname for Phlippine Leonore is in error. See
+{sup}`**` The **Bleeken** surname for Phlippine Leonore is in error. See
 [Proof Argument: The Identity of Philippine Eleonore, Wife of Carl Friedrich Gottlieb Krückeberg](proof-arg-philippine-eleonore-werkmeister.md).
 
 ```{note}
