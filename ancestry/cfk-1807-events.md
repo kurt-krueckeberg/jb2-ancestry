@@ -9,19 +9,21 @@ site:
 ::::{div}
 :class: col-page wide-page
 
-This page gathers on one page the Petzen church events for two prospective families, so they can be
-compared by scrolling rather than by switching between pages:
+This page puts on one page every event table from the former pages for Carl Friedrich Krückeberg (b. 1807)
+and his prospective father Carl Friedrich Gottlieb Krückeberg (1779–1838), so they can be compared by
+scrolling rather than by switching between pages:
 
-1. [Carl Friedrich Krückeberg (b. 1807)](#cfk-family-record-table), the emigrant of 1850, in two event tables: one from his 1850 family record and [one from the Petzen church records](#cfk-petzen-event-table).
-2. [Carl Friedrich Gottlieb Krückeberg (1779–1838)](#cfgk-family-event-table), his prospective father, from the Petzen parish registers.
-3. [Correlation](#cfk-cfgk-correlation): the specific points where the two families' records agree or disagree.
+1. [Carl Friedrich Krückeberg (b. 1807)](#cfk-family-record-table): his family record table, the Petzen
+   records event table, and its Nachträge table.
+2. [Carl Friedrich Gottlieb Krückeberg (1779–1838)](#event-table-petzen-cfg-krueckeberg-family): his event
+   table and Nachträge table.
+3. [Correlation](#cfk-cfgk-correlation): the specific points where the records agree or disagree.
 
-Each family keeps its own table, so that the pattern within one household (house number, status,
-occupation, sponsors) stays visible. **This is work in progress:** the tables assemble evidence for the
-hypothesis that Carl Friedrich Gottlieb was the father of Carl Friedrich (b. 1807); they do not yet prove it.
+**This is work in progress:** the tables assemble evidence for the hypothesis that Carl Friedrich Gottlieb
+was the father of Carl Friedrich (b. 1807); they do not yet prove it.
 
 (cfk-family-record-table)=
-## 1. Event Table for Family of Carl Friedrich Krückeberg (1807-185?)
+## Event Table for Family of Carl Friedrich Krückeberg (1807-185?)
 
 This event table is based exclusively on the information found in the
 [Family Record of the Emigrant Carl Friedrich Krückeberg](xref:genealogy/derived-church-records/fs-cfk).
@@ -223,10 +225,28 @@ is dated 23 September 1850. The information it contains is shown below.
 {sup}`*` — The **Bleeken** surname for Phlippine Leonore is in error. See
 [Proof Argument: The Identity of Philippine Eleonore, Wife of Carl Friedrich Gottlieb Krückeberg](proof-arg-philippine-eleonore-werkmeister.md).
 
-(cfk-petzen-event-table)=
-### Petzen Records Event Table for the Carl Friedrich Gottlieb Krückeberg Family
+## Petzen Records Event Table for the Carl Friedrich Gottlieb Krückeberg Family
 
-This second event table for Carl Friedrich (b. 1807) is based on the actual Petzen church records.
+(cfgk-frequency)=
+### Frequency of Krückebergs in the Petzen Records
+
+Reviewing the Petzen records from the early part of the 18th century into the early part of the 19th century, we find that
+there are not many Krückeberg records because there were not that many Krückeberg families in the Petzen parish.
+This greatly aids finding the prior generation to Johann Heinrich and Carl Friedrich Krückeberg. However, it
+doesn’t eliminate the requirement of examining every page of the church register, which is unindexed and
+has no table of contents.
+
+We can immediately look for those Krückebergs that lived at the same address, had the same parents, whose father
+has the same occupation and the same status (Stand in German), had common baptism sponsors, etc.
+We can use the same technique to find the prior generation.
+
+Especially helpful in confirming the individual in different records is the Nachträge (addenda) that is sometime
+occurred in the margins of a record that references past of future church ceremonies involving a individual
+and sometimes their parents. So in addition to the event table, we also have a separate [Nachträge
+table](#nachtraege).
+
+(cfgk-family-event-table)=
+### Event Table
 
 ```{flat-table} Petzen Parish Records Event Table for Carl Friedrich Gottlieb Krückeberg Family
 :header-rows: 1
@@ -330,42 +350,78 @@ This second event table for Carl Friedrich (b. 1807) is based on the actual Petz
 {sup}`**` - The **Bleeken** surname for Phlippine Leonore is in error. See
 [Proof Argument: The Identity of Philippine Eleonore, Wife of Carl Friedrich Gottlieb Krückeberg](proof-arg-philippine-eleonore-werkmeister.md).
 
+### Comments
 
+The event table shows that for each of the three children born to Carl Friedrich Gottlieb
+Krückeberg and Philippine Leonore Werkmeister (or to Philippine Leonore Bleeke as her name is
+recorded baptism records of her 2nd and 3rd children, a contradication that will be explained
+later), we find:
 
-## 2. Event Table for the Carl Friedrich Gottlieb Krückeberg Family (1779–1838)
+- the village of **Berenbush** is the same.
+- the father’s status as Einlieger is the same in the first two baptism records
+- the father’s occupation of tailor is the same in the 2nd and 3rd baptism records.
 
-(cfgk-frequency)=
-### Frequency of Krückebergs in the Petzen Records
+Since the baptism records for Carl Friedrich and Caroline Dorothee Krückeberg give their birth
+order and their birth order among the sons or daughters, we know that between 1803, when their
+first child was born, and 1812, whhen their was 1812, no other children were born. While I have
+examined every single Petzen birth-baptism record between 1803 and 1813, this birth-order fact
+provides a double check that guarantees no other births to this couple were inadvertently
+overlooked. Furthermore, since all baptism records after 1812 were carefully examined and no
+further births to this couples were found recorded, we have the entire family.
 
-Reviewing the Petzen records from the early part of the 18th century into the early part of the 19th century, we find that
-there are not many Krückeberg records because there were not that many Krückeberg families in the Petzen parish.
-This greatly aids finding the prior generation to Johann Heinrich and Carl Friedrich Krückeberg. However, it
-doesn’t eliminate the requirement of examining every page of the church register, which is unindexed and
-has no table of contents.
+## Nachträge Table
 
-We can immediately look for those Krückebergs that lived at the same address, had the same parents, whose father
-has the same occupation and the same status (Stand in German), had common baptism sponsors, etc.
-We can use the same technique to find the prior generation.
+```{flat-table} Nachträge table for [](#cfgk-family-event-table)
+:header-rows: 1
 
-Especially helpful in confirming the individual in different records is the Nachträge (addenda) that is sometime
-occurred in the margins of a record that references past of future church ceremonies involving a individual
-and sometimes their parents. So in addition to the event table, we also have a separate [Nachträge
-table](#nachtraege).
+* - Name of Subject
+  - Source Record
+  - Referenced Ceremony
+  - Nachtrag Text
+* - Carl Friedrich Gottlieb Krückeberg
+  - [1779 Carl Friderich Gottlieb Kruckeberg Baptism](xref:genealogy/petzen/pet-b-1779b)
+  - Baptism
+  - „get. 18.4.1779“
+    (baptized 18 Mar. 1779)
+* - Carl Friedrich Gottlieb Krückeberg
+  - [1779 Carl Friderich Gottlieb Kruckeberg Baptism](xref:genealogy/petzen/pet-b-1779b)
+  - Marriage
+  - „cop. 13.3.03“
+    (married 13 Mar. 1803)
+* - Caroline Dorothee Krückeberg
+  - [1812 Carloline Dorothee Krückeberg Baptism](xref:genealogy/petzen/pet-b-1812a)
+  - Marriage
+  - „cop. 25.10.35“
+    (married 15 Oct. 1835)
+* - Caroline Dorothee Krückeberg
+  - [1812 Carloline Dorothee Krückeberg Baptism](xref:genealogy/petzen/pet-b-1812a)
+  - Death
+  - „gest.14.12.69“
+    (died 14 Dec. 1869)
+```
 
-:::{admonition} TODO
-:class: dropdown
+---
+
+**Carl Friedrich Gottlieb Krückeberg (1779-1838) Family Events** (the sections below are from the former page for Carl Friedrich Gottlieb Krückeberg)
 
 To make sense of these recorded church events, it's necessary to understand the
-significance of certain terms found in the records. Read:
+significance of certain terms found in the records.
+
+**TODO:** Read:
 
 - [Background History of Schaumburg-Lippe](https://chatgpt.com/share/6aea106d-5a0c-83e9-853a-9d47211ec0ed)
 - [Meierrecht and Anerbenrechs](../laws/laws.md).
-:::
 
-(cfgk-family-event-table)=
-### Event Table
+## The Meierrecht and Anerbenrecht
 
-```{flat-table} Petzen Parish Records Event Table for the Carl Friedrich Gottlieb Krückeberg Family
+**DOES THIS SECTION STILL BELONG?**
+
+(event-table-petzen-cfg-krueckeberg-family)=
+## Event Table for the Carl Friedrich Gottlieb Krückeberg Family
+
+Petzen Parish Records Event Table for Carl Friedrich Krückeberg Family
+
+```{flat-table}
 :header-rows: 1
 :class: wide-table
 :widths: 3 6 12 13 9 9 3 5 15 18 7
@@ -410,7 +466,7 @@ significance of certain terms found in the records. Read:
   - Father: Einlieger
   - [petzen:PET-B-1803c.xml](xref:genealogy/petzen/pet-b-1803c)
 
-* - Ba
+* - Bp
   - 11 Dec. 1803
   - Christine Philippine Krückeberg
   - Carl Friedrich Krückeberg
@@ -440,7 +496,7 @@ significance of certain terms found in the records. Read:
     Mother from no. 11 Evesen
   - [petzen:PET-B-1807a.xml](xref:genealogy/petzen/pet-b-1807a)
 
-* - Ba
+* - Bp
   - 24 May 1807
   - Carl Friedrich Krückeberg
   - Carl Friedrich Gottlieb Krückeberg
@@ -472,7 +528,7 @@ significance of certain terms found in the records. Read:
     {ref}`Nachträge exists for her and her father <nachtraege>`
   - [petzen:PET-B-1812a.xml](xref:genealogy/petzen/pet-b-1812a)
 
-* - Ba
+* - Bp
   - 6 Dec. 1812
   - Caroline Dorothee Krückeberg
   - Carl Friedrich Gottlieb Krückeberg
@@ -538,7 +594,7 @@ were inadvertently overlooked. Furthermoe, since all baptism records after 1812 
 further births to this couples were found recorded, we have the entire family.
 
 (nachtraege)=
-### Nachträge Table
+## Nachträge Table
 
 The baptism record for Caroline Dorothee Krückeberg contains Nachträge, mariginal addenda, that lists
 her future marriage and burial and death dates as well as her father’s exact baptism date. Having her
@@ -546,7 +602,7 @@ father’s baptism dates allows us to immediately locate his birth record and de
 where they lived—​not to mention other details his baptism record might have. It provides the connecting
 link to the prior generation, the proof of who his parent’s are.
 
-```{flat-table} Nachträge table for [](#cfgk-family-event-table)
+```{flat-table} Nachträge table for [event-table-petzen-cfg-krueckeberg-family](#event-table-petzen-cfg-krueckeberg-family)
 :header-rows: 1
 
 * - Name of Subject
@@ -554,52 +610,32 @@ link to the prior generation, the proof of who his parent’s are.
   - Referenced Ceremony
   - Nachtrag Text
 * - Carl Friedrich Gottlieb Krückeberg
-  - [1779 Carl Friderich Gottlieb Kruckeberg Baptism](xref:genealogy/petzen/pet-b-1779b)
-  - Baptism
-  - „get. 18.4.1779“
-    (baptized 18 Mar. 1779)
-* - Carl Friedrich Gottlieb Krückeberg
-  - [1779 Carl Friderich Gottlieb Kruckeberg Baptism](xref:genealogy/petzen/pet-b-1779b)
-  - Marriage
-  - „cop. 13.3.03“
-    (married 13 Mar. 1803)
-* - Carl Friedrich Gottlieb Krückeberg
   - [1803 Carl Friedrich Gottlieb Krückeberg Marriage](xref:genealogy/petzen/pet-m-1803a)
   - Baptism
-  - „get. 18.4.79“
-    (baptized 18 Mar. 1779)
+  - get. 18.4.79
+    (Baptized 18 Mar. 1779)
 * - Carl Friedrich Gottlieb Krückeberg
   - [1803 Carl Friedrich Gottlieb Krückeberg Marriage](xref:genealogy/petzen/pet-m-1803a)
   - Death
-  - „gest. 13.5.38“
-    (died 13 May 1838)
+  - gest. 13.5.38
+    (Died 13 May 1838)
 * - Caroline Dorothee Krückeberg
   - [1812 Carloline Dorothee Krückeberg Baptism](xref:genealogy/petzen/pet-b-1812a)
   - Marriage
-  - „cop. 25.10.35“
-    (married 15 Oct. 1835)
+  - "Married 15 Oct. 1835G"
 * - Caroline Dorothee Krückeberg
   - [1812 Carloline Dorothee Krückeberg Baptism](xref:genealogy/petzen/pet-b-1812a)
   - Death
-  - „gest.14.12.69“
-    (died 14 Dec. 1869)
+  - "Died 14 Dec. 1869"
 ```
 
-:::{attention} To check
-This table merges the two Nachträge tables that were on the former separate pages. They did not fully agree:
-
-- One listed the 1779 baptism record as the source of the „get.“ and „cop.“ notes; the other listed the 1803
-  marriage record. Both are kept above until the originals are re-checked.
-- „get. 18.4.79“ reads as 18 **April** 1779, but the translation gives 18 March.
-- „cop. 25.10.35“ reads as 25 October 1835, but the translation gives 15 October.
-:::
-
+---
 
 (cfk-cfgk-correlation)=
-## 3. Correlation
+## Correlation
 
 The points below compare the [family record table](#cfk-family-record-table) for Carl Friedrich (b. 1807)
-with the [Petzen records event table](#cfk-petzen-event-table) for Carl Friedrich (b. 1807). Each point names
+with the [Petzen records event table](#cfgk-family-event-table) for Carl Friedrich (b. 1807). Each point names
 the rows to compare.
 
 ```{flat-table} Correlation of the 1850 Family Record with the Petzen Parish Records
@@ -655,5 +691,8 @@ Still open:
   confused with him (see [Frequency of Krückebergs in the Petzen Records](#cfgk-frequency)).
 - The confirmation date discrepancy above, and the 1817 confirmation date for Christine Philippine
   (Quasimodogeniti 1817 fell on 13 April, not 6 April, which was Easter Sunday).
-- The [Nachträge discrepancies](#nachtraege) for Carl Friedrich Gottlieb's own baptism date.
+- The two Nachträge tables do not fully agree. One gives the 1779 baptism record as the source of the
+  „get.“ and „cop.“ notes; the [other](#nachtraege) gives the 1803 marriage record. „get. 18.4.79“ reads as
+  18 **April** 1779, but both translate it as 18 March. „cop. 25.10.35“ reads as 25 October 1835, but one
+  table translates it as 15 October.
 ::::
