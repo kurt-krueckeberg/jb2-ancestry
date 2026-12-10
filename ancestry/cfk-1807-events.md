@@ -250,9 +250,6 @@ occurred in the margins of a record that references past of future church ceremo
 and sometimes their parents. So in addition to the event table, we also have a separate [Nachträge
 table](#nachtraege).
 
-**TODO:** Move this statement where it better fits:
-Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg born in 1807.
-
 ### Event Table
 
 ```{flat-table} Petzen Parish Records Event Table for Carl Friedrich Gottlieb Krückeberg Family
@@ -273,7 +270,7 @@ Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg
 * - B
   - 7 Dec. 1803
   - Christine Philippine Krückeberg
-  - Carl Friedrich Krückeberg, Einlieger{sup}`**`
+  - Carl Friedrich Krückeberg, Einlieger{sup}`*`
   - Philippine Werkmeister
   - Evesen
   - 
@@ -283,7 +280,7 @@ Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg
 * - Ba
   - 11 Dec. 1803
   - Christine Philippine Krückeberg
-  - Carl Friedrich Krückeberg, Einlieger{sup}`**`
+  - Carl Friedrich Krückeberg, Einlieger{sup}`*`
   - Philippine Werkmeister
   - Evesen
   - 
@@ -294,8 +291,8 @@ Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg
 * - B
   - 21 May 1807
   - Carl Friedrich Krückeberg
-  - Carl Friedrich Gottlieb Krückeberg, Einlieger{sup}`**`, tailor
-  - Philippine Lenore née Bleeken{sup}`*`
+  - Carl Friedrich Gottlieb Krückeberg, Einlieger{sup}`*`, tailor
+  - Philippine Lenore née Bleeken{sup}`**`
     from # 11 Evesen
   - Berenbusch
   - 14
@@ -306,8 +303,8 @@ Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg
 * - Ba
   - 24 May 1807
   - Carl Friedrich Krückeberg
-  - Carl Friedrich Gottlieb Krückeberg, Einlieger{sup}`**`, tailor
-  - Philippine Lenore née Bleeken{sup}`*`
+  - Carl Friedrich Gottlieb Krückeberg, Einlieger{sup}`*`, tailor
+  - Philippine Lenore née Bleeken{sup}`**`
     from # 11 Evesen
   - Berenbusch
   - 14
@@ -320,7 +317,7 @@ Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg
   - 2 Dec. 1812
   - Caroline Dorothee Krückeberg
   - Carl Friedrich Gottlieb Krückeberg
-  - Philippine Leonore  née Bleeken{sup}`*`
+  - Philippine Leonore  née Bleeken{sup}`**`
     from n. 11 Evesen
   - Berenbusch
   - 18
@@ -333,7 +330,7 @@ Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg
   - 6 Dec. 1812
   - Caroline Dorothee Krückeberg
   - Carl Friedrich Gottlieb Krückeberg
-  - Philippine Leonore née Bleeken{sup}`*`
+  - Philippine Leonore née Bleeken{sup}`**`
     from n. 11 Evesen
   - Berenbusch
   - 18
@@ -363,10 +360,11 @@ Carl Friedrich Gottlieb Krückeberg was the father of Carl Friedrich Krückeberg
   - [1821 Carl Friedrich Krückeberg Confirmation](xref:genealogy/petzen/pet-c-1821a)
 ```
 
-{sup}`*` — The **Bleeken** surname for Phlippine Leonore is in error. See
-[Proof Argument: The Identity of Philippine Eleonore, Wife of Carl Friedrich Gottlieb Krückeberg](proof-arg-philippine-eleonore-werkmeister.md).
-{sup}`**` — an Einlieger was a lodger, someone who did have a house of his own, so he and his
+{sup}`*` - an Einlieger was a lodger, someone who did have a house of his own, so he and his
            family resided on the holding of another family.
+{sup}`**` - The **Bleeken** surname for Phlippine Leonore is in error. See
+[Proof Argument: The Identity of Philippine Eleonore, Wife of Carl Friedrich Gottlieb Krückeberg](proof-arg-philippine-eleonore-werkmeister.md).
+
 ### Comments
 
 The event table shows that for each of the three children born to Carl Friedrich Gottlieb
