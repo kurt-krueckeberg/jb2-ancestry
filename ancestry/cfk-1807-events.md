@@ -33,7 +33,7 @@ This event table is based exclusively on the information found in the
   - **D**
 ```
 
-### Family Record of Immigrant Event Table for Carl Friedrich Krückeberg Family
+### Facts Found in Family Record of Emigrant Carl Friedrich Krückeberg
 
 ```{flat-table} "Family Record of Immigrant" Event Table for Carl Friedrich Krückeberg Family
 :header-rows: 1
