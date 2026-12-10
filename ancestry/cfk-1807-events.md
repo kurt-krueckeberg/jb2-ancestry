@@ -82,14 +82,6 @@ is dated 23 September 1850. The information it contains is shown below.
     + Johann Heinrich Deerberg, #6 Evesen,
     + Jobst Heinrich Krückeberg, Beerenbusch.
   - 
-* - C
-  - 29 April 1821
-  - Carl Friedrich Krückeberg
-  - 
-  - 
-  - 
-  - 
-  - Confirmed on 1{sup}`st` Sunday after Easter.
 * - B
   - 2 Jan. 1811
   - Luise Dorothea Weiland
@@ -106,7 +98,15 @@ is dated 23 September 1850. The information it contains is shown below.
   - Evesen
   - + Dorothea Deerberg, #6 Evesen
     + Katharine Leonore Kuhlmann, #3 Evesen.
+  -
+ * - C
+  - 29 April 1821
+  - Carl Friedrich Krückeberg
   - 
+  - 
+  - 
+  - 
+  - Confirmed on 1{sup}`st` Sunday after Easter.
 * - M
   - 16 Nov 1834
   - Carl Friedrich Krückeberg & Luise Dorothea Weiland
