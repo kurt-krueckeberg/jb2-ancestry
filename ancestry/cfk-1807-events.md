@@ -387,12 +387,12 @@ children, a contradication that will be explained later), we find:
 
 Since the baptism records for Carl Friedrich and Caroline Dorothee Krückeberg give their birth order and their
 birth order among the sons or daughters, we know that between 1803, when their first child was born, and 1812,
-whhen their was 1812, no other children were born. While I have examined every single Petzen birth-baptism record
+when their was 1812, no other children were born. While I have examined every single Petzen birth-baptism record
 between 1803 and 1813, this birth-order fact provides a double check that guarantees no other births to this couple
 were inadvertently overlooked. Furthermoe, since all baptism records after 1812 were carefully examined and no
 further births to this couples were found recorded, we have the entire family.
 
-### Comments
+### Conclusion: 
 
 The event table shows that for each of the three children born to Carl Friedrich Gottlieb
 Krückeberg and Philippine Leonore Werkmeister (or to Philippine Leonore Bleeke as her name is
@@ -405,11 +405,12 @@ later), we find:
 
 Since the baptism records for Carl Friedrich and Caroline Dorothee Krückeberg give their birth
 order and their birth order among the sons or daughters, we know that between 1803, when their
-first child was born, and 1812, whhen their was 1812, no other children were born. While I have
-examined every single Petzen birth-baptism record between 1803 and 1813, this birth-order fact
-provides a double check that guarantees no other births to this couple were inadvertently
-overlooked. Furthermore, since all baptism records after 1812 were carefully examined and no
-further births to this couples were found recorded, we have the entire family.
+first child was born, and 1812, when their last child was born, no other children were born.
+While I have examined every single Petzen birth-baptism record between 1803 and 1813, this
+birth-order fact provides a double check that guarantees no other births to this couple were
+inadvertently overlooked. Furthermore, all baptism records after 1812 were carefully examined
+and no further births to this couple were found recorded. Therefore we have the entire family
+of Carl Friedrich Gottlieb Krüceberg and his wife Philippine Eleonore Werkmeister.
 
 ## Nachträge Table
 
