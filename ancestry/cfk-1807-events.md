@@ -11,11 +11,16 @@ site:
 
 This page contains: 
 
-1. [Carl Friedrich Krückeberg (b. 1807)](#cfk-family-record-table): his family record table, the Petzen
-   records event table, and its Nachträge table.
-2. [Carl Friedrich Gottlieb Krückeberg (1779–1838)](#cfgk-family-event-table): notes,
-   observations and his Nachträge table. His family's events are in the Petzen records event table above.
+1. [Carl Friedrich Krückeberg (b. 1807)](#cfk-family-record-table): 
+   - events based on the "Family record of the emigrant Carl Friedrich Kr[ckeberg"
+   - correlated events based on the Petzen church records we have to date
+   - events listed in the Nachträge found in those correlated events
+2. [Carl Friedrich Gottlieb Krückeberg (1779–1838)](#cfgk-family-event-table):
+   - correlated events based on the Petzen church records 
+   - events listed in the Nachträge found in those correlated events
 3. [Correlation](#cfk-cfgk-correlation): the specific points where the records agree or disagree.
+
+**TODO**: Does it contain anything else?
 
 **This is work in progress:** the tables assemble evidence for the hypothesis that Carl Friedrich Gottlieb
 was the father of Carl Friedrich (b. 1807); they do not yet prove it.
