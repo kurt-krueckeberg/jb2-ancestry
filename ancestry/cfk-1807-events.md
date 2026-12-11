@@ -364,8 +364,8 @@ table, we also have a separate [Nachträge table](#nachtraege).
   - [1821 Carl Friedrich Krückeberg Confirmation](xref:genealogy/petzen/pet-c-1821a)
 ```
 
-{sup}`*` an Einlieger was a lodger, someone who did have a house of his own, so he and his
-           family resided on the holding of another family.\
+{sup}`*` an **Einlieger** was a lodger, someone who did have a house of his own, so he and his
+family resided on the holding of another family.\
 {sup}`**` The **Bleeken** surname for Phlippine Leonore is in error. See
 [Proof Argument: The Identity of Philippine Eleonore, Wife of Carl Friedrich Gottlieb Krückeberg](proof-arg-philippine-eleonore-werkmeister.md).
 
@@ -383,7 +383,7 @@ children, a contradication that will be explained later), we find:
 
 - village of Berenbush is the same.
 - the father’s status as Einlieger is the same in the first two baptism records
-- the father’s occupation oftailor is the same in the 2nd and 3rd baptism records.
+- the father’s occupation of tailor is the same in the 2nd and 3rd baptism records.
 
 Since the baptism records for Carl Friedrich and Caroline Dorothee Krückeberg give their birth order and their
 birth order among the sons or daughters, we know that between 1803, when their first child was born, and 1812,
