@@ -4,6 +4,9 @@
 
 This is at the bottom of ancestry/cfk-1807-events.md
 
+We then need the event table for the family of origin of Carl Friedrich Krückeberg's father, Carl Friedrich
+Gottlieb Krückeberg, born 1779.
+
 ## Combine the files under "Analysis II"
 
 Combine the files under "Analysis II" like I combined the files under "Analysis I".
