@@ -280,7 +280,7 @@ link to the prior generation, the proof of who his parent’s are.
   - Record Page(s)
 * - M
   - 13 Mar. 1803
-  - Carl Friedrich Gottlieb Krüceberg & Philippine Eleonore Werkmeister
+  - Carl Friedrich Gottlieb Krückeberg & Philippine Eleonore Werkmeister
   - not given
   - not given
   - Groom: Berenbusch #10\
