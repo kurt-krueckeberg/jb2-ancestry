@@ -362,6 +362,18 @@ table, we also have a separate [Nachträge table](#nachtraege).
   - Berenbusch #14
   - Confirmed: Quasimodogeniti Sunday, 1821
   - [1821 Carl Friedrich Krückeberg Confirmation](xref:genealogy/petzen/pet-c-1821a)
+* - D
+  - 13 May 1838
+  - Carl Friedrich Gottlieb Krückeberg
+  - 
+  - 
+  - 
+  - 
+  - Death date from the Nachtrag „gest. 13.5.38“ on his 1803 marriage record. The death record itself
+    has not yet been located.
+
+    [Nachträge exists for him](#nachtraege)
+  - [1803 Carl Friedrich Gottlieb Krückeberg Marriage](xref:genealogy/petzen/pet-m-1803a) (Nachtrag)
 ```
 
 {sup}`*` an **Einlieger** was a lodger, someone who did have a house of his own, so he and his
@@ -412,37 +424,6 @@ inadvertently overlooked. Furthermore, all baptism records after 1812 were caref
 and no further births to this couple were found recorded. Therefore we have the entire family
 of Carl Friedrich Gottlieb Krüceberg and his wife Philippine Eleonore Werkmeister.
 
-## Nachträge Table
-
-```{flat-table} Nachträge table for [](#cfgk-family-event-table)
-:header-rows: 1
-
-* - Name of Subject
-  - Source Record
-  - Referenced Ceremony
-  - Nachtrag Text
-* - Carl Friedrich Gottlieb Krückeberg
-  - [1779 Carl Friderich Gottlieb Kruckeberg Baptism](xref:genealogy/petzen/pet-b-1779b)
-  - Baptism
-  - „get. 18.4.1779“
-    (baptized 18 Mar. 1779)
-* - Carl Friedrich Gottlieb Krückeberg
-  - [1779 Carl Friderich Gottlieb Kruckeberg Baptism](xref:genealogy/petzen/pet-b-1779b)
-  - Marriage
-  - „cop. 13.3.03“
-    (married 13 Mar. 1803)
-* - Caroline Dorothee Krückeberg
-  - [1812 Carloline Dorothee Krückeberg Baptism](xref:genealogy/petzen/pet-b-1812a)
-  - Marriage
-  - „cop. 25.10.35“
-    (married 15 Oct. 1835)
-* - Caroline Dorothee Krückeberg
-  - [1812 Carloline Dorothee Krückeberg Baptism](xref:genealogy/petzen/pet-b-1812a)
-  - Death
-  - „gest.14.12.69“
-    (died 14 Dec. 1869)
-```
-
 ---
 
 **Carl Friedrich Gottlieb Krückeberg (1779-1838) Family Events** (the sections below are from the former page for Carl Friedrich Gottlieb Krückeberg)
@@ -464,10 +445,20 @@ link to the prior generation, the proof of who his parent’s are.
   - Referenced Ceremony
   - Nachtrag Text
 * - Carl Friedrich Gottlieb Krückeberg
+  - [1779 Carl Friderich Gottlieb Kruckeberg Baptism](xref:genealogy/petzen/pet-b-1779b)
+  - Baptism
+  - „get. 18.4.1779“
+    (baptized 18 Mar. 1779)
+* - Carl Friedrich Gottlieb Krückeberg
   - [1803 Carl Friedrich Gottlieb Krückeberg Marriage](xref:genealogy/petzen/pet-m-1803a)
   - Baptism
   - get. 18.4.79
     (Baptized 18 Mar. 1779)
+* - Carl Friedrich Gottlieb Krückeberg
+  - [1779 Carl Friderich Gottlieb Kruckeberg Baptism](xref:genealogy/petzen/pet-b-1779b)
+  - Marriage
+  - „cop. 13.3.03“
+    (married 13 Mar. 1803)
 * - Carl Friedrich Gottlieb Krückeberg
   - [1803 Carl Friedrich Gottlieb Krückeberg Marriage](xref:genealogy/petzen/pet-m-1803a)
   - Death
@@ -476,11 +467,13 @@ link to the prior generation, the proof of who his parent’s are.
 * - Caroline Dorothee Krückeberg
   - [1812 Carloline Dorothee Krückeberg Baptism](xref:genealogy/petzen/pet-b-1812a)
   - Marriage
-  - "Married 15 Oct. 1835G"
+  - „cop. 25.10.35“
+    (married 15 Oct. 1835)
 * - Caroline Dorothee Krückeberg
   - [1812 Carloline Dorothee Krückeberg Baptism](xref:genealogy/petzen/pet-b-1812a)
   - Death
-  - "Died 14 Dec. 1869"
+  - „gest.14.12.69“
+    (died 14 Dec. 1869)
 ```
 
 ---
@@ -545,8 +538,8 @@ Still open:
   confused with him (see [Frequency of Krückebergs in the Petzen Records](#cfgk-frequency)).
 - The confirmation date discrepancy above, and the 1817 confirmation date for Christine Philippine
   (Quasimodogeniti 1817 fell on 13 April, not 6 April, which was Easter Sunday).
-- The two Nachträge tables do not fully agree. One gives the 1779 baptism record as the source of the
-  „get.“ and „cop.“ notes; the [other](#nachtraege) gives the 1803 marriage record. „get. 18.4.79“ reads as
-  18 **April** 1779, but both translate it as 18 March. „cop. 25.10.35“ reads as 25 October 1835, but one
+- The [Nachträge](#nachtraege) entries do not fully agree. The 1779 baptism record is given as the source of the
+  „get.“ and „cop.“ notes, and the 1803 marriage record as the source of a second „get.“ note. „get. 18.4.79“ reads as
+  18 **April** 1779, but both translate it as 18 March. „cop. 25.10.35“ reads as 25 October 1835, but the
   table translates it as 15 October.
 ::::
