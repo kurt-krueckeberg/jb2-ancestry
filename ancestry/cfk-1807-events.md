@@ -18,7 +18,9 @@ This page contains:
 2. [Carl Friedrich Gottlieb Krückeberg (1779–1838)](#cfgk-family-event-table):
    - correlated events based on the Petzen church records 
    - events listed in the Nachträge found in those correlated events
-3. [Correlation](#cfk-cfgk-correlation): the specific points where the records agree or disagree.
+3. [Family of origin of Carl Friedrich Gottlieb Krückeberg (b. 1779)](#cfgk-origin-section):
+   - the Petzen church records of the family he was born into, starting with his 1779 baptism
+4. [Correlation](#cfk-cfgk-correlation): the specific points where the records agree or disagree.
 
 **TODO**: Does it contain anything else?
 
@@ -250,8 +252,8 @@ baptism sponsors, etc.  We can use the same technique to find the prior generati
 Especially helpful in confirming the individual in different records is the Nachträge (addenda)
 that is sometime occurred in the margins of a record that references past of future church
 ceremonies involving a individual and sometimes their parents. These Nachträge are included in the
-event table below: an entry that comes from a Nachtrag says so in the Notes column, names the record
-it is written on, and keeps the original German. It is not part of the record of the event or ceremony
+event table below: each Nachtrag is shown in the Nachtrag (cross-link) column with its original German, a translation, the record
+it is written on, and the row it confirms. It is not part of the record of the event or ceremony
 itself. An event known only from a Nachtrag has its own row, marked "record not yet found".
 
 (nachtraege)=
@@ -267,7 +269,7 @@ link to the prior generation, the proof of who his parent’s are.
 ```{flat-table} Petzen Parish Records Event Table for Carl Friedrich Krückeberg Family of Origin
 :header-rows: 1
 :class: wide-table
-:widths: 3 6 13 19 11 8 18 14 9
+:widths: 3 6 12 15 10 8 13 11 14 8
 
 * - Event Type
   - Event Date
@@ -277,6 +279,7 @@ link to the prior generation, the proof of who his parent’s are.
   - Place
   - Sponsors
   - Notes
+  - Nachtrag (cross-link)
   - Record Page(s)
 * - M
   - 13 Mar. 1803
@@ -287,12 +290,9 @@ link to the prior generation, the proof of who his parent’s are.
     Bride: Evesen #11
   - 
   - **Note:** The groom’s residence is his residence at the time of marriage, not necessarily were the couple will live.
+  - On this record: „get. 18.4.79“ (baptized 18 Apr. 1779), see his baptism in the [family of origin table](#cfgk-origin-section); „gest. 13.5.38“ (died 13 May 1838), see the 13 May 1838 row below.
 
-    **From Nachtrag on this 1803 marriage record:** get. 18.4.79 (Baptized 18 Mar. 1779);
-    gest. 13.5.38 (Died 13 May 1838)
-
-    **From Nachtrag on the groom’s [1779 baptism record](xref:genealogy/petzen/pet-b-1779b):**
-    „get. 18.4.1779“ (baptized 18 Mar. 1779); „cop. 13.3.03“ (married 13 Mar. 1803)
+    On his [1779 baptism record](xref:genealogy/petzen/pet-b-1779b): „get. 18.4.1779“ (baptized 18 Apr. 1779) and „cop. 13.3.03“ (married 13 Mar. 1803), confirms this row.
   - [1803 Carl Friedrich Gottlieb Krückeberg Marriage](xref:genealogy/petzen/pet-m-1803a)
 * - B
   - 7 Dec. 1803
@@ -300,6 +300,7 @@ link to the prior generation, the proof of who his parent’s are.
   - Carl Friedrich Krückeberg, Einlieger{sup}`*`
   - Philippine Werkmeister
   - Evesen
+  - 
   - 
   - 
   - [1803 Christine Philippine Krückeberg Birth](xref:genealogy/petzen/pet-b-1803c)
@@ -312,6 +313,7 @@ link to the prior generation, the proof of who his parent’s are.
   - Mrs. Kruckeberg and\
     Weyland from Berenbusch
   - 
+  - 
   - [1803 Christine Philippine Krückeberg Birth](xref:genealogy/petzen/pet-b-1803c)
 * - B
   - 21 May 1807
@@ -323,6 +325,7 @@ link to the prior generation, the proof of who his parent’s are.
   - 
   - + 1st son, 2nd child
     + Mother from # 11 Evesen
+  - 
   - [1807 Carl Friedrich Krückeberg Baptism](xref:genealogy/petzen/pet-b-1807a)
 * - Ba
   - 24 May 1807
@@ -335,6 +338,7 @@ link to the prior generation, the proof of who his parent’s are.
     + Johann Heinrich Deerberg, n. [6] Evesen
     + Jobst Heinrich Krückeberg, Bärenbusch
   - Mother from # 11 Evesen
+  - 
   - [1807 Carl Friedrich Krückeberg Baptism](xref:genealogy/petzen/pet-b-1807a)
 * - B
   - 2 Dec. 1812
@@ -345,9 +349,7 @@ link to the prior generation, the proof of who his parent’s are.
   - Berenbusch #18
   - 
   - 3rd child, 2nd daughter
-
-    **From Nachtrag on her 1812 baptism record:** „cop. 25.10.35“ (married 15 Oct. 1835);
-    „gest.14.12.69“ (died 14 Dec. 1869)
+  - On this record: „cop. 25.10.35“ (married 25 Oct. 1835) and „gest.14.12.69“ (died 14 Dec. 1869), see the 1835 and 1869 rows below.
   - [1812 Carloline Dorothee Krückeberg Baptism](xref:genealogy/petzen/pet-b-1812a)
 * - Ba
   - 6 Dec. 1812
@@ -358,8 +360,8 @@ link to the prior generation, the proof of who his parent’s are.
   - Berenbusch #18
   - + Marie Dorothee Deerberg, n. 6 Evesen
     + Caroline Charolitte Sieckmeier, n. 4 in Evesen.
-  - **From Nachtrag on her 1812 baptism record:** „cop. 25.10.35“ (married 15 Oct. 1835);
-    „gest.14.12.69“ (died 14 Dec. 1869)
+  - 
+  - On this record: „cop. 25.10.35“ (married 25 Oct. 1835) and „gest.14.12.69“ (died 14 Dec. 1869), see the 1835 and 1869 rows below.
   - [1812 Carloline Dorothee Krückeberg Baptism](xref:genealogy/petzen/pet-b-1812a)
 * - C
   - 6 April 1817
@@ -367,7 +369,9 @@ link to the prior generation, the proof of who his parent’s are.
   - 
   - 
   - Berenbusch #18
+  - 
   - Confirmed: Quasimodogeniti Sunday, 1817
+  - 
   - [1817 Christine Philippine Krückeberg Confirmation](xref:genealogy/petzen/pet-c-1817a)
 * - C
   - 8 April 1821
@@ -375,7 +379,9 @@ link to the prior generation, the proof of who his parent’s are.
   - 
   - 
   - Berenbusch #14
+  - 
   - Confirmed: Quasimodogeniti Sunday, 1821
+  - 
   - [1821 Carl Friedrich Krückeberg Confirmation](xref:genealogy/petzen/pet-c-1821a)
 * - M
   - 25 Oct. 1835
@@ -384,10 +390,9 @@ link to the prior generation, the proof of who his parent’s are.
   - 
   - 
   - 
-  - **From Nachtrag on her 1812 baptism record:** „cop. 25.10.35“ (married 15 Oct. 1835)
-
-    Record not yet found.
-  - [1812 Carloline Dorothee Krückeberg Baptism](xref:genealogy/petzen/pet-b-1812a) (Nachtrag)
+  - 
+  - „cop. 25.10.35“ (married 25 Oct. 1835) on her [1812 baptism record](xref:genealogy/petzen/pet-b-1812a), see the 2 and 6 Dec. 1812 rows above.
+  - *record not yet found*
 * - D
   - 13 May 1838
   - Carl Friedrich Gottlieb Krückeberg
@@ -395,10 +400,9 @@ link to the prior generation, the proof of who his parent’s are.
   - 
   - 
   - 
-  - **From Nachtrag on his 1803 marriage record:** gest. 13.5.38 (Died 13 May 1838)
-
-    Record not yet found.
-  - [1803 Carl Friedrich Gottlieb Krückeberg Marriage](xref:genealogy/petzen/pet-m-1803a) (Nachtrag)
+  - 
+  - „gest. 13.5.38“ (died 13 May 1838) on his [1803 marriage record](xref:genealogy/petzen/pet-m-1803a), see the 13 Mar. 1803 row above.
+  - *record not yet found*
 * - D
   - 14 Dec. 1869
   - Caroline Dorothee Krückeberg
@@ -406,12 +410,12 @@ link to the prior generation, the proof of who his parent’s are.
   - 
   - 
   - 
-  - **From Nachtrag on her 1812 baptism record:** „gest.14.12.69“ (died 14 Dec. 1869)
-
-    Record not yet found.
-  - [1812 Carloline Dorothee Krückeberg Baptism](xref:genealogy/petzen/pet-b-1812a) (Nachtrag)
+  - 
+  - „gest.14.12.69“ (died 14 Dec. 1869) on her [1812 baptism record](xref:genealogy/petzen/pet-b-1812a), see the 2 and 6 Dec. 1812 rows above.
+  - *record not yet found*
 ```
 
+*record not yet found*: the event is known only from a Nachtrag written on another record; the church record of the event itself has not yet been located.\
 {sup}`*` an **Einlieger** was a lodger, someone who did have a house of his own, so he and his
 family resided on the holding of another family.\
 {sup}`**` The **Bleeken** surname for Phlippine Leonore is in error. See
@@ -459,6 +463,94 @@ birth-order fact provides a double check that guarantees no other births to this
 inadvertently overlooked. Furthermore, all baptism records after 1812 were carefully examined
 and no further births to this couple were found recorded. Therefore we have the entire family
 of Carl Friedrich Gottlieb Krüceberg and his wife Philippine Eleonore Werkmeister.
+
+(cfgk-origin-section)=
+## Petzen Records Event Table for the Family of Origin of Carl Friedrich Gottlieb Krückeberg (b. 1779)
+
+This table goes back one more generation: to the family into which Carl Friedrich Gottlieb Krückeberg, the
+groom of 13 March 1803, was born. Its rows come from the event table for
+[Johann Heinrich Krückeberg (1744–1822)](jhk-1744-events.md), which also lists his first marriage (1761), the
+children of that marriage, and his third marriage (1802). Only the events of the family into which Carl
+Friedrich Gottlieb was born are repeated here.
+
+The link between this table and the one above is the pair of Nachträge on the 1779 baptism and the 1803
+marriage: each record names the date of the other.
+
+```{flat-table} Petzen Parish Records Event Table for the Family of Origin of Carl Friedrich Gottlieb Krückeberg
+:header-rows: 1
+:class: wide-table
+:widths: 3 6 12 15 10 8 13 11 14 8
+
+* - Event Type
+  - Event Date
+  - Name of Subject
+  - Father
+  - Mother
+  - Place
+  - Sponsors
+  - Notes
+  - Nachtrag (cross-link)
+  - Record Page(s)
+* - M
+  - 7 Nov. 1773
+  - Johann Heinrich Krückeberg & Ilse Anna Maria Elisebeth Schakel
+  - 
+  - 
+  - Groom: Berenbusch\
+    Bride: Päpinghausen (parish Frille)
+  - 
+  - 
+  - 
+  - [1773 Johann Heinrich Krückeberg Marriage](xref:genealogy/petzen/pet-m-1773a)
+* - Ba
+  - 10 Sep. 1775
+  - Anna Christina Maria Krückeberg
+  - Johann Heinrich Krückeberg
+  - Anna Maria Elisabeth Schekel
+  - Berenbusch
+  - the young Mostin from Berenbusch
+  - 
+  - 
+  - [1775 Anna Christina Maria Krückeberg Baptism](xref:genealogy/petzen/pet-b-1775b)
+* - Ba
+  - 18 Apr. 1779
+  - Carl Friedrich Gottlieb Krückeberg
+  - Johann Heinrich Krückeberg
+  - Anna Maria née Schekel
+  - Berenbusch
+  - Otto Rösener, estate administrator on the Höckersau (Höcker’s estate)
+  - 
+  - On this record: „cop. 13.3.03“ (married 13 Mar. 1803), see the 13 Mar. 1803 marriage in the
+    [table above](#cfgk-family-event-table).
+
+    On his [1803 marriage record](xref:genealogy/petzen/pet-m-1803a): „get. 18.4.79“ (baptized 18 Apr. 1779),
+    confirms this row.
+  - [1779 Carl Friedrich Gottlieb Krückeberg Baptism](xref:genealogy/petzen/pet-b-1779b)
+* - Ba
+  - 13 Jan. 1782
+  - Johann Sophie Charlotte Krückeberg
+  - Johann Heinrich Krückeberg
+  - Anna Maria Elisabeth Schäkel
+  - 
+  - + Johanna Sophie Margdelena Wilkening, Hockers Aue
+    + Sophie Charlotte Rösener, Petzen
+  - 
+  - 
+  - [1782 Johann Sophie Charlotte Krückeberg Baptism](xref:genealogy/petzen/pet-b-1782a)
+* - D
+  - 21 Mar. 1822
+  - Johann Heinrich Krückeberg
+  - 
+  - 
+  - Bärenbusch #10
+  - 
+  - + Cause of death: debility of old age
+    + Status: Leibzüchter at #10 Bärenbusch
+    + Age: 78 years, 2 months, 3 weeks
+    + Survivors: 2 sons
+  - 
+  - [1822 Johann Heinrich Krückeberg Death](xref:genealogy/petzen/pet-d-1822a)
+```
 
 ---
 
@@ -522,8 +614,8 @@ Still open:
   confused with him (see [Frequency of Krückebergs in the Petzen Records](#cfgk-frequency)).
 - The confirmation date discrepancy above, and the 1817 confirmation date for Christine Philippine
   (Quasimodogeniti 1817 fell on 13 April, not 6 April, which was Easter Sunday).
-- The Nachträge in the [Petzen records event table](#cfgk-family-event-table) do not fully agree. The 1779 baptism record is given as the source of the
-  „get.“ and „cop.“ notes, and the 1803 marriage record as the source of a second „get.“ note. „get. 18.4.79“ reads as
-  18 **April** 1779, but both translate it as 18 March. „cop. 25.10.35“ reads as 25 October 1835, but it is
-  translated as 15 October.
+- The 1779 baptism record is given as the source of both a „get.“ and a „cop.“ note, and the 1803 marriage record
+  as the source of a second „get.“ note. This should be checked against the two records. (The earlier translations
+  „18 Mar. 1779“ and „15 Oct. 1835“ were corrected to 18 Apr. 1779 and 25 Oct. 1835: the 1779 baptism is dated
+  18 April 1779 in the [family of origin table](#cfgk-origin-section).)
 ::::
