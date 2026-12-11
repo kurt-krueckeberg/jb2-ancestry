@@ -503,12 +503,6 @@ the rows to compare.
   - Hans Heinrich Wilharm, n. 11 Evesen; Johann Heinrich Deerberg, n. [6] Evesen;
     Jobst Heinrich Krückeberg, Bärenbusch
   - Agree, all three. Wilharm shares No. 11 Evesen with the mother's stated origin.
-* - Confirmation
-  - C 29 April 1821, 1st Sunday after Easter
-  - C 8 April 1821, Quasimodogeniti Sunday
-  - **Dates disagree.** Quasimodogeniti _is_ the 1st Sunday after Easter. Easter 1821 fell on 22 April,
-    so Quasimodogeniti was 29 April 1821, matching the family record. The 8 April date in the Petzen table
-    should be re-checked against the register.
 ```
 
 ### What the correlation shows, and what it does not
