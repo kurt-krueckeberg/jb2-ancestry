@@ -18,9 +18,7 @@ This page contains:
 2. [Carl Friedrich Gottlieb Krückeberg (1779–1838)](#cfgk-family-event-table):
    - correlated events based on the Petzen church records 
    - events listed in the Nachträge found in those correlated events
-3. [Family of origin of Carl Friedrich Gottlieb Krückeberg (b. 1779)](#cfgk-origin-section):
-   - the Petzen church records of the family he was born into, starting with his 1779 baptism
-4. [Correlation](#cfk-cfgk-correlation): the specific points where the records agree or disagree.
+3. [Correlation](#cfk-cfgk-correlation): the specific points where the records agree or disagree.
 
 **TODO**: Does it contain anything else?
 
@@ -290,7 +288,7 @@ link to the prior generation, the proof of who his parent’s are.
     Bride: Evesen #11
   - 
   - **Note:** The groom’s residence is his residence at the time of marriage, not necessarily were the couple will live.
-  - On this record: „get. 18.4.79“ (baptized 18 Apr. 1779), see his baptism in the [family of origin table](#cfgk-origin-section); „gest. 13.5.38“ (died 13 May 1838), see the 13 May 1838 row below.
+  - On this record: „get. 18.4.79“ (baptized 18 Apr. 1779), see his [1779 baptism record](xref:genealogy/petzen/pet-b-1779b); „gest. 13.5.38“ (died 13 May 1838), see the 13 May 1838 row below.
 
     On his [1779 baptism record](xref:genealogy/petzen/pet-b-1779b): „get. 18.4.1779“ (baptized 18 Apr. 1779) and „cop. 13.3.03“ (married 13 Mar. 1803), confirms this row.
   - [1803 Carl Friedrich Gottlieb Krückeberg Marriage](xref:genealogy/petzen/pet-m-1803a)
@@ -464,94 +462,6 @@ inadvertently overlooked. Furthermore, all baptism records after 1812 were caref
 and no further births to this couple were found recorded. Therefore we have the entire family
 of Carl Friedrich Gottlieb Krüceberg and his wife Philippine Eleonore Werkmeister.
 
-(cfgk-origin-section)=
-## Petzen Records Event Table for the Family of Origin of Carl Friedrich Gottlieb Krückeberg (b. 1779)
-
-This table goes back one more generation: to the family into which Carl Friedrich Gottlieb Krückeberg, the
-groom of 13 March 1803, was born. Its rows come from the event table for
-[Johann Heinrich Krückeberg (1744–1822)](jhk-1744-events.md), which also lists his first marriage (1761), the
-children of that marriage, and his third marriage (1802). Only the events of the family into which Carl
-Friedrich Gottlieb was born are repeated here.
-
-The link between this table and the one above is the pair of Nachträge on the 1779 baptism and the 1803
-marriage: each record names the date of the other.
-
-```{flat-table} Petzen Parish Records Event Table for the Family of Origin of Carl Friedrich Gottlieb Krückeberg
-:header-rows: 1
-:class: wide-table
-:widths: 3 6 12 15 10 8 13 11 14 8
-
-* - Event Type
-  - Event Date
-  - Name of Subject
-  - Father
-  - Mother
-  - Place
-  - Sponsors
-  - Notes
-  - Nachtrag (cross-link)
-  - Record Page(s)
-* - M
-  - 7 Nov. 1773
-  - Johann Heinrich Krückeberg & Ilse Anna Maria Elisebeth Schakel
-  - 
-  - 
-  - Groom: Berenbusch\
-    Bride: Päpinghausen (parish Frille)
-  - 
-  - 
-  - 
-  - [1773 Johann Heinrich Krückeberg Marriage](xref:genealogy/petzen/pet-m-1773a)
-* - Ba
-  - 10 Sep. 1775
-  - Anna Christina Maria Krückeberg
-  - Johann Heinrich Krückeberg
-  - Anna Maria Elisabeth Schekel
-  - Berenbusch
-  - the young Mostin from Berenbusch
-  - 
-  - 
-  - [1775 Anna Christina Maria Krückeberg Baptism](xref:genealogy/petzen/pet-b-1775b)
-* - Ba
-  - 18 Apr. 1779
-  - Carl Friedrich Gottlieb Krückeberg
-  - Johann Heinrich Krückeberg
-  - Anna Maria née Schekel
-  - Berenbusch
-  - Otto Rösener, estate administrator on the Höckersau (Höcker’s estate)
-  - 
-  - On this record: „cop. 13.3.03“ (married 13 Mar. 1803), see the 13 Mar. 1803 marriage in the
-    [table above](#cfgk-family-event-table).
-
-    On his [1803 marriage record](xref:genealogy/petzen/pet-m-1803a): „get. 18.4.79“ (baptized 18 Apr. 1779),
-    confirms this row.
-  - [1779 Carl Friedrich Gottlieb Krückeberg Baptism](xref:genealogy/petzen/pet-b-1779b)
-* - Ba
-  - 13 Jan. 1782
-  - Johann Sophie Charlotte Krückeberg
-  - Johann Heinrich Krückeberg
-  - Anna Maria Elisabeth Schäkel
-  - 
-  - + Johanna Sophie Margdelena Wilkening, Hockers Aue
-    + Sophie Charlotte Rösener, Petzen
-  - 
-  - 
-  - [1782 Johann Sophie Charlotte Krückeberg Baptism](xref:genealogy/petzen/pet-b-1782a)
-* - D
-  - 21 Mar. 1822
-  - Johann Heinrich Krückeberg
-  - 
-  - 
-  - Bärenbusch #10
-  - 
-  - + Cause of death: debility of old age
-    + Status: Leibzüchter at #10 Bärenbusch
-    + Age: 78 years, 2 months, 3 weeks
-    + Survivors: 2 sons
-  - 
-  - [1822 Johann Heinrich Krückeberg Death](xref:genealogy/petzen/pet-d-1822a)
-```
-
 ---
 
 (cfk-cfgk-correlation)=
@@ -616,6 +526,6 @@ Still open:
   (Quasimodogeniti 1817 fell on 13 April, not 6 April, which was Easter Sunday).
 - The 1779 baptism record is given as the source of both a „get.“ and a „cop.“ note, and the 1803 marriage record
   as the source of a second „get.“ note. This should be checked against the two records. (The earlier translations
-  „18 Mar. 1779“ and „15 Oct. 1835“ were corrected to 18 Apr. 1779 and 25 Oct. 1835: the 1779 baptism is dated
-  18 April 1779 in the [family of origin table](#cfgk-origin-section).)
+  „18 Mar. 1779“ and „15 Oct. 1835“ were corrected to 18 Apr. 1779 and 25 Oct. 1835: the
+  [1779 baptism record](xref:genealogy/petzen/pet-b-1779b) is dated 18 April 1779.)
 ::::
