@@ -278,6 +278,17 @@ link to the prior generation, the proof of who his parent’s are.
   - Sponsors
   - Notes
   - Record Page(s)
+* - Ba
+  - 18 Mar. 1779
+  - Carl Friedrich Gottlieb Krückeberg
+  - 
+  - 
+  - 
+  - 
+  - Baptism date from the Nachtrag „get. 18.4.79“ on his 1803 marriage record.
+
+    [Nachträge exists for him](#nachtraege)
+  - [1803 Carl Friedrich Gottlieb Krückeberg Marriage Record](xref:genealogy/petzen/pet-m-1803a) (Nachtrag)
 * - M
   - 13 Mar. 1803
   - Carl Friedrich Gottlieb Krückeberg & Philippine Eleonore Werkmeister
