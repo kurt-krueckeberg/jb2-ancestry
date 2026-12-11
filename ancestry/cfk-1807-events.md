@@ -362,7 +362,7 @@ link to the prior generation, the proof of who his parent’s are.
   - On this record: „cop. 25.10.35“ (married 25 Oct. 1835) and „gest.14.12.69“ (died 14 Dec. 1869), see the 1835 and 1869 rows below.
   - [1812 Carloline Dorothee Krückeberg Baptism](xref:genealogy/petzen/pet-b-1812a)
 * - C
-  - 6 April 1817
+  - 13 April 1817
   - Christine Philippine Krückeberg
   - 
   - 
@@ -372,7 +372,7 @@ link to the prior generation, the proof of who his parent’s are.
   - 
   - [1817 Christine Philippine Krückeberg Confirmation](xref:genealogy/petzen/pet-c-1817a)
 * - C
-  - 8 April 1821
+  - 29 April 1821
   - Carl Friedrich Krückeberg
   - 
   - 
