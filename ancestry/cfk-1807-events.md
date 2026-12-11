@@ -520,10 +520,6 @@ Leonore.
 
 Still open:
 
-- Whether any other Carl Friedrich Krückeberg was born in the Petzen parish around 1807 who could be
-  confused with him (see [Frequency of Krückebergs in the Petzen Records](#cfgk-frequency)).
-- The confirmation date discrepancy above, and the 1817 confirmation date for Christine Philippine
-  (Quasimodogeniti 1817 fell on 13 April, not 6 April, which was Easter Sunday).
 - The 1779 baptism record is given as the source of both a „get.“ and a „cop.“ note, and the 1803 marriage record
   as the source of a second „get.“ note. This should be checked against the two records. (The earlier translations
   „18 Mar. 1779“ and „15 Oct. 1835“ were corrected to 18 Apr. 1779 and 25 Oct. 1835: the
