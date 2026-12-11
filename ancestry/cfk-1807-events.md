@@ -286,7 +286,7 @@ link to the prior generation, the proof of who his parent’s are.
   - Groom: Berenbusch #10\
     Bride: Evesen #11
   - 
-  - **Note:** The groom’s residence is his residence at the time of marraige, not necessarily were the couple will live.
+  - **Note:** The groom’s residence is his residence at the time of marriage, not necessarily were the couple will live.
 
     **From Nachtrag on this 1803 marriage record:** get. 18.4.79 (Baptized 18 Mar. 1779);
     gest. 13.5.38 (Died 13 May 1838)
@@ -472,7 +472,7 @@ the rows to compare.
 ```{flat-table} Correlation of the 1850 Family Record with the Petzen Parish Records
 :header-rows: 1
 :class: wide-table
-:widths: 14 28 28 30
+:widths: 14 28 28 3r
 
 * - Point
   - Family Record (1850)
