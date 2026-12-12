@@ -25,11 +25,13 @@ project:
       children:
         - file: ancestry/event-tables.md
           title: 'The Method: Event Tables and Nachträge Tables'
-        - file: ancestry/cfk-branch.md
-          title: 'Analysis I: Carl Friedrich Krückeberg (b. 1807)'
-          children:
-            - file: ancestry/cfk-1807-events.md
-              title: 'Event Tables: Carl Friedrich (b. 1807) and Carl Friedrich Gottlieb (1779–1838)'
+        - file: ancestry/cfk-1807-events.md
+#         title: 'Analysis I: Pedigree of Carl Friedrich Krückeberg (b. 1807)'  
+#       - file: ancestry/cfk-branch.md
+#         title: 'Analysis I: Carl Friedrich Krückeberg (b. 1807)'
+#         children:
+#           - file: ancestry/cfk-1807-events.md
+#             title: 'Event Tables: Carl Friedrich (b. 1807) and Carl Friedrich Gottlieb (1779–1838)'
         - file: ancestry/jhk-branch.md
           title: 'Analysis II: Johann Heinrich Krückeberg (b. 1806)'
           children:

@@ -2,12 +2,17 @@
 site:
   hide_toc: true
   hide_outline: true
+  hide_title_block: true
 ---
-
-# Event Tables: Carl Friedrich Krückeberg (b. 1807) and Carl Friedrich Gottlieb Krückeberg (1779–1838)
 
 ::::{div}
 :class: col-page wide-page
+
+# Analysis I: Pedigree of Carl Friedrich Krückeberg (b. 1807) 
+
+Carl Friedrich was born in Berenbusch and emigrated with his family in 1850. The starting
+point is the [family record](xref:genealogy/derived-church-records/fs-cfk) certified by
+the Petzen acting pastor in 1850.
 
 This page contains: 
 
