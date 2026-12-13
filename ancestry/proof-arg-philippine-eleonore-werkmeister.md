@@ -1,5 +1,7 @@
 # Proof Argument: The Identity of Philippine Eleonore, Wife of Carl Friedrich Gottlieb Krückeberg
 
+**TODO: Add hofname**
+
 ## Research Question
 
 Was the mother of Carl Friedrich Krückeberg (b. 1807) and Caroline Dorothee
@@ -9,7 +11,7 @@ Werkmeister**, wife of Carl Friedrich Gottlieb Krückeberg?
 
 ## Summary Conclusion
 
-The typewritten Familienschein des Auswanderers (family certificate of the emigrants),
+The typewritten Familienschein des Auswanderers (family certificate of the emigrants)[^note5],
 which comes down to us from Harry Frederick Krueckeberg, who believed it was typed
 by his father, lists **Philippine Lenore, geb, Bleeke** as the wife of Carl
 Friedrich Gottlieb Krückeberg. This document, even if it were the original, is
@@ -22,6 +24,17 @@ Gottlieb Krückeberg. The appearance of the surname **Blecken** in two child
 baptismal records is inaccurate. There is no evidence of a second
 marriage, and multiple primary sources directly contradict the “Blecken”
 surname attribution.
+
+## Background
+
+The **Familienschein des Auswanderers Carl Friederich Krueckeberg von N. 18
+in Beerenbusch, Deutschland** ("Family record of the emigrant Carl
+Friedrich Krueckeberg of no. 18 Beerenbusch, Germany") comes down to us
+from Harry Frederick Krueckeberg, who believed his father typed it[^note2].
+The source or sources used to create the typewritten version have not been
+located.  His father, Harry Fredrick Louis Krueckeberg (1904-1972), was the
+2{sup}`nd` generation of Krueckebergs to be born in Union township, Adams
+county, Indiana[^note3].
 
 ## Evidence
 
@@ -41,11 +54,11 @@ tells us:
   * - **Groom**
     - Carl Friedrich Gottlieb Krückeberg
     - 13 Mar. 1803
-    - # 10 Berenbusch
+    - \# 10 Berenbusch
   * - **Bride**
     - Philippine Eleonore Werkmeister
     - 13 Mar. 1803
-    - # 11 Evesen
+    - \# 11 Evesen
   ```
   ```{list-table} Nachträge for Bride and Groom: Carl Friedrich Gottlieb Krückeberg
   :header-rows: 1
@@ -108,7 +121,7 @@ tells us:
   * - Carl Friedrich Gottlieb Krückeberg
     - Philippine Lenore née Bleeken
     - Carl Friedrich Krückeberg
-    - # 14 Bärenbusch
+    - \# 14 Bärenbusch
   ```
   ```{list-table} Child Facts
   :header-rows: 1
@@ -146,7 +159,7 @@ tells us:
     - Birth Place
     - Religion
   * - Philippine Lenore née Bleeken
-    - # 11 Evesen
+    - \# 11 Evesen
     - Lutheran
   ```
   Key finding: Carl Friedrich Krückeberg’s baptism lists the mother as **Philippine Lenore geb. Blecken aus N. 11 in Evesen**.
@@ -178,13 +191,13 @@ While the mother’s maiden is now **Blecken**, her given name and residence pri
     - Religion
   * - **Father**
     - Carl Friedrich Gottlieb Krückeberg
-    - # 18 Bärebusch
-    - # 18 Bärebusch
+    - \# 18 Bärebusch
+    - \# 18 Bärebusch
     - Lutheran
   * - **Mother**
     - Philippine Leonore née Bleeke
-    - # 18 Bärebusch
-    - # 11 Evesen
+    - \# 18 Bärebusch
+    - \# 11 Evesen
     - Lutheran
   ```
   ```{list-table} Nachträge for Carloline Dorothee Krückeberg
@@ -228,13 +241,28 @@ An addendum below this entry states: **“get. 4.5.83”** (baptized 4 May 1783)
   Key finding: The only baptism recorded in the Petzen parish on May 4, 1783, was of **Philipina Eleonore Werkmeister**, whose family
 resided at **No. 11 Evesen**.
 6. [Familienschein (Family Certificate)](xref:genealogy/derived-church-records/fs-cfk).
-   Lists the mother as **Philippine Leonore, geb. Bleeken, von N. 11 in Evesen**.
+   Lists the mother as **Philippine Leonore, geb. Bleeken, von N. 11 in Evesen**.[^note1]
    This is a derivative summary reflecting the inconsistent primary records.
 
 ## Negative Evidence and Absence of Conflicting Facts
 
+Negative evidence is a "type of evidence arising from an absence of a
+situation or information in extant records where the information might be
+expected."[^note4]. If Carl Freidrich Gottlieb Krückeberg had married
+someone named Blecken, who had the same given names as his first wife,
+Philippine Eleonore Werkmeister, we should expected to find a death record
+for his first wife, a marriage record for his 2nd marriage.
+
+Instead we have this negative evidence:
+
 - No burial record exists for a first wife (Werkmeister) prior to 1807.
 - No second marriage record exists for Carl Friedrich Gottlieb Krückeberg.
+
+The Kirchenbücher for Petzen are not indexed. There is no table of
+contenst. So this assertion rests enirtely on the thoroughness and
+care taken in contientiousnessly examing hundreds of marriage and death
+records and ensuring done were overlooked.
+
 - House number **Evesen 11** is identical in all records — unlikely if a different woman had entered the household.
 - First and middle names, baptism date, and residence are all consistent across all entries — only the surname varies.
 
@@ -310,3 +338,29 @@ While theoretically possible, this hypothesis is effectively disproven by the ev
 
 This alternative is therefore dismissed. The totality of the documentary evidence — including the baptism, marriage, and death records, as well as the internal consistency of place, name, and birthdate — confirms that the mother of all three children was **Philippine Eleonore Werkmeister**. The use of the surname **Blecken** in the 1807 and 1812 baptism entries must be regarded as a clerical error.
 
+[^note1]: An "n" appended on a woman's maiden name is often seen in the church registers. 
+[^note2]: Email Harry again about this.
+[^note3]: Supply citations for birth of Harry Frederick's father and
+          grandfather.
+[^note4]: Board for Certification of Genealogists, *Genealogy Standards*, 2nd ed. (Nashville, TN: Ancestry, 2019), page 81.
+[^note5]: According to [Quellen zur Auswanderung im Niedersächsischen Landesarchiv](https://nla.niedersachsen.de/startseite/benutzung/nutzliche_hilfsmittel/quellen-zur-auswanderung-im-niedersaechsischen-landesarchiv-85731.html):
+Grundsätzlich war es erlaubt, das Land zu verlassen, sofern ein Konsens der
+zuständigen Behörde vorlag. Es sollte jedoch verhindert werden, dass
+Gläubiger durch den Wegzug eines Schuldners geprellt oder
+Familienmitglieder von einem Unterstützungspflichtigen unversorgt
+zurückgelassen werden konnten. Militärpflichtige mussten sich zusätzlich
+vor ihrer Auswanderung von ihrer Dienstpflicht entbinden lassen. Auf diese
+Weise entstanden auf den verschiedenen Ebenen staatlicher Verwaltung – vor
+allem bei den Ämtern und Drosteien, ebenso aber auch auf der Ebene der
+zentralen Verwaltung des Königsreichs bzw. der preußischen Provinz Hannover
+– zahlreiche "Auswandererakten", die später ins Archiv gelangt sind. 
+("Leaving the country was generally permitted, provided the relevant
+authorities had given their consent. However, measures were taken to
+prevent creditors from being defrauded by a debtor's departure or family
+members from being left without support by someone obligated to provide for
+them. Those liable for military service also had to obtain a release from
+their obligation before emigrating. This resulted in numerous "emigration
+files" being created at various levels of government –
+​​primarily at local offices and bailiwicks, but also at the
+level of the central administration of the Kingdom of Hanover and later the
+Prussian Province of Hanover – which were subsequently archived.").
