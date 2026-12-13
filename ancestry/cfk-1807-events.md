@@ -38,6 +38,8 @@ This event table is based exclusively on the information found in the
 
 ### Event Codes
 
+The event codes below are used to save space in the event table that follows.
+
 ```{flat-table}
 :header-rows: 1
 :width: 40%
