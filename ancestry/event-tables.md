@@ -1,10 +1,10 @@
 # Correlating Church Events
 
-## ✅ Creating Event and Nachträge Tables
+## ✅ Creating Event Tables
 
 To help identify and document the ancestry of the two Krückeberg families who emigrated from
-Schaumburg-Lippe, Johann Heinrich Krückeberg (1806-1879) and Carl Friedrich Krückeberg (born
-1807), **event tables** synthesizes the Petzen parish records involving their family of origin.
+Schaumburg-Lippe, that Johann Heinrich Krückeberg (1806-1879) and Carl Friedrich Krückeberg (born
+1807), **event tables** synthesizes the Petzen parish records involving their families of origin.
 
 Furthermore, some church register entires have marginal addenda (Nachträge) that were later
 added, written in a smaller hand, that provide dates of other church ceremonies involving

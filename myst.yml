@@ -1,6 +1,6 @@
 version: 1
 project:
-  title: Krückeberg Ancestry Research
+  title: The Krückeberg Ancestry
   #authors:
   #  - name: Kurt Krueckeberg
   github: kurt-krueckeberg/jb2-ancestry
@@ -24,7 +24,7 @@ project:
       title: 'Krückeberg Ancestry (Work in Progress)'
       children:
         - file: ancestry/event-tables.md
-          title: 'The Method: Event Tables and Nachträge Tables'
+          title: 'The Method: Event Tables'
         - file: ancestry/cfk-1807-events.md
 #         title: 'Analysis I: Pedigree of Carl Friedrich Krückeberg (b. 1807)'  
 #       - file: ancestry/cfk-branch.md
