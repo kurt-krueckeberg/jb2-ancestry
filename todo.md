@@ -1,5 +1,9 @@
 # Plan
 
+## Edit event-tables.md
+
+Mention how the event table will contain Nachträge and reiterate its value.
+
 ## Resolve the Issues under "What the correlation shows, and what it does not"
 
 This is at the bottom of ancestry/cfk-1807-events.md
