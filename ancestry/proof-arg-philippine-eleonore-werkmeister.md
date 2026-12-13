@@ -52,11 +52,11 @@ tells us:
   * - **Groom**
     - Carl Friedrich Gottlieb Krückeberg
     - 13 Mar. 1803
-    - # 10 Berenbusch
+    - \# 10 Berenbusch
   * - **Bride**
     - Philippine Eleonore Werkmeister
     - 13 Mar. 1803
-    - # 11 Evesen
+    - \# 11 Evesen
   ```
   ```{list-table} Nachträge for Bride and Groom: Carl Friedrich Gottlieb Krückeberg
   :header-rows: 1
@@ -119,7 +119,7 @@ tells us:
   * - Carl Friedrich Gottlieb Krückeberg
     - Philippine Lenore née Bleeken
     - Carl Friedrich Krückeberg
-    - # 14 Bärenbusch
+    - \# 14 Bärenbusch
   ```
   ```{list-table} Child Facts
   :header-rows: 1
@@ -157,7 +157,7 @@ tells us:
     - Birth Place
     - Religion
   * - Philippine Lenore née Bleeken
-    - # 11 Evesen
+    - \# 11 Evesen
     - Lutheran
   ```
   Key finding: Carl Friedrich Krückeberg’s baptism lists the mother as **Philippine Lenore geb. Blecken aus N. 11 in Evesen**.
@@ -189,13 +189,13 @@ While the mother’s maiden is now **Blecken**, her given name and residence pri
     - Religion
   * - **Father**
     - Carl Friedrich Gottlieb Krückeberg
-    - # 18 Bärebusch
-    - # 18 Bärebusch
+    - \# 18 Bärebusch
+    - \# 18 Bärebusch
     - Lutheran
   * - **Mother**
     - Philippine Leonore née Bleeke
-    - # 18 Bärebusch
-    - # 11 Evesen
+    - \# 18 Bärebusch
+    - \# 11 Evesen
     - Lutheran
   ```
   ```{list-table} Nachträge for Carloline Dorothee Krückeberg
@@ -335,8 +335,6 @@ While theoretically possible, this hypothesis is effectively disproven by the ev
 - The theory would require an improbable coincidence: that two women named **Philippine Eleonore**, born on the same day, lived in the same house, and married the same man without any contemporary record of divorce or remarriage. This stretches plausibility far beyond what the evidence can support.
 
 This alternative is therefore dismissed. The totality of the documentary evidence — including the baptism, marriage, and death records, as well as the internal consistency of place, name, and birthdate — confirms that the mother of all three children was **Philippine Eleonore Werkmeister**. The use of the surname **Blecken** in the 1807 and 1812 baptism entries must be regarded as a clerical error.
-
-**Footnotes:**
 
 [^note1]: An "n" appended on a woman's maiden name is often seen in the church registers. 
 [^note2]: Email Harry again about this.
