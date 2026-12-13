@@ -23,12 +23,12 @@ This page contains several tables:
 
 1. a table displaying the information found on the “Family record of the emigrant Carl
    Friedrich Krückeberg”.
-2. a table displaying correlated information found in the Petzen records we have to date for
-   Carl Friedrich Krückeberg and his family. This includes the information in the records referenced in the
-   Nachträge in these records.
+2. a table displaying information correlated from  the Petzen records we have to date for
+   Carl Friedrich Krückeberg and his family. It includes the information from those additional
+   records referenced in the Nachträge found in these records.
 3. a table displaying correlated information found in church records involving the prospective
-   family of Carl Friedrich Gottlieb Krückeberg (1779–1838) together with the information in
-   the records mentioned in the Nachträge contained in those records. 
+   family of Carl Friedrich Gottlieb Krückeberg (1779–1838) together with the information from
+   the church ceremonies mentioned in the Nachträge contained in those records. 
  
 **Old former text:**
 
