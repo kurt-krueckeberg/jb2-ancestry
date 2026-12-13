@@ -11,7 +11,7 @@ site:
 # Analysis I: Pedigree of Carl Friedrich Krückeberg (b. 1807) 
 
 Carl Friedrich was born in Berenbusch and emigrated with his family in 1850. The starting
-point in tracing his ancestry is the [family record](xref:genealogy/derived-church-records/fs-cfk) certified by
+point in tracing his ancestry is his [family record](xref:genealogy/derived-church-records/fs-cfk) certified by
 the Petzen acting pastor in 1850.
 
 This page contains: 
