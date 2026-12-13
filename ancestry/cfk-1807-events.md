@@ -479,7 +479,7 @@ the rows to compare.
 ```{flat-table} Correlation of the 1850 Family Record with the Petzen Parish Records
 :header-rows: 1
 :class: wide-table
-:widths: 14 28 28 3r
+:widths: 10 25 25 40
 
 * - Point
   - Family Record (1850)
