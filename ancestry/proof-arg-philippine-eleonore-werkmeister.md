@@ -1,5 +1,7 @@
 # Proof Argument: The Identity of Philippine Eleonore, Wife of Carl Friedrich Gottlieb Krückeberg
 
+**TODO: Add hofname**
+
 ## Research Question
 
 Was the mother of Carl Friedrich Krückeberg (b. 1807) and Caroline Dorothee
