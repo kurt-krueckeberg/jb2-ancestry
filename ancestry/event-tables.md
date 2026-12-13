@@ -8,7 +8,8 @@ Schaumburg-Lippe, that Johann Heinrich Krückeberg (1806-1879) and Carl Friedric
 
 Furthermore, some church register entires have marginal addenda (Nachträge) that were later
 added, written in a smaller hand, that provide dates of other church ceremonies involving
-the same person, thus confirming the individual’s identity in these earlier and later records.
+the same individual. These cross references confirm the same individual’s identity in these
+other records.
 
 ## ✅ What the Event Table Is
 
