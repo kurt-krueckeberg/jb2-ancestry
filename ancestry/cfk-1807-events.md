@@ -14,34 +14,16 @@ Carl Friedrich was born in Berenbusch and emigrated with his family in 1850. The
 point in tracing his ancestry is his [family record](xref:genealogy/derived-church-records/fs-cfk) certified by
 the Petzen acting pastor in 1850.
 
-This page contains: 
-
-**New rewrite**
 This page contains several tables:
 
-**TODO:** add the links that are in the "Old former text" to this text.
-
-1. a table displaying the information found on the “Family record of the emigrant Carl
+1. a [table](#cfk-family-record-table) displaying the information found on the “Family record of the emigrant Carl
    Friedrich Krückeberg”.
-2. a table displaying correlated information found in the Petzen records we have to date for
-   Carl Friedrich Krückeberg and his family. It includes the information from any additional
+2. a [table](#cfgk-family-event-table) displaying correlated information found in the Petzen records we have to date for
+   the family of origin of Carl Friedrich Krückeberg. This includes the information from any additional
    records referenced in the Nachträge found in these records.
-3. a table displaying correlated information found in church records involving tha prospective
-   family of Carl Friedrich Gottlieb Krückeberg (1779–1838) together with the information from
-   the church ceremonies mentioned in any Nachträge contained in those records. 
- 
-**Old former text:**
+3. a [table](#cfk-cfgk-correlation): that shows the specific points where the records agree or disagree.
 
-1. [Carl Friedrich Krückeberg (b. 1807)](#cfk-family-record-table): 
-   - events based on the "Family record of the emigrant Carl Friedrich Kr[ckeberg"
-   - correlated events based on the Petzen church records we have to date
-   - events listed in the Nachträge found in those correlated events
-2. [Carl Friedrich Gottlieb Krückeberg (1779–1838)](#cfgk-family-event-table):
-   - correlated events based on the Petzen church records 
-   - events listed in the Nachträge found in those correlated events
-3. [Correlation](#cfk-cfgk-correlation): the specific points where the records agree or disagree.
-
-**TODO**: Does it contain anything else?
+**TODO**: Does this page contain anything else?
 
 **This is work in progress:** the tables assemble evidence for the hypothesis that Carl Friedrich Gottlieb
 was the father of Carl Friedrich (b. 1807); they do not yet prove it.
