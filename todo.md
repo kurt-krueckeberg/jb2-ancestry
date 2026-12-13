@@ -14,7 +14,20 @@ the significance of Nachträge.
 The Nachträge discussion should come on a page before the event tables main discussion. The
 concept of correlating church ceremonies and their information should first be mentioned.  
 
-## Resolve the Issues under "What the correlation shows, and what it does not"
+## Overview of folders in this proejct
+
+- **krueckeberg/:** US records of the immigrants: Carl Friedrich's 1850 arrival, his land and naturalization records, Johann Heinrich's and Carl Heinrich Wilhelm's naturalizations, and the 1853 school census.
+- **ancestry-studies/:** three working drafts on identity questions: the 1744 Johann Heinrich problem, the Einlieger at No. 11 Evesen, and Soldat Weiland.
+- **bleeke/:** records of the Bleeke family, a different family in Union township.
+- **federal-land-records/:** background on how US public land was bought and recorded, with Union township plats and maps.
+- **laws/:** Schaumburg-Lippe property and inheritance law.
+- **hofname/:** northwest German farm-name customs.
+- **history/:** Schaumburg-Lippe history and daily life near Petzen, 1727–1850.
+- **diseases/:** disease and child mortality in the Petzen burials, mostly stubs.
+- **military/:** three Petzen men killed at Leuthen in 1757.
+- **surname/:** a link to a Krückeberg surname map.
+
+## Resolve any Issues listed under "What the correlation shows, and what it does not"
 
 This is at the bottom of ancestry/cfk-1807-events.md
 
@@ -24,10 +37,6 @@ Gottlieb Krückeberg, born 1779.
 ## Combine the files under "Analysis II"
 
 Combine the files under "Analysis II" like I combined the files under "Analysis I".
-
-## Clean up the navigation menu
-
-
 
 ## Fix the Nachträge Tables
 
