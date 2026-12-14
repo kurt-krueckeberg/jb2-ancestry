@@ -21,6 +21,7 @@ number of #10 in Berenbusch, as well as his father’s occupation.
 
 ```{flat-table}
 :header-rows: 1
+:class: wide-table
 
 * - Father
   - Mother
@@ -135,8 +136,9 @@ sponsor. She is still alive! Who would this be?
 
 ### Event Table
 
-```{list-table} Events based on Petzen Church Records
+```{flat-table} Events based on Petzen Church Records
 :header-rows: 1
+:class: wide-table
 
 * - Event
   - Event Date
@@ -223,13 +225,9 @@ sponsor. She is still alive! Who would this be?
   - # 10
   - 
   - 
-  -                     Ilse Margarethe Weiland, No. 1 Bärenbusch
-                      
-                      
-                        Elisabeth Aldag, No. 1 Evesen
-                      
-                      
-                        Katharine Margharethe Kuhlmann, No. 3 Evesen
+  - - Ilse Margarethe Weiland, No. 1 Bärenbusch
+    - Elisabeth Aldag, No. 1 Evesen
+    - Katharine Margharethe Kuhlmann, No. 3 Evesen
   - [1798 Anne Christine Eleonore Krückeberg Birth](xref:genealogy/petzen/pet-b-1798a)
 * - B
   - 24 Jan 1803
@@ -252,7 +250,7 @@ sponsor. She is still alive! Who would this be?
   - Berenbusch
   - No. 10
   - 
-  -                     Ms. Caroline Aldag, n. 4 Evesen
+  - Ms. Caroline Aldag, n. 4 Evesen
   - **Father’s Stand is Hausherr**
   - [1803 Sophie Wilhelmine Krückeberg Birth](xref:genealogy/petzen/pet-b-1803a)
 * - C
@@ -287,10 +285,8 @@ sponsor. She is still alive! Who would this be?
   - Bärenbusch
   - 10
   - Schuster Amtsmeister (Shoemaker Guild Master)
-  -                     Carl Friedrich Gottlieb Krückeberg, Einlieger in Bärenbush
-                      
-                      
-                        C Friedrich Tegtmeier from Meinsen
+  - - Carl Friedrich Gottlieb Krückeberg, Einlieger in Bärenbush
+    - C Friedrich Tegtmeier from Meinsen
   - 
   - [1806 Johann Heinrich Krückeberg Baptism](xref:genealogy/petzen/pet-b-1806a)
 * - P

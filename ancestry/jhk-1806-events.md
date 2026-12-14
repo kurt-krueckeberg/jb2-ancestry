@@ -41,8 +41,9 @@ This table correlates the information found in the Immanuel Lutheran
 
 ### Event Table
 
-```{list-table} Events based on [immanuel:ROOT:DEC-BIO-Krueckeberg-01](xref:immanuel/immanuel/dec-bio-krueckeberg-01)
+```{flat-table} Events based on [immanuel:ROOT:DEC-BIO-Krueckeberg-01](xref:immanuel/immanuel/dec-bio-krueckeberg-01)
 :header-rows: 1
+:class: weide-table
 
 * - Event
   - Event Date
@@ -72,10 +73,8 @@ This table correlates the information found in the Immanuel Lutheran
   - Behrenbusch
   - 
   - 
-  -                     Gottlieb Krückeberg
-                      
-                      
-                        Christian Tägtmeier
+  - - Gottlieb Krückeberg
+    - Christian Tägtmeier
   - Baptized by Stille in Petzen church.
 * - B
   - 23 Jan. 1808
@@ -96,10 +95,8 @@ This table correlates the information found in the Immanuel Lutheran
   - 
   - 
   - 
-  -                     Baptized by Stille
-                      
-                      
-                        [Family lives by Wilharms](xref:nla/146/doc1)
+  - - Baptized by Stille
+    - [Family lives by Wilharms](xref:nla/146/doc1)
 * - C
   - Around Easter 1820
   - Johann Heinrich Krückeberg
@@ -148,13 +145,9 @@ This table correlates the information found in the Immanuel Lutheran
   - 
   - 
   - 
-  -                     Doratha Weiland
-                      
-                      
-                        Philippine Watermann
-                      
-                      
-                        Caroline Krückeberg
+  - - Doratha Weiland
+    - Philippine Watermann
+    - Caroline Krückeberg
   - Baptized in Petzen
 * - B
   - 22 Aug. 1835
@@ -174,7 +167,7 @@ This table correlates the information found in the Immanuel Lutheran
   - 
   - 
   - 
-  -                     Christine Bleeke
+  - Christine Bleeke
   - Baptized in Petzen
 * - B
   - 18 June 1837
@@ -194,7 +187,7 @@ This table correlates the information found in the Immanuel Lutheran
   - 
   - 
   - 
-  -                     Caroline Most
+  - Caroline Most
   - Baptized in Petzen
     
     Confirmed by Fritze

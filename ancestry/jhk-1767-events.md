@@ -29,8 +29,9 @@ sponsor. She is still alive! Who would this be?
 
 ### Event Codes
 
-```{list-table}
+```{flat-table}
 :header-rows: 1
+:class: wide-table
 
 * - Event
   - Code
@@ -56,6 +57,7 @@ Events based on Petzen Church Records
 
 ```{flat-table}
 :header-rows: 1
+:class: wide-table
 
 * - Event
   - Event Date
@@ -68,7 +70,6 @@ Events based on Petzen Church Records
   - Sponsors
   - Notes
   - Record Page
-
 * - M
   - 2 Aug. 1790
   - Johann Heinrich Krückeberg, #10 Berenbusch & Anna Catharine Sophia Krömer, #19 Evesen
@@ -81,7 +82,6 @@ Events based on Petzen Church Records
   -
   - **Note:** Krömer is also spelled Crömer
   - [petzen:PET-M-1790a.xml](xref:genealogy/petzen/pet-m-1790a)
-
 * - Ba
   - 25 Apr. 1791
   - Friderich Wilhelm Krückeberg
@@ -93,7 +93,6 @@ Events based on Petzen Church Records
   - Johann Heinrich Krückeberg from Berenbusch
   - The residence number was omitted
   - [petzen:PET-B-1791a.xml](xref:genealogy/petzen/pet-b-1791a)
-
 * - Ba
   - 21 April 1793
   - Philippina Eleonore Krückeberg
@@ -102,14 +101,11 @@ Events based on Petzen Church Records
   - Evesen
   - \#19
   -
-  - Christina Margaretha Krückeberg, Berenbusch
-
-    Sophie Margaretha Nerge, Meinsen
-
-    Catharina Margaretha Rinne, Evesen
+  - - Christina Margaretha Krückeberg, Berenbusch
+    - Sophie Margaretha Nerge, Meinsen
+    - Catharina Margaretha Rinne, Evesen
   - 1st daughter
   - [petzen:PET-B-1793a.xml](xref:genealogy/petzen/pet-b-1793a)
-
 * - D
   - 29 May 1794 (burial)
   - Friderich Wilhelm Krückeberg
@@ -121,7 +117,6 @@ Events based on Petzen Church Records
   -
   - **illness:** coughing & continual weakness
   - [petzen:PET-D-1794a.xml](xref:genealogy/petzen/pet-d-1794a)
-
 * - B
   - 26 Apr. 1798
   - Christine Louise Krückeberg
@@ -133,7 +128,6 @@ Events based on Petzen Church Records
   -
   -
   - [petzen:PET-B-1798b.xml](xref:genealogy/petzen/pet-b-1798b)
-
 * - Ba
   - 29 Apr. 1798
   - Christine Louise Krückeberg
@@ -145,7 +139,6 @@ Events based on Petzen Church Records
   - Sophie Charlotte Krückeberg, Bärenbusch
   -
   - [petzen:PET-B-1798b.xml](xref:genealogy/petzen/pet-b-1798b)
-
 * - B
   - 21 July 1803
   - Sophie Caroline Krückeberg
@@ -157,7 +150,6 @@ Events based on Petzen Church Records
   -
   - **Father:** Hausherr
   - [petzen:PET-B-1803b.xml](xref:genealogy/petzen/pet-b-1803b)
-
 * - Ba
   - 31 July 1803
   - Sophie Caroline Krückeberg
@@ -179,15 +171,11 @@ Events based on Petzen Church Records
   - 19
   - Colon
   -
-  - Buried 21 Mar. 1805
-
-    Age: 38
-
-    Survivors: widow & 3 children
-
-    "He was a quiet, true, dilligent man. A very useful member of the parish."
+  - - Buried 21 Mar. 1805
+    - Age: 38
+    - Survivors: widow & 3 children
+    - "He was a quiet, true, dilligent man. A very useful member of the parish."
   - [petzen:PET-D-1805a.xml](xref:genealogy/petzen/pet-d-1805a)
-
 * - C
   - 20 Mar. 1806
   - Philippine Louise Leonore Krückeberg
@@ -197,11 +185,9 @@ Events based on Petzen Church Records
   - \#19
   -
   -
-  - **Birthdate:** 21 Apr. 1793
-
+  - **Birthdate:** 21 Apr. 1793\
     **mother:** from Evesen #19
   - [petzen:PET-C-1806a.xml](xref:genealogy/petzen/pet-c-1806a)
-
 * - C
   - 7 Apr. 1811
   - Christine Louise Krückeberg
@@ -213,7 +199,6 @@ Events based on Petzen Church Records
   -
   - **Birth:** 26 Apr. 1798
   - [petzen:PET-C-1811b.xml](xref:genealogy/petzen/pet-c-1811b)
-
 * - C
   - 6 April 1817
   - Sophie Carolone Krückeberg
@@ -225,7 +210,6 @@ Events based on Petzen Church Records
   -
   - Confirmed on Sunday Quadimodogeniti 1817
   - [petzen:PET-C-1817b.xml](xref:genealogy/petzen/pet-c-1817b)
-
 * - M
   - 12 May 1822
   - Philippine Louise Eleonore Krückeberg & widower Friedrich Wilhelm Drifftmeier
@@ -236,10 +220,8 @@ Events based on Petzen Church Records
     bride: Evesen #19
   -
   -
-  - **groom:** Taglöhner, age 42
-
-    **bride:** age 19
-
+  - **groom:** Taglöhner, age 42\
+    **bride:** age 19\
     **Bride’s address:** not explicitly given. The address of her late father is given.
   - [petzen:PET-M-1822a.xml](xref:genealogy/petzen/pet-m-1822a)
 ```
