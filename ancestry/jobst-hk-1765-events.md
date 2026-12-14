@@ -33,10 +33,8 @@ number of #10 in Berenbusch, as well as his father’s occupation.
   - Schoemaker Guild Master
   - #10 Bärenbusch
   - 4th child, 1st son
-  -                   Carl Friedrich Gottlieb Krückeberg, Einlieger in Bärenbusch
-                    
-                    
-                      C Friedrich Tegtmeier, from Meinsen
+  - - Carl Friedrich Gottlieb Krückeberg, Einlieger in Bärenbusch
+    - C Friedrich Tegtmeier, from Meinsen
 ```
 
 His origianl Petzen [1820 Johann Heinrich Krückeberg Confirmation](xref:genealogy/petzen/pet-c-1820a) record shows the family still resides in Bärenbusch.
