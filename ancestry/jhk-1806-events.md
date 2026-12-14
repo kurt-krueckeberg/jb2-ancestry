@@ -177,7 +177,7 @@ This table correlates the information found in the Immanuel Lutheran
     Confirmed by Fritze
 * - E
   - 13 Sep. 1849
-  - Johann Heinrich Krǘckeberg family
+  - Johann Heinrich Krückeberg family
   - 
   - 
   - 
@@ -185,7 +185,7 @@ This table correlates the information found in the Immanuel Lutheran
   - Date of emigration 
 * - A
   - 21 Nov. 1849
-  - Johann Heinrich Krǘckeberg family
+  - Johann Heinrich Krückeberg family
   - 
   - 
   - 
