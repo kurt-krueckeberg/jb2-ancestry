@@ -220,6 +220,6 @@ This table correlates the information found in the Immanuel Lutheran
   - 
   - 
   - 
-  - [1790 Johann Heinrich Krückeberg Marriage](xref:genealogy/petzen/pet-m-1790c)
+  - [1790 Jobst Heinrich Krückeberg Marriage](xref:genealogy/petzen/pet-m-1790c)
 ```
 :::::
