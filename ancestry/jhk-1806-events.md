@@ -2,8 +2,8 @@
 
 ## Event Table for Johann Heinrich Krückeberg
 
-This information is taken from the Immanuel Lutheran [founder’s biography](xref:immanuel/immanuel/dec-bio-krueckeberg-01) for
-Johann Heinrich Krückeberg.
+This table correlates information found in the Immanuel Lutheran 
+[founder’s biography](xref:immanuel/immanuel/dec-bio-krueckeberg-01) for Johann Heinrich Krückeberg.
 
 ### Event Codes
 
