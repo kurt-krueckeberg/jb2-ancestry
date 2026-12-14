@@ -503,10 +503,12 @@ the rows to compare.
   - 1st son, 2nd child
   - Agree. Consistent with Christine Philippine (b. 1803) as the first child.
 * - Baptism sponsors
-  - Hans Heinrich Wilharm, No. 11 Evesen; Johann Heinrich Deerberg, No. 6 Evesen;
-    Jobst Heinrich Krückeberg, Beerenbusch
-  - Hans Heinrich Wilharm, n. 11 Evesen; Johann Heinrich Deerberg, n. [6] Evesen;
-    Jobst Heinrich Krückeberg, Bärenbusch
+  - - Hans Heinrich Wilharm, No. 11 Evesen
+    - Johann Heinrich Deerberg, No. 6 Evesen
+    - Jobst Heinrich Krückeberg, Beerenbusch
+  - - Hans Heinrich Wilharm, n. 11 Evesen;
+    - Johann Heinrich Deerberg, n. [6] Evesen;
+    - Jobst Heinrich Krückeberg, Bärenbusch
   - Agree, all three. Wilharm shares No. 11 Evesen with the mother's stated origin.
 ```
 
