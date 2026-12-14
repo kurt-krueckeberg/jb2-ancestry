@@ -17,7 +17,7 @@ pastor in 1850.
 
 This page contains several tables:
 
-1. a [table](#cfk-family-record-table) displaying the information found on the “Family record of the emigrant Carl
+1. a [table](#cfk-family-record-table) displaying the information found on the "Family record of the emigrant Carl
    Friedrich Krückeberg”.
 2. a [table](#cfgk-family-event-table) displaying correlated information found in the Petzen records we have to date for
    the family of origin of Carl Friedrich Krückeberg. This includes the information from any additional
@@ -294,9 +294,9 @@ link to the prior generation, the proof of who his parent’s are.
     Bride: Evesen #11
   - 
   - **Note:** The groom’s residence is his residence at the time of marriage, not necessarily were the couple will live.
-  - On this record: „get. 18.4.79“ (baptized 18 Apr. 1779), see his [1779 baptism record](xref:genealogy/petzen/pet-b-1779b); „gest. 13.5.38“ (died 13 May 1838), see the 13 May 1838 row below.
+  - On this record: "get. 18.4.79" (baptized 18 Apr. 1779), see his [1779 baptism record](xref:genealogy/petzen/pet-b-1779b); "gest. 13.5.38" (died 13 May 1838), see the 13 May 1838 row below.
 
-    On his [1779 baptism record](xref:genealogy/petzen/pet-b-1779b): „get. 18.4.1779“ (baptized 18 Apr. 1779) and „cop. 13.3.03“ (married 13 Mar. 1803), confirms this row.
+    On his [1779 baptism record](xref:genealogy/petzen/pet-b-1779b): "get. 18.4.1779" (baptized 18 Apr. 1779) and "cop. 13.3.03" (married 13 Mar. 1803), confirms this row.
   - [1803 Carl Friedrich Gottlieb Krückeberg Marriage](xref:genealogy/petzen/pet-m-1803a)
 * - B
   - 7 Dec. 1803
@@ -353,7 +353,7 @@ link to the prior generation, the proof of who his parent’s are.
   - Berenbusch #18
   - 
   - 3rd child, 2nd daughter
-  - On this record: „cop. 25.10.35“ (married 25 Oct. 1835) and „gest.14.12.69“ (died 14 Dec. 1869), see the 1835 and 1869 rows below.
+  - On this record: "cop. 25.10.35" (married 25 Oct. 1835) and „gest.14.12.69“ (died 14 Dec. 1869), see the 1835 and 1869 rows below.
   - [1812 Carloline Dorothee Krückeberg Baptism](xref:genealogy/petzen/pet-b-1812a)
 * - Ba
   - 6 Dec. 1812
@@ -365,7 +365,7 @@ link to the prior generation, the proof of who his parent’s are.
   - + Marie Dorothee Deerberg, n. 6 Evesen
     + Caroline Charolitte Sieckmeier, n. 4 in Evesen.
   - 
-  - On this record: „cop. 25.10.35“ (married 25 Oct. 1835) and „gest.14.12.69“ (died 14 Dec. 1869), see the 1835 and 1869 rows below.
+  - On this record: "cop. 25.10.35" (married 25 Oct. 1835) and „gest.14.12.69“ (died 14 Dec. 1869), see the 1835 and 1869 rows below.
   - [1812 Carloline Dorothee Krückeberg Baptism](xref:genealogy/petzen/pet-b-1812a)
 * - C
   - 13 April 1817
@@ -395,7 +395,7 @@ link to the prior generation, the proof of who his parent’s are.
   - 
   - 
   - 
-  - „cop. 25.10.35“ (married 25 Oct. 1835) on her [1812 baptism record](xref:genealogy/petzen/pet-b-1812a), see the 2 and 6 Dec. 1812 rows above.
+  - "cop. 25.10.35" (married 25 Oct. 1835) on her [1812 baptism record](xref:genealogy/petzen/pet-b-1812a), see the 2 and 6 Dec. 1812 rows above.
   - *record not yet found*
 * - D
   - 13 May 1838
@@ -405,7 +405,7 @@ link to the prior generation, the proof of who his parent’s are.
   - 
   - 
   - 
-  - „gest. 13.5.38“ (died 13 May 1838) on his [1803 marriage record](xref:genealogy/petzen/pet-m-1803a), see the 13 Mar. 1803 row above.
+  - "gest. 13.5.38" (died 13 May 1838) on his [1803 marriage record](xref:genealogy/petzen/pet-m-1803a), see the 13 Mar. 1803 row above.
   - *record not yet found*
 * - D
   - 14 Dec. 1869
@@ -415,7 +415,7 @@ link to the prior generation, the proof of who his parent’s are.
   - 
   - 
   - 
-  - „gest.14.12.69“ (died 14 Dec. 1869) on her [1812 baptism record](xref:genealogy/petzen/pet-b-1812a), see the 2 and 6 Dec. 1812 rows above.
+  - "gest.14.12.69" (died 14 Dec. 1869) on her [1812 baptism record](xref:genealogy/petzen/pet-b-1812a), see the 2 and 6 Dec. 1812 rows above.
   - *record not yet found*
 ```
 
@@ -522,11 +522,12 @@ Leonore.
 
 Still open:
 
-- The 1779 baptism record is given as the source of both a „get.“ and a „cop.“ note, and the 1803 marriage record
-  as the source of a second „get.“ note. Carl Friedrich Gottlieb Krückeberg's baptism on 18 Apr. 1779 has been
-  confirmed. His death on 13 May 1838, known only from the Nachtrag „gest. 13.5.38“ on the 1803 marriage record, is
-  not yet confirmed: the record of his death is available only in the Kirchenbuch held at the Bückeburg branch of the
-  Lower Saxony state archive (NLA). (The earlier translations
-  „18 Mar. 1779“ and „15 Oct. 1835“ were corrected to 18 Apr. 1779 and 25 Oct. 1835: the
+- The 1779 baptism record is given as the source of both a "get." and a "cop." note, and the
+  1803 marriage record as the source of a second "get." note. Carl Friedrich Gottlieb
+  Krückeberg's baptism on 18 Apr. 1779 has been confirmed. His death on 13 May 1838, known only
+  from the Nachtrag "gest. 13.5.38" on the 1803 marriage record, is not yet confirmed: the record
+  of his death is available only in the Kirchenbuch held at the Bückeburg branch of the Lower
+  Saxony state archive (NLA). (The earlier translations "18 Mar. 1779" and "15 Oct. 1835" were
+  corrected to 18 Apr. 1779 and 25 Oct. 1835: the
   [1779 baptism record](xref:genealogy/petzen/pet-b-1779b) is dated 18 April 1779.)
 ::::
