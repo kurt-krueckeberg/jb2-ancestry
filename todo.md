@@ -1,6 +1,6 @@
 # Plan
 
-## Edit event-tables.md
+## Add file Explaining Nachtäge
 
 Add the explanation of Nachträge and its significance found in the [jb2-gen project[(https://github.com/kurt-krueckeberg/jb2-gen), which is
 in the file [root/significance-of-nachträge.md](https://github.com/kurt-krueckeberg/jb2-gen/blob/main/root/significance-of-nachtr%C3%A4ge.md),
@@ -13,6 +13,13 @@ the significance of Nachträge.
 
 The Nachträge discussion should come on a page before the event tables main discussion. The
 concept of correlating church ceremonies and their information should first be mentioned.  
+
+## Corrlated Related Nachträge 
+
+The Marriage of Carl Friedrich Gottlieb Krückeberg has Nachtraäge giving his baptism date and
+his death date. His baptism also has Nachtrage that gives his death date, and it is the same
+death date as found in his marriage record. This is two Nachträge that agree on the death date.
+I might want to empahsiye this.
 
 ## Overview of folders in this proejct
 
