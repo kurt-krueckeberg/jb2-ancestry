@@ -522,7 +522,10 @@ Leonore.
 Still open:
 
 - The 1779 baptism record is given as the source of both a „get.“ and a „cop.“ note, and the 1803 marriage record
-  as the source of a second „get.“ note. This should be checked against the two records. (The earlier translations
+  as the source of a second „get.“ note. Carl Friedrich Gottlieb Krückeberg's baptism on 18 Apr. 1779 has been
+  confirmed. His death on 13 May 1838, known only from the Nachtrag „gest. 13.5.38“ on the 1803 marriage record, is
+  not yet confirmed: the record of his death is available only in the Kirchenbuch held at the Bückeburg branch of the
+  Lower Saxony state archive (NLA). (The earlier translations
   „18 Mar. 1779“ and „15 Oct. 1835“ were corrected to 18 Apr. 1779 and 25 Oct. 1835: the
   [1779 baptism record](xref:genealogy/petzen/pet-b-1779b) is dated 18 April 1779.)
 ::::
