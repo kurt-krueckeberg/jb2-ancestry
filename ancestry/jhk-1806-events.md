@@ -165,22 +165,22 @@ This table correlates the information found in the Immanuel Lutheran
   - Baptized in Petzen
     
     Confirmed by Fritze
-* - Emigration
+* - E
   - 13 Sep. 1849
   - Johann Heinrich Krǘckeberg family
   - 
   - 
   - 
   - 
-  - 
-* - Arrival in Adams CO. IN
+  - Date of emigration 
+* - A
   - 21 Nov. 1849
   - Johann Heinrich Krǘckeberg family
   - 
   - 
   - 
   - 
-  - 
+  - Arrival in Adams CO, Indiana 
 ```
 
 ## TODO: Add event table for family or origin...
