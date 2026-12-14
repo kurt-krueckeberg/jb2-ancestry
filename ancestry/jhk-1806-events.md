@@ -41,7 +41,7 @@ This table correlates the information found in the Immanuel Lutheran
 
 ### Event Table
 
-```{flat-table} Events based on [immanuel:ROOT:DEC-BIO-Krueckeberg-01](xref:immanuel/immanuel/dec-bio-krueckeberg-01)
+```{flat-table} Events based on [Immanuel Lutheran Biography of Johann Heinrich Krückeberg](xref:immanuel/immanuel/dec-bio-krueckeberg-01)
 :header-rows: 1
 :class: wide-table
 :widths: 3 7 15 18 12 5 20 20
@@ -183,7 +183,7 @@ This table correlates the information found in the Immanuel Lutheran
   - 
 ```
 
-## Nachträge Table
+## TODO: Add event table for family or origin...
 
-**TODO**: Merge the Nachträge into the event table as was done in cfkß1807ßevents.md
+...which is currently in a file in the ancstry folder.
 ::::
