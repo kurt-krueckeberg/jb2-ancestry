@@ -50,9 +50,7 @@ This table correlates the information found in the Immanuel Lutheran
   - Name of Subject
   - Father
   - Mother
-  - Residence / Village
-  - House Number
-  - Work
+  - Place 
   - Sponsors / Witnesses
   - Notes
 * - B
@@ -64,15 +62,12 @@ This table correlates the information found in the Immanuel Lutheran
   - 
   - 
   - 
-  - 
 * - Ba
   - 1806
   - Johann Heinrich Krückeberg
   - Jobst Krückeberg
   - Christine Eleonore Tägtmeier
   - Behrenbusch
-  - 
-  - 
   - - Gottlieb Krückeberg
     - Christian Tägtmeier
   - Baptized by Stille in Petzen church.
@@ -83,8 +78,6 @@ This table correlates the information found in the Immanuel Lutheran
   - Catharina Hahn
   - Evesen
   - 
-  - 
-  - 
   - [Family are tenants at Wilharms](xref:nla/146/doc1)
 * - Ba
   - 29 Jan. 1808
@@ -92,8 +85,6 @@ This table correlates the information found in the Immanuel Lutheran
   - Fridrich Wilhelm Weiland
   - Catharina Hahn
   - Evesen
-  - 
-  - 
   - 
   - - Baptized by Stille
     - [Family lives by Wilharms](xref:nla/146/doc1)
@@ -104,8 +95,6 @@ This table correlates the information found in the Immanuel Lutheran
   - Christine Eleonore Tägtmeier
   - 
   - 
-  - 
-  - 
   - Confirmed by Stille
 * - C
   - Around Easter 1822
@@ -114,16 +103,12 @@ This table correlates the information found in the Immanuel Lutheran
   - Catharina Hahn
   - 
   - 
-  - 
-  - 
   - Confirmed Pastor Stille
 * - M
   - not given
   - Johann Heinrich Krückeberg & Caroline Sophie Weiland
   - Jobst Krückeberg
   - Christine Eleonore Tägtmeier
-  - 
-  - 
   - 
   - 
   - Married by Stille
@@ -135,15 +120,11 @@ This table correlates the information found in the Immanuel Lutheran
   - 
   - 
   - 
-  - 
-  - 
 * - Ba
   - 9 Mar. 1834
   - Caroline Philippine Dorathee
   - Johann Heinrich Krückeberg
   - Catharina Hahn
-  - 
-  - 
   - 
   - - Doratha Weiland
     - Philippine Watermann
@@ -157,15 +138,11 @@ This table correlates the information found in the Immanuel Lutheran
   - 
   - 
   - 
-  - 
-  - 
 * - Ba
   - 28 Aug. 1835
   - Christine Sophie Eleonore
   - Johann Heinrich Krückeberg
   - Catharina Hahn
-  - 
-  - 
   - 
   - Christine Bleeke
   - Baptized in Petzen
@@ -177,15 +154,11 @@ This table correlates the information found in the Immanuel Lutheran
   - 
   - 
   - 
-  - 
-  - 
 * - Ba
   - 18 June 1837
   - Phlippine Christine
   - Johann Heinrich Krückeberg
   - Catharina Hahn
-  - 
-  - 
   - 
   - Caroline Most
   - Baptized in Petzen
@@ -199,13 +172,9 @@ This table correlates the information found in the Immanuel Lutheran
   - 
   - 
   - 
-  - 
-  - 
 * - Arrival in Adams CO. IN
   - 21 Nov. 1849
   - Johann Heinrich Krǘckeberg family
-  - 
-  - 
   - 
   - 
   - 
