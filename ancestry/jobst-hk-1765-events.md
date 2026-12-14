@@ -19,7 +19,7 @@ number of #10 in Berenbusch, as well as his father’s occupation.
 
 ## Details of Petzen Baptism Record for Johann Heinrich Krückeberg
 
-```{list-table}
+```{flat-table}
 :header-rows: 1
 
 * - Father
