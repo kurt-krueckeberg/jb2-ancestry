@@ -10,6 +10,16 @@ site:
 
 # Johann Heinrich Krückeberg (1806-1879) Family Event Table
 
+Johann Heinrich Krückeberg was born at no. 10 Berenbusch in Schaumburg-lippe, and he emigrated
+with his family in 1850. The starting point in tracing his ancestry is his Immanuel Lutheran,
+Decatur, Indiana, founder's biography.
+
+This page contains several tables:
+
+1. ?
+2. ?
+3. ?
+
 ## Event Table for Johann Heinrich Krückeberg
 
 This table correlates the information found in the Immanuel Lutheran 
@@ -39,9 +49,9 @@ This table correlates the information found in the Immanuel Lutheran
   - **D**
 ```
 
-### Event Table
+### Information Found in Immanuel Lutheran Founder's Biography
 
-```{flat-table} Events based on [Immanuel Lutheran Biography of Johann Heinrich Krückeberg](xref:immanuel/immanuel/dec-bio-krueckeberg-01)
+```{flat-table} Information from [Immanuel Lutheran Biography of Johann Heinrich Krückeberg](xref:immanuel/immanuel/dec-bio-krueckeberg-01)
 :header-rows: 1
 :class: wide-table
 :widths: 3 7 15 18 12 5 20 20
@@ -183,7 +193,33 @@ This table correlates the information found in the Immanuel Lutheran
   - Arrival in Adams CO, Indiana 
 ```
 
-## TODO: Add event table for family or origin...
+## Petzen Records Event Table for the Family of Origin of Johann Heinrich Krückeberg (1806-1879)
 
-...which is currently in a file in the ancstry folder.
-::::
+```{flat-table} Petzen Parish Records Event Table for Carl Friedrich Krückeberg Family of Origin
+:header-rows: 1
+:class: wide-table
+:widths: 3 6 12 15 10 8 13 11 14 8
+
+* - Event Type
+  - Event Date
+  - Name of Subject
+  - Father
+  - Mother
+  - Place
+  - Sponsors
+  - Notes
+  - Nachtrag (cross-link)
+  - Record Page(s)
+* - M
+  - October 12, 1790
+  - Jobst Heinrich Krückeberg & Philippine Christine Eleonore Tegtmeier
+  - not given
+  - not given
+  - Groom: ????
+    Bride: ????
+  - 
+  - 
+  - 
+  - [1790 Johann Heinrich Krückeberg Marriage](xref:genealogy/petzen/pet-m-1790c)
+```
+:::::
