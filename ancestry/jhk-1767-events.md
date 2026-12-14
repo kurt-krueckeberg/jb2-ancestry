@@ -1,3 +1,13 @@
+---
+site:
+  hide_toc: true
+  hide_outline: true
+  hide_title_block: true
+---
+
+::::{div}
+:class: col-page wide-page
+
 # Johann Heinrich Krückeberg (1767-1805) Family Event Table
 
 ## Introduction
@@ -248,4 +258,4 @@ Events based on Petzen Church Records
     
     Died Sep 11, 1878
 ```
-
+::::

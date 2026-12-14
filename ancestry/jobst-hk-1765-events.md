@@ -1,3 +1,13 @@
+---
+site:
+  hide_toc: true
+  hide_outline: true
+  hide_title_block: true
+---
+
+::::{div}
+:class: col-page wide-page
+
 # Jobst Heinrich Krückeberg (1765-1822) Family Event Table
 
 ## What was the Family of Origin of Johann Heinrich Krückeberg (1807-1879)?
@@ -374,4 +384,4 @@ sponsor. She is still alive! Who would this be?
   - [1792 Philippine Caroline Christine Kruckeberg Baptism](xref:genealogy/petzen/pet-b-1792a)
   - 2nd marriage: 11 May 1834
 ```
-
+::::
