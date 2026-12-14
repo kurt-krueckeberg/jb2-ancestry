@@ -1,3 +1,13 @@
+---
+site:
+  hide_toc: true
+  hide_outline: true
+  hide_title_block: true
+---
+
+::::{div}
+:class: col-page wide-page
+
 # Johann Heinrich Krückeberg (1806-1879) Family Event Table
 
 ## Event Table for Johann Heinrich Krückeberg
@@ -212,5 +222,5 @@ This table correlates the information found in the Immanuel Lutheran
 
 ## Nachträge Table
 
-**TODO**
-
+**TODO**: Merge the Nachträge into the event table as was done in cfkß1807ßevents.md
+::::
