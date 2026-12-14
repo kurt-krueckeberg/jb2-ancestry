@@ -21,6 +21,7 @@ number of #10 in Berenbusch, as well as his father’s occupation.
 
 ```{flat-table}
 :header-rows: 1
+:class: wide-table
 
 * - Father
   - Mother
@@ -137,6 +138,7 @@ sponsor. She is still alive! Who would this be?
 
 ```{list-table} Events based on Petzen Church Records
 :header-rows: 1
+:class: wide-table
 
 * - Event
   - Event Date
@@ -371,6 +373,7 @@ sponsor. She is still alive! Who would this be?
 
 ```{list-table} Nachträge
 :header-rows: 1
+:class: wide-table
 
 * - Name of Subject
   - Source Record

@@ -56,6 +56,7 @@ Events based on Petzen Church Records
 
 ```{flat-table}
 :header-rows: 1
+:class: wide-table
 
 * - Event
   - Event Date
@@ -248,6 +249,7 @@ Events based on Petzen Church Records
 
 ```{list-table} Nachträge
 :header-rows: 1
+:class: wide-table
 
 * - Name of Subject
   - Source Record
