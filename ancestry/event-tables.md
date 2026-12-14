@@ -2,13 +2,14 @@
 
 ## ✅ Creating Event Tables
 
-To help identify and document the ancestry of the two Krückeberg families who emigrated from
-Schaumburg-Lippe, that Johann Heinrich Krückeberg (1806-1879) and Carl Friedrich Krückeberg (born
-1807), **event tables** synthesizes the Petzen parish records involving their families of origin.
+To help identify and document the ancestry of the Johann Heinrich Krückeberg (1806-1879) and
+Carl Friedrich Krückeberg (born 1807) families, who emigrated from Schaumburg-Lippe in the mid
+nineteeth century, **event tables** synthesizes the Petzen parish records involving their
+families of origin.
 
 Furthermore, some church register entires have marginal addenda (Nachträge) that were later
 added, written in a smaller hand, that provide dates of other church ceremonies involving
-the same individual. These cross references confirm the individual’s identity in these
+the same individual. These cross references confirm the individual’s identity in the
 cross referenced records.
 
 ## ✅ What the Event Table Is
