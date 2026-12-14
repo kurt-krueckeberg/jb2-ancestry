@@ -43,7 +43,7 @@ This table correlates the information found in the Immanuel Lutheran
 
 ```{flat-table} Events based on [immanuel:ROOT:DEC-BIO-Krueckeberg-01](xref:immanuel/immanuel/dec-bio-krueckeberg-01)
 :header-rows: 1
-:class: weide-table
+:class: wide-table
 
 * - Event
   - Event Date
