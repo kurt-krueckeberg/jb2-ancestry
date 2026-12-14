@@ -219,7 +219,7 @@ This table correlates the information found in the Immanuel Lutheran
     Bride: Meinsen no. 41
   - 
   - 
-  - On this record: groom „gest. 24.10.22“ (died 24 Oct. 1822), see his [1822 burial record](xref:genealogy/petzen/pet-d-1822b);
+  - On this record: groom: „gest. 24.10.22“ (died 24 Oct. 1822), see his [1822 burial record](xref:genealogy/petzen/pet-d-1822b);
     bride: „+ 1849“ (died 1849), see church register in Bückeburg archive.
   - [1790 Jobst Heinrich Krückeberg Marriage](xref:genealogy/petzen/pet-m-1790c)
 ```
