@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="844" height="144" viewBox="0 0 844 144" role="img" aria-labelledby="title desc">
+  <title id="title">Krückeberg Ancestry logo</title>
+  <desc id="desc">A transparent SVG wordmark with curly braces around the text Krückeberg Ancestry, styled for dark mode.</desc>
+  <style>
+    .logo {
+      font-family: "Roboto Slab", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      text-rendering: optimizeLegibility;
+    }
+    .brace {
+      fill: #F37726;
+      font-size: 80px;
+    }
+    .word {
+      fill: #EFEFEF;
+      font-size: 70px;
+    }
+  </style>
+  <rect width="100%" height="100%" fill="none"/>
+  <g class="logo" dominant-baseline="middle">
+    <text class="brace" x="35" y="72" text-anchor="middle">{</text>
+    <text class="word" x="422" y="72" text-anchor="middle">Krückeberg Ancestry</text>
+    <text class="brace" x="809" y="72" text-anchor="middle">}</text>
+  </g>
+</svg>

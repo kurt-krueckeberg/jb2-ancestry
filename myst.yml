@@ -158,7 +158,7 @@ site:
   options:
     folders: true
     style: _static/overrides.css
-    logo: _static/light-krueckeberg-ancestry.svg
-    logo_dark: _static/dark-krueckeberg-ancestry.svg
+    logo: _static/light-krueckeberg-ancestry-v2.svg
+    logo_dark: _static/dark-krueckeberg-ancestry-v2.svg
     logo_alt: Krückeberg Ancestry
   template: book-theme
