@@ -7,8 +7,9 @@ This table correlates information found in the Immanuel Lutheran
 
 ### Event Codes
 
-```{list-table}
+```{flat-table}
 :header-rows: 1
+:width: 40%
 
 * - Event
   - Code
