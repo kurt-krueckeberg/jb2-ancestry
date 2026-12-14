@@ -53,7 +53,7 @@ This table correlates the information found in the Immanuel Lutheran
   - Father
   - Mother
   - Place 
-  - Sponsors / Witnesses
+  - Sponsors
   - Notes
 * - B
   - 12 Aug. 1806
@@ -61,7 +61,6 @@ This table correlates the information found in the Immanuel Lutheran
   - Jobst Krückeberg
   - Christine Eleonore Tägtmeier
   - Behrenbusch
-  - 
   - 
   - 
 * - Ba
