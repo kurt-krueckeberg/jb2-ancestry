@@ -33,6 +33,7 @@ The abbrevations typically used for Nachtrge are these:
 
 
 ```{figure} images/nachtrag-example1.png
+:class: image-override
 
 Name des Kindes (Name of the child)
 ```
@@ -54,6 +55,7 @@ The text to the right of "Krückeberg" and written in a smaller hand is the Nach
 
 
 ```{figure} images/nachtrag-example2.png
+:class: image-override
 
 Name, Stand Religion u. Geburtsort des Vaters (Name, Status, Religion, and Birthplace of Father) 
 ```
@@ -75,6 +77,7 @@ The Nachträge appears under "n. 18 in" and in the lower right hand corner.
 
 
 ```{figure} images/nachtrag-example3.png
+:class: image-override
 
 Name, Religion u. Geburtsort der Mutter (Name, Religion and Birthplace of the Mother)
 ```
