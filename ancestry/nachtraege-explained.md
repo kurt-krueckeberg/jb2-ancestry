@@ -26,7 +26,7 @@ The text written in a smaller hand is the Nachtrag:
 
     cop. is short for copulirt
     gest. is short for gestorben 
-* - married 25 Octoboer 1835\
+  - married 25 Octoboer 1835\
     died 14 December 1869
 ```
  
