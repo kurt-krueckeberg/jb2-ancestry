@@ -14,7 +14,7 @@ Each highlights the **Nachtrag**.
 Name des Kindes (Name of the child)
 ```
 
-The text written in a smaller hand is the Nachtrag:
+The textu to the right of "Krückeberg" and written in a smaller hand is the Nachtrag:
 
 ```{flat-table}
 :header-rows: 1
