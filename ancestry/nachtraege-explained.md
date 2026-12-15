@@ -7,12 +7,28 @@ a German church record will cross reference other church records involving
 the same indivdual. An example is the 6 December 1812
 [baptism of Caroline Dorothee Krückeberg](xref:genealogy/petzen/pet-b-1812a).
 Below are excerpts of the information about the infant, her father and her mother.
+Each highlights the **Nachtrag**.
 
 ```{figure} images/nachtrag-example1.png
 
 Name des Kindes (Name of the child)
 ```
 
+The text written in a smaller hand is the Nachtrag:
+
+```{flat-table}
+:header-rows: 1
+
+* - German
+  - English
+* - cop. 25.10.35\
+    gest. 14.12.69
+
+    cop. is short for copulirt
+    gest. is short for gestorben 
+* - married 25 Octoboer 1835\
+    died 14 December 1869
+```
  
 ```{figure} images/nachtrag-example2.png
 
