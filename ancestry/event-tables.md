@@ -32,8 +32,8 @@ And it contains information concerning the:
 - **Work (when given)**
 - **Status of the Head of Household (when given)**
 - **Baptism Sponsor relationships**
-- **Nachtrag**
-- **Notes to capture important details**
+- **Nachträg**
+- **Notes toe/Addenda capture important details**
 
 ## ✅ Why the Event Table Matters
 
