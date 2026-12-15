@@ -283,7 +283,8 @@ link to the prior generation, the proof of who his parent’s are.
   - Place
   - Sponsors
   - Notes
-  - Nachtrag (cross-link)
+  - Nachträge\
+    (cross-links)
   - Record Page(s)
 * - M
   - 13 Mar. 1803

@@ -208,7 +208,8 @@ This table correlates the information found in the Immanuel Lutheran
   - Place
   - Sponsors
   - Notes
-  - Nachtrag (cross-link)
+  - Nachträge\
+    (cross-links)
   - Record Page(s)
 * - M
   - October 12, 1790
