@@ -220,7 +220,8 @@ This table correlates the information found in the Immanuel Lutheran
     Bride: Meinsen no. 41
   - 
   - 
-  - On this record: groom: "gest. 24.10.22" (died 24 Oct. 1822), see his [1822 burial record](xref:genealogy/petzen/pet-d-1822b);
+  - On this record:\
+    groom: "gest. 24.10.22" (died 24 Oct. 1822), see his [1822 burial record](xref:genealogy/petzen/pet-d-1822b).\
     bride: "† 1849" (died 1849), see church register in Bückeburg archive.
   - [1790 Jobst Heinrich Krückeberg Marriage](xref:genealogy/petzen/pet-m-1790c)
 * - B
@@ -231,7 +232,10 @@ This table correlates the information found in the Immanuel Lutheran
   - Berenbusch #10
   - 
   - Born 6 p.m.
-  - On this record: "1. cop. 23.2.1812" (married 23 Feb. 1812), "2. cop. 11.5.34" (married 2nd time 11 May 1834) and "gest. 26.10.70" (died 26 Oct. 1870), see the 1812, 1834 and 1870 rows below.
+  - On this record:\
+    "1. cop. 23.2.1812" (married 23 Feb. 1812), see the 1812 row below.\
+    "2. cop. 11.5.34" (married 2nd time 11 May 1834), see the 1834 row below.\
+    "gest. 26.10.70" (died 26 Oct. 1870), see the 1870 row below.
   - [1792 Philippine Caroline Christine Krückeberg Baptism](xref:genealogy/petzen/pet-b-1792a)
 * - Ba
   - 3 Feb. 1792
@@ -242,7 +246,10 @@ This table correlates the information found in the Immanuel Lutheran
   - + the old Krückeberg, as grandmother
     + wife of Fahlsing, the shepherd, Evesen
   - 
-  - On this record: "1. cop. 23.2.1812" (married 23 Feb. 1812), "2. cop. 11.5.34" (married 2nd time 11 May 1834) and "gest. 26.10.70" (died 26 Oct. 1870), see the 1812, 1834 and 1870 rows below.
+  - On this record:\
+    "1. cop. 23.2.1812" (married 23 Feb. 1812), see the 1812 row below.\
+    "2. cop. 11.5.34" (married 2nd time 11 May 1834), see the 1834 row below.\
+    "gest. 26.10.70" (died 26 Oct. 1870), see the 1870 row below.
   - [1792 Philippine Caroline Christine Krückeberg Baptism](xref:genealogy/petzen/pet-b-1792a)
 * - B
   - 14 Feb. 1798
@@ -346,9 +353,14 @@ This table correlates the information found in the Immanuel Lutheran
   - + Groom: bachelor, Colonus, 21
     + Bride: 21
     + Proclaimed 15, 22 and 29 Dec. 1811
-  - On this record: groom "geb. 29.2.1792" (born 29 Feb. 1792); bride "geb. 1.2.92" (born 1 Feb. 1792), see the 1792 rows above; "2. Cop. 11.5.34" (married 2nd time 11 May 1834) and "gest. 26.10.70" (died 26 Oct. 1870), see the 1834 and 1870 rows below.
+  - On this record:\
+    groom: "geb. 29.2.1792" (born 29 Feb. 1792).\
+    bride: "geb. 1.2.92" (born 1 Feb. 1792), see the 1792 rows above.\
+    bride: "2. Cop. 11.5.34" (married 2nd time 11 May 1834), see the 1834 row below.\
+    bride: "gest. 26.10.70" (died 26 Oct. 1870), see the 1870 row below.
 
-    On her [1792 baptism record](xref:genealogy/petzen/pet-b-1792a): "1. cop. 23.2.1812" (married 23 Feb. 1812), confirms this row.
+    On her [1792 baptism record](xref:genealogy/petzen/pet-b-1792a):\
+    "1. cop. 23.2.1812" (married 23 Feb. 1812), confirms this row.
   - [1812 Philippine Caroline Christine Krückeberg Marriage](xref:genealogy/petzen/pet-m-1812b)
 * - C
   - 21 April 1816
@@ -381,9 +393,11 @@ This table correlates the information found in the Immanuel Lutheran
     + Died 2 p.m.; buried 24 Oct. 1822 in Petzen
     + Cause: convulsions and hemorrhaging
     + Survived by his widow and 4 children: 3 daughters and 1 son
-  - On this record: "die Witve starb d 8. [Mai?] 1849" (the widow died 8 [May?] 1849), see the 1849 row below.
+  - On this record:\
+    "die Witve starb d 8. [Mai?] 1849" (the widow died 8 [May?] 1849), see the 1849 row below.
 
-    On his [1790 marriage record](xref:genealogy/petzen/pet-m-1790c): "gest. 21.10.22" (died 21 Oct. 1822), confirms this row.
+    On his [1790 marriage record](xref:genealogy/petzen/pet-m-1790c):\
+    "gest. 21.10.22" (died 21 Oct. 1822), confirms this row.
   - [1822 Jobst Heinrich Krückeberg Death](xref:genealogy/petzen/pet-d-1822b)
 * - M
   - 11 May 1834
@@ -393,7 +407,11 @@ This table correlates the information found in the Immanuel Lutheran
   - 
   - 
   - 
-  - "2. cop. 11.5.34" (married 2nd time 11 May 1834) on her [1792 baptism record](xref:genealogy/petzen/pet-b-1792a) and her [1812 marriage record](xref:genealogy/petzen/pet-m-1812b), see the 1792 and 1812 rows above.
+  - On her [1792 baptism record](xref:genealogy/petzen/pet-b-1792a):\
+    "2. cop. 11.5.34" (married 2nd time 11 May 1834), see the 1792 rows above.
+
+    On her [1812 marriage record](xref:genealogy/petzen/pet-m-1812b):\
+    "2. Cop. 11.5.34" (married 2nd time 11 May 1834), see the 1812 row above.
   - *record not yet found*
 * - D
   - 8 [May?] 1849
@@ -403,7 +421,11 @@ This table correlates the information found in the Immanuel Lutheran
   - 
   - 
   - 
-  - "†1849" (died 1849) on her [1790 marriage record](xref:genealogy/petzen/pet-m-1790c), see the 12 Oct. 1790 row above; "die Witve starb d 8. [Mai?] 1849" on her husband's [1822 death record](xref:genealogy/petzen/pet-d-1822b), see the 21 Oct. 1822 row above.
+  - On her [1790 marriage record](xref:genealogy/petzen/pet-m-1790c):\
+    "†1849" (died 1849), see the 12 Oct. 1790 row above.
+
+    On her husband's [1822 death record](xref:genealogy/petzen/pet-d-1822b):\
+    "die Witve starb d 8. [Mai?] 1849" (the widow died 8 [May?] 1849), see the 21 Oct. 1822 row above.
   - *record not yet found*
 * - D
   - 26 Oct. 1870
@@ -413,7 +435,11 @@ This table correlates the information found in the Immanuel Lutheran
   - 
   - 
   - 
-  - "gest. 26.10.70" (died 26 Oct. 1870) on her [1792 baptism record](xref:genealogy/petzen/pet-b-1792a) and her [1812 marriage record](xref:genealogy/petzen/pet-m-1812b), see the 1792 and 1812 rows above.
+  - On her [1792 baptism record](xref:genealogy/petzen/pet-b-1792a):\
+    "gest. 26.10.70" (died 26 Oct. 1870), see the 1792 rows above.
+
+    On her [1812 marriage record](xref:genealogy/petzen/pet-m-1812b):\
+    "gest. 26.10.70" (died 26 Oct. 1870), see the 1812 row above.
   - *record not yet found*
 ```
 
