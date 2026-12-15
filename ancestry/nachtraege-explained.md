@@ -9,16 +9,21 @@ the same indivdual. An example is the 6 December 1812
 Below are excerpts of the information about the infant, her father and her mother.
 
 ```{figure} images/nachtrag-example1.png
+
+Name des Kindes (Name of the child)
 ```
 
  
 ```{figure} images/nachtrag-example2.png
+
+Name, Stand Religion u. Geburtsort des Vaters (Name, Status, Religion, and Birthplace of Father) 
 ```
 
   
 ```{figure} images/nachtrag-example3.png
-```
 
+Name, Religion u. Geburtsort der Mutter (Name, Religion and Birthplace of the Mother)
+```
 
 ## The Significance of *Nachträge* in German Church Records (Kirchenbücher)
 
