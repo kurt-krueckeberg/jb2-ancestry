@@ -4,11 +4,22 @@
 
 **Nachtrag** is German for addendum. Its plural form is Nachträge. Sometimes
 a German church record will cross reference other church records involving 
-the same indivdual.
+the same indivdual. An example is the 6 December 1812
+[baptism of Caroline Dorothee Krückeberg](xref:genealogy/petzen/pet-b-1812a).
+Below are excerpts of the information about the infant, her father and her mother.
 
-An example is the 6 December 1812 [baptism of Caroline Dorothee Krückeberg](xref:genealogy/petzen/pet-b-1812a)
-...
+```{figure} images/nachtrag-example1.png
+```
+
+ 
+```{figure} images/nachtrag-example2.png
+```
+
   
+```{figure} images/nachtrag-example3.png
+```
+
+
 ## The Significance of *Nachträge* in German Church Records (Kirchenbücher)
 
 From a research perspective, the *Nachträge* (later additions or marginal
