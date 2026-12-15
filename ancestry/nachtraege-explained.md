@@ -27,7 +27,7 @@ The text written in a smaller hand is the Nachtrag:
     died 14 December 1869
 ```
 
-**cop.** is short for copulirt, and **gest.** is short for gestorben .
+**cop.** is short for copulirt (married), and **gest.** is short for gestorben (died).
 
 
 ```{figure} images/nachtrag-example2.png
