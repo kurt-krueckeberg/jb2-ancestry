@@ -9,6 +9,29 @@ the same indivdual. An example is the 6 December 1812
 Below are excerpts of the information about the infant, her father and her mother.
 Each highlights the **Nachtrag**.
 
+The abbrevations typically used for Nachtrge are these:
+
+```{flat-table}
+:header-rows: 1
+
+* - Abbreviation
+  - Complete Term
+  - Meaning
+* - cop.
+  - copulirt
+  - married
+* - geb.
+  - geboren
+  - born
+* - get.
+  - getauft
+  - baptized
+* - gest. 
+  - gestorben
+  - died
+``` 
+
+
 ```{figure} images/nachtrag-example1.png
 
 Name des Kindes (Name of the child)
@@ -68,28 +91,6 @@ The Nachtraga appears on the last line under "in Evesen"
 ```
 
 **get.** is short for baptized.
-
-The abbrevations typically used for Nachtrge are these:
-
-```{flat-table}
-:header-rows: 1
-
-* - Abbreviation
-  - Complete Term
-  - Meaning
-* - cop.
-  - copulirt
-  - married
-* - geb.
-  - geboren
-  - born
-* - get.
-  - getauft
-  - baptized
-* - gest. 
-  - gestorben
-  - died
-``` 
 
 ## The Significance of *Nachträge* in German Church Records (Kirchenbücher)
 
