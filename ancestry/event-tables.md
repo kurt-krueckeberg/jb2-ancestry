@@ -32,7 +32,7 @@ And it contains information concerning the:
 - **Work (when given)**
 - **Status of the Head of Household (when given)**
 - **Baptism Sponsor relationships**
-- **Nachträg**
+- **Nachträge**
 - **Notes toe/Addenda capture important details**
 
 ## ✅ Why the Event Table Matters
@@ -77,7 +77,7 @@ These are the columns the event tables will contain:
   (as written)
 - Work (if present)
 - Sponsors / witnesses (as written)
-- Nachtrag
+- Nachträge
 - Notes (abbreviations, ambiguity, ditto marks)
 - Record Page
 
