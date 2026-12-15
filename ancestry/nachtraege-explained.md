@@ -38,7 +38,7 @@ The abbrevations typically used for Nachtrge are these:
 Name des Kindes (Name of the child)
 ```
 
-The text to the right of "Krückeberg" and written in a smaller hand is the Nachtrag:
+The Nachtrag is the text to the right of "Krückeberg" and written in a smaller hand.
 
 ```{flat-table}
 :header-rows: 1
