@@ -70,9 +70,6 @@ The Nachträge appears under "n. 18 in" and in the lower right hand corner.
   - married 13 March 1803
 ```
 
-**gest.** is short for gestorben (died), and **co.** is short for copulirt (married).
-
-
 ```{figure} images/nachtrag-example3.png
 :class: image-override
 
