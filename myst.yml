@@ -25,6 +25,8 @@ project:
       children:
         - file: ancestry/event-tables.md
           title: 'The Method: Event Tables'
+        - file: ancestry/nachtraege-explained.md
+          title: Nachträge Explained
         - file: ancestry/cfk-1807-events.md
         - file: ancestry/jhk-branch.md
           title: 'Analysis II: Johann Heinrich Krückeberg (b. 1806)'
