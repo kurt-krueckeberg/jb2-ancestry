@@ -29,7 +29,6 @@ And it contains information concerning the:
 - **Principal Subject of the ceremony**
 - **Parents (when given)**
 - **Residence indicators**
-- **House numbers (when they begin appearing)**
 - **Work (when given)**
 - **Status of the Head of Household (when given)**
 - **Baptism Sponsor relationships**
@@ -72,12 +71,12 @@ These are the columns the event tables will contain:
 - Name of subject
 - Father (as written; normalized in parentheses)
 - Mother (as written; normalized in parentheses)
-- Residence / village
+- Place
   (Baptism & Confirmation only)
   (as written)
-- House number (when available)
 - Work (if present)
 - Sponsors / witnesses (as written)
+- Nachtrag
 - Notes (abbreviations, ambiguity, ditto marks)
 - Record Page
 
