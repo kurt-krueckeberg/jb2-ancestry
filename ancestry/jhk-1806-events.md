@@ -195,7 +195,7 @@ This table correlates the information found in the Immanuel Lutheran
 
 ## Petzen Records Event Table for the Family of Origin of Johann Heinrich Krückeberg (1806-1879)
 
-```{flat-table} Petzen Parish Records Event Table for Carl Friedrich Krückeberg Family of Origin
+```{flat-table} Petzen Parish Records Event Table for Johann Heinrich Krückeberg Family of Origin
 :header-rows: 1
 :class: wide-table
 :widths: 3 6 12 15 10 8 13 11 14 8
@@ -223,5 +223,200 @@ This table correlates the information found in the Immanuel Lutheran
   - On this record: groom: "gest. 24.10.22" (died 24 Oct. 1822), see his [1822 burial record](xref:genealogy/petzen/pet-d-1822b);
     bride: "† 1849" (died 1849), see church register in Bückeburg archive.
   - [1790 Jobst Heinrich Krückeberg Marriage](xref:genealogy/petzen/pet-m-1790c)
+* - B
+  - 1 Feb. 1792
+  - Philippine Caroline Christine Krückeberg
+  - Jobst Heinrich Krückeberg, shoemaker
+  - Christine Philippine Eleonore née Tegtmeyer
+  - Berenbusch #10
+  - 
+  - Born 6 p.m.
+  - On this record: "1. cop. 23.2.1812" (married 23 Feb. 1812), "2. cop. 11.5.34" (married 2nd time 11 May 1834) and "gest. 26.10.70" (died 26 Oct. 1870), see the 1812, 1834 and 1870 rows below.
+  - [1792 Philippine Caroline Christine Krückeberg Baptism](xref:genealogy/petzen/pet-b-1792a)
+* - Ba
+  - 3 Feb. 1792
+  - Philippine Caroline Christine Krückeberg
+  - Jobst Heinrich Krückeberg, shoemaker
+  - Christine Philippine Eleonore née Tegtmeyer
+  - Berenbusch #10
+  - + the old Krückeberg, as grandmother
+    + wife of Fahlsing, the shepherd, Evesen
+  - 
+  - On this record: "1. cop. 23.2.1812" (married 23 Feb. 1812), "2. cop. 11.5.34" (married 2nd time 11 May 1834) and "gest. 26.10.70" (died 26 Oct. 1870), see the 1812, 1834 and 1870 rows below.
+  - [1792 Philippine Caroline Christine Krückeberg Baptism](xref:genealogy/petzen/pet-b-1792a)
+* - B
+  - 14 Feb. 1798
+  - Anne Christine Eleonore Krückeberg
+  - Jobst Heinrich Krückeberg
+  - Anna Christine Philippine Eleonore Tegtmeÿer
+  - Bärenbusch #10
+  - 
+  - 
+  - 
+  - [1798 Anne Christine Eleonore Krückeberg Birth](xref:genealogy/petzen/pet-b-1798a)
+* - Ba
+  - 18 Feb. 1798
+  - Anne Christine Eleonore Krückeberg
+  - Jobst Heinrich Krückeberg
+  - Anna Christine Philippine Eleonore Tegtmeÿer
+  - Bärenbusch #10
+  - + Ilse Margarethe Weiland, No. 1 Bärenbusch
+    + Elisabeth Aldag, No. 1 Evesen
+    + Katharine Margarethe Kuhlmann, No. 3 Evesen
+  - 
+  - 
+  - [1798 Anne Christine Eleonore Krückeberg Birth](xref:genealogy/petzen/pet-b-1798a)
+* - B
+  - 24 Jan. 1803
+  - Sophie Wilhelmine Krückeberg
+  - Jobst Heinrich Krückeberg, Hausherr
+  - Christine Philippine Techtmeÿer
+    from Meinsen
+  - Berenbusch #10
+  - 
+  - "aus Meinsen" is written small below the mother's name; it may belong to the next entry.
+  - 
+  - [1803 Sophie Wilhelmine Krückeberg Birth](xref:genealogy/petzen/pet-b-1803a)
+* - Ba
+  - 30 Jan. 1803
+  - Sophie Wilhelmine Krückeberg
+  - Jobst Heinrich Krückeberg, Hausherr
+  - Christine Philippine Techtmeÿer
+    from Meinsen
+  - Berenbusch #10
+  - Mrs. Caroline Aldag, n. 4 Evesen
+  - 
+  - 
+  - [1803 Sophie Wilhelmine Krückeberg Birth](xref:genealogy/petzen/pet-b-1803a)
+* - C
+  - 21 April 1805
+  - Philippine Caroline Christine Krückeberg
+  - Jobst Heinrich Krückeberg
+  - Christine Philippine Eleonore née Tegtmeier
+  - Bärenbusch
+  - 
+  - + Confirmed: 21 Apr. 1805
+    + Birth given as 9 Sept. 1791 in Bärenbusch, in error (born 1 Feb. 1792)
+  - 
+  - [1805 Philippine Caroline Christine Krückeberg Confirmation](xref:genealogy/petzen/pet-c-1805a)
+* - B
+  - 12 Aug. 1806
+  - Johann Heinrich Krückeberg
+  - Jobst Heinrich Krückeberg, from No. 10 Bärenbusch, shoemaker guild master (Schuster Amtsmeister)
+  - Christine Philippine Leonore née Tegtmeier
+    from Meinsen
+  - Bärenbusch #10
+  - 
+  - + Born 4 p.m.
+    + 4th child, 1st son
+  - 
+  - [1806 Johann Heinrich Krückeberg Baptism](xref:genealogy/petzen/pet-b-1806a)
+* - Ba
+  - 17 Aug. 1806
+  - Johann Heinrich Krückeberg
+  - Jobst Heinrich Krückeberg, from No. 10 Bärenbusch, shoemaker guild master (Schuster Amtsmeister)
+  - Christine Philippine Leonore née Tegtmeier
+    from Meinsen
+  - Bärenbusch #10
+  - + Carl Friedrich Gottlieb Krückeberg, Einlieger, Bärenbusch
+    + C. Friedrich Tegtmeier, Meinsen
+  - 4th child, 1st son
+  - 
+  - [1806 Johann Heinrich Krückeberg Baptism](xref:genealogy/petzen/pet-b-1806a)
+* - C
+  - 21 April 1811
+  - Anne Christine Leonore Krückeberg
+  - Jobst Heinrich Kruckeberg
+  - Anna Christine Philippine née Tegtmeier
+  - Bärenbusch #10
+  - 
+  - + Confirmed: Quasimodogeniti Sunday, 1811
+    + Birth given as 14 Feb. 1798
+  - 
+  - [1811 Anne Christine Leonore Krückeberg Confirmation](xref:genealogy/petzen/pet-c-1811a)
+* - M
+  - 23 Feb. 1812
+  - Friedrich Wilhelm Watermann & Philippine Caroline Christine Krückeberg
+  - Groom: not given\
+    Bride: Jobst Heinrich Kruckeberg, n. 10 Bärenbusch
+  - not given
+  - Groom: Nordholz #11\
+    Bride: Bärenbusch #10
+  - 
+  - + Groom: bachelor, Colonus, 21
+    + Bride: 21
+    + Proclaimed 15, 22 and 29 Dec. 1811
+  - On this record: groom "geb. 29.2.1792" (born 29 Feb. 1792); bride "geb. 1.2.92" (born 1 Feb. 1792), see the 1792 rows above; "2. Cop. 11.5.34" (married 2nd time 11 May 1834) and "gest. 26.10.70" (died 26 Oct. 1870), see the 1834 and 1870 rows below.
+
+    On her [1792 baptism record](xref:genealogy/petzen/pet-b-1792a): "1. cop. 23.2.1812" (married 23 Feb. 1812), confirms this row.
+  - [1812 Philippine Caroline Christine Krückeberg Marriage](xref:genealogy/petzen/pet-m-1812b)
+* - C
+  - 21 April 1816
+  - Sophie Wilhelmine Krückeberg
+  - 
+  - 
+  - Bärenbusch #10
+  - 
+  - Confirmed: Quasimodogeniti Sunday, 1816
+  - 
+  - [1816 Sophie Wilhelmine Krückeberg Confirmation](xref:genealogy/petzen/pet-c-1816a)
+* - C
+  - 9 April 1820
+  - Johann Heinrich Krückeberg
+  - 
+  - 
+  - Bärenbusch
+  - 
+  - Confirmed: Quasimodogeniti Sunday, 1820
+  - 
+  - [1820 Johann Heinrich Krückeberg Confirmation](xref:genealogy/petzen/pet-c-1820a)
+* - D
+  - 21 Oct. 1822
+  - Jobst Heinrich Krückeberg
+  - 
+  - 
+  - Bärenbusch #10
+  - 
+  - + Schusteramtsmeister (shoemaker guild master), age 58
+    + Died 2 p.m.; buried 24 Oct. 1822 in Petzen
+    + Cause: convulsions and hemorrhaging
+    + Survived by his widow and 4 children: 3 daughters and 1 son
+  - On this record: "die Witve starb d 8. [Mai?] 1849" (the widow died 8 [May?] 1849), see the 1849 row below.
+
+    On his [1790 marriage record](xref:genealogy/petzen/pet-m-1790c): "gest. 21.10.22" (died 21 Oct. 1822), confirms this row.
+  - [1822 Jobst Heinrich Krückeberg Death](xref:genealogy/petzen/pet-d-1822b)
+* - M
+  - 11 May 1834
+  - Philippine Caroline Christine Krückeberg (2nd marriage)
+  - 
+  - 
+  - 
+  - 
+  - 
+  - "2. cop. 11.5.34" (married 2nd time 11 May 1834) on her [1792 baptism record](xref:genealogy/petzen/pet-b-1792a) and her [1812 marriage record](xref:genealogy/petzen/pet-m-1812b), see the 1792 and 1812 rows above.
+  - *record not yet found*
+* - D
+  - 8 [May?] 1849
+  - Philippine Christine Eleonore Krückeberg née Tegtmeier
+  - 
+  - 
+  - 
+  - 
+  - 
+  - "†1849" (died 1849) on her [1790 marriage record](xref:genealogy/petzen/pet-m-1790c), see the 12 Oct. 1790 row above; "die Witve starb d 8. [Mai?] 1849" on her husband's [1822 death record](xref:genealogy/petzen/pet-d-1822b), see the 21 Oct. 1822 row above.
+  - *record not yet found*
+* - D
+  - 26 Oct. 1870
+  - Philippine Caroline Christine Krückeberg
+  - 
+  - 
+  - 
+  - 
+  - 
+  - "gest. 26.10.70" (died 26 Oct. 1870) on her [1792 baptism record](xref:genealogy/petzen/pet-b-1792a) and her [1812 marriage record](xref:genealogy/petzen/pet-m-1812b), see the 1792 and 1812 rows above.
+  - *record not yet found*
 ```
+
+*record not yet found*: the event is known only from a Nachtrag written on another record; the church record of the event itself has not yet been located.
+
 :::::
