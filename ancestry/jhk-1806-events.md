@@ -221,7 +221,8 @@ This table correlates the information found in the Immanuel Lutheran
   - 
   - 
   - On this record:\
-    groom: "gest. 24.10.22" (died 24 Oct. 1822), see his [1822 burial record](xref:genealogy/petzen/pet-d-1822b).\
+    groom: "gest. 24.10.22" (died 24 Oct. 1822), see his [1822 burial record](xref:genealogy/petzen/pet-d-1822b).
+
     bride: "† 1849" (died 1849), see church register in Bückeburg archive.
   - [1790 Jobst Heinrich Krückeberg Marriage](xref:genealogy/petzen/pet-m-1790c)
 * - B
@@ -233,8 +234,10 @@ This table correlates the information found in the Immanuel Lutheran
   - 
   - Born 6 p.m.
   - On this record:\
-    "1. cop. 23.2.1812" (married 23 Feb. 1812), see the 1812 row below.\
-    "2. cop. 11.5.34" (married 2nd time 11 May 1834), see the 1834 row below.\
+    "1. cop. 23.2.1812" (married 23 Feb. 1812), see the 1812 row below.
+
+    "2. cop. 11.5.34" (married 2nd time 11 May 1834), see the 1834 row below.
+
     "gest. 26.10.70" (died 26 Oct. 1870), see the 1870 row below.
   - [1792 Philippine Caroline Christine Krückeberg Baptism](xref:genealogy/petzen/pet-b-1792a)
 * - Ba
@@ -247,8 +250,10 @@ This table correlates the information found in the Immanuel Lutheran
     + wife of Fahlsing, the shepherd, Evesen
   - 
   - On this record:\
-    "1. cop. 23.2.1812" (married 23 Feb. 1812), see the 1812 row below.\
-    "2. cop. 11.5.34" (married 2nd time 11 May 1834), see the 1834 row below.\
+    "1. cop. 23.2.1812" (married 23 Feb. 1812), see the 1812 row below.
+
+    "2. cop. 11.5.34" (married 2nd time 11 May 1834), see the 1834 row below.
+
     "gest. 26.10.70" (died 26 Oct. 1870), see the 1870 row below.
   - [1792 Philippine Caroline Christine Krückeberg Baptism](xref:genealogy/petzen/pet-b-1792a)
 * - B
@@ -354,9 +359,12 @@ This table correlates the information found in the Immanuel Lutheran
     + Bride: 21
     + Proclaimed 15, 22 and 29 Dec. 1811
   - On this record:\
-    groom: "geb. 29.2.1792" (born 29 Feb. 1792).\
-    bride: "geb. 1.2.92" (born 1 Feb. 1792), see the 1792 rows above.\
-    bride: "2. Cop. 11.5.34" (married 2nd time 11 May 1834), see the 1834 row below.\
+    groom: "geb. 29.2.1792" (born 29 Feb. 1792).
+
+    bride: "geb. 1.2.92" (born 1 Feb. 1792), see the 1792 rows above.
+
+    bride: "2. Cop. 11.5.34" (married 2nd time 11 May 1834), see the 1834 row below.
+
     bride: "gest. 26.10.70" (died 26 Oct. 1870), see the 1870 row below.
 
     On her [1792 baptism record](xref:genealogy/petzen/pet-b-1792a):\

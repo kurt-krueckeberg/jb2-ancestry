@@ -155,3 +155,6 @@ img.image-override,
 /* flat-table cells: a list that starts a cell gets no top margin, so it lines up
    with the text in the cells beside it (flat-table.mjs adds the flat-table class) */
 table.flat-table :is(td, th) > :is(ul, ol):first-child { margin-top: 0; }
+
+/* flat-table cells: separate paragraphs within a cell (e.g. one Nachtrag per paragraph) */
+table.flat-table td > p + p { margin-top: 0.75em; }
