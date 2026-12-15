@@ -1,18 +1,9 @@
 # Plan
 
-## Add file Explaining Nachtäge
+## Finish Nachtraege Examples
 
-Add the explanation of Nachträge and its significance found in the [jb2-gen project[(https://github.com/kurt-krueckeberg/jb2-gen), which is
-in the file [root/significance-of-nachträge.md](https://github.com/kurt-krueckeberg/jb2-gen/blob/main/root/significance-of-nachtr%C3%A4ge.md),
-to the Event Tables "section" of the [jb2-ancestry](https://github.com/kurt-krueckeberg/jb2-ancestry) project.
+Add text to go with wnd and third example in ancestry/nachtraege-explained.md
 
-There currently is only one page [ancestry/event-tables.md](https://github.com/kurt-krueckeberg/jb2-ancestry/blob/main/ancestry/event-tables.md).
-
-The Nachträge explanation should also include examples from the Petzen church registers, with images, to help the reader understand
-the significance of Nachträge.
-
-The Nachträge discussion should come on a page before the event tables main discussion. The
-concept of correlating church ceremonies and their information should first be mentioned.  
 
 ## Corrlated Related Nachträge 
 
