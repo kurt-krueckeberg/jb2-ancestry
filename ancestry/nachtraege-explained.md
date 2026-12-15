@@ -23,13 +23,13 @@ The text written in a smaller hand is the Nachtrag:
   - English
 * - cop. 25.10.35\
     gest. 14.12.69
-
-    cop. is short for copulirt
-    gest. is short for gestorben 
   - married 25 Octoboer 1835\
     died 14 December 1869
 ```
- 
+
+**cop.** is short for copulirt, and **gest.** is short for gestorben .
+
+
 ```{figure} images/nachtrag-example2.png
 
 Name, Stand Religion u. Geburtsort des Vaters (Name, Status, Religion, and Birthplace of Father) 
