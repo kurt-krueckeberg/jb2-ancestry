@@ -51,9 +51,6 @@ The Nachtrag is the text to the right of "Krückeberg" and written in a smaller 
     died 14 December 1869
 ```
 
-**cop.** is short for copulirt (married), and **gest.** is short for gestorben (died).
-
-
 ```{figure} images/nachtrag-example2.png
 :class: image-override
 
@@ -92,8 +89,6 @@ The Nachtraga appears on the last line under "in Evesen"
 * - get. 4.5.83
   - baptized 4 May 1783
 ```
-
-**get.** is short for baptized.
 
 ## The Significance of *Nachträge* in German Church Records (Kirchenbücher)
 
