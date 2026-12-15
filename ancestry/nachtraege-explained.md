@@ -14,7 +14,7 @@ Each highlights the **Nachtrag**.
 Name des Kindes (Name of the child)
 ```
 
-The textu to the right of "Krückeberg" and written in a smaller hand is the Nachtrag:
+The text to the right of "Krückeberg" and written in a smaller hand is the Nachtrag:
 
 ```{flat-table}
 :header-rows: 1
@@ -35,11 +35,61 @@ The textu to the right of "Krückeberg" and written in a smaller hand is the Nac
 Name, Stand Religion u. Geburtsort des Vaters (Name, Status, Religion, and Birthplace of Father) 
 ```
 
-  
+The Nachträge appears under "n. 18 in" and in the lower right hand corner. 
+ 
+```{flat-table}
+:header-rows: 1
+
+* - German
+  - English
+* - gest. 18.4.79
+  - died 18 April 1879
+* - co 13.3.03
+  - married 13 March 1803
+```
+
+**gest.** is short for gestorben (died), and **co.** is short for copulirt (married).
+
+
 ```{figure} images/nachtrag-example3.png
 
 Name, Religion u. Geburtsort der Mutter (Name, Religion and Birthplace of the Mother)
 ```
+
+The Nachtraga appears on the last line under "in Evesen"
+ 
+```{flat-table}
+:header-rows: 1
+
+* - German
+  - English
+* - get. 4.5.83
+  - baptized 4 May 1783
+```
+
+**get.** is short for baptized.
+
+The abbrevations typically used for Nachtrge are these:
+
+```{flat-table}
+:header-rows: 1
+
+* - Abbreviation
+  - Complete Term
+  - Meaning
+* - cop.
+  - copulirt
+  - married
+* - geb.
+  - geboren
+  - born
+* - get.
+  - getauft
+  - baptized
+* - gest. 
+  - gestorben
+  - died
+``` 
 
 ## The Significance of *Nachträge* in German Church Records (Kirchenbücher)
 
