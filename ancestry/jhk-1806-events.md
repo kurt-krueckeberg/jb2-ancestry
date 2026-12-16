@@ -420,7 +420,7 @@ This table correlates the information found in the Immanuel Lutheran
 
     On her [1812 marriage record](xref:genealogy/petzen/pet-m-1812b):\
     "2. Cop. 11.5.34" (married 2nd time 11 May 1834), see the 1812 row above.
-  - *record not yet examined*
+  - *record not yet examined{sup}`†`*
 * - D
   - 8 [May?] 1849
   - Philippine Christine Eleonore Krückeberg née Tegtmeier
@@ -434,7 +434,7 @@ This table correlates the information found in the Immanuel Lutheran
 
     On her husband's [1822 death record](xref:genealogy/petzen/pet-d-1822b):\
     "die Witve starb d 8. [Mai?] 1849" (the widow died 8 [May?] 1849), see the 21 Oct. 1822 row above.
-  - *record not yet examined*
+  - *record not yet examined{sup}`†`*
 * - D
   - 26 Oct. 1870
   - Philippine Caroline Christine Krückeberg
@@ -448,10 +448,10 @@ This table correlates the information found in the Immanuel Lutheran
 
     On her [1812 marriage record](xref:genealogy/petzen/pet-m-1812b):\
     "gest. 26.10.70" (died 26 Oct. 1870), see the 1812 row above.
-  - *record not yet examined*
+  - *record not yet examined{sup}`†`*
 ```
 
-**record not yet examined**: the event is known only from a Nachtrag written on another record; the
+{sup}`†`**record not yet examined**: the event is known only from a Nachtrag written on another record; the
 kirchenbuch containing the church record of the event itself is not available on [archion.de](https://www.archion.de), the
 protestant church records portal. it is also not available in the bückeberg regional department of
 the lower saxony state archives, according to [archives in niedersachsen and bremen > nds. landesarchiv, abt. bückeburg > s 8 kirchenbücher der ev. gemeinden in schaumburg ](https://www.arcinsys.niedersachsen.de/arcinsys/showitemslist.action?nodeid=g214650),
