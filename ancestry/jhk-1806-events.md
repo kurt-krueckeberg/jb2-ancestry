@@ -420,7 +420,7 @@ This table correlates the information found in the Immanuel Lutheran
 
     On her [1812 marriage record](xref:genealogy/petzen/pet-m-1812b):\
     "2. Cop. 11.5.34" (married 2nd time 11 May 1834), see the 1812 row above.
-  - *record not yet found*
+  - *record not yet examined*
 * - D
   - 8 [May?] 1849
   - Philippine Christine Eleonore Krückeberg née Tegtmeier
@@ -434,7 +434,7 @@ This table correlates the information found in the Immanuel Lutheran
 
     On her husband's [1822 death record](xref:genealogy/petzen/pet-d-1822b):\
     "die Witve starb d 8. [Mai?] 1849" (the widow died 8 [May?] 1849), see the 21 Oct. 1822 row above.
-  - *record not yet found*
+  - *record not yet examined*
 * - D
   - 26 Oct. 1870
   - Philippine Caroline Christine Krückeberg
@@ -448,9 +448,34 @@ This table correlates the information found in the Immanuel Lutheran
 
     On her [1812 marriage record](xref:genealogy/petzen/pet-m-1812b):\
     "gest. 26.10.70" (died 26 Oct. 1870), see the 1812 row above.
-  - *record not yet found*
+  - *record not yet examined*
 ```
 
-*record not yet found*: the event is known only from a Nachtrag written on another record; the church record of the event itself has not yet been located.
+**record not yet examined**: the event is known only from a Nachtrag written on another record; the
+church record of the event itself is not on [Archion.de](https://www.archion.de), the
+Protestant church records portal. It is also not available in the Bückeberg regional department of
+the Lower Saxony State Archives, according to [Archives in Niedersachsen and Bremen > Nds. Landesarchiv, Abt. Bückeburg > S 8 Kirchenbücher der Ev. Gemeinden in Schaumburg ](https://www.arcinsys.niedersachsen.de/arcinsys/showItemsList.action?nodeId=g214650),
+which show that the Petzen Kirchenbücher aonlz go up to 1827. 
 
+However, there are Petuen Kirchbücher Abscriften, parish registers transcripts, in the
+Bückeburg regional department:
+
+```{flat-table}
+:header-rows: 1
+
+* - Title
+  - Life span
+  - Includes 
+  - Identifier
+* - Kirchenbuch der ev. luth. Kirche Petzen
+  - 1828-1840
+  - Abschrift der Kirchenbücher der ev.-luth. Kirche Petzen; Taufen, Konfirmationen, Heiraten, Sterbefälle\
+    (Transcript of the church books of the ev.-luth. Church of Petzen; Baptisms, Confirmations, Marriages, Deaths)
+  - NLA BU, S 8, Petzen Abschr. Nr. 4
+* - Kirchenbuch der ev. luth. Kirche Petzen
+  - 1841 - 1868
+  - Abschrift der Kirchenbücher der ev.-luth. Kirche Petzen; Taufen, Konfirmationen, Heiraten, Sterbefälle\
+    (Transcript of the church books of the ev.-luth. Church of Petzen; Baptisms, Confirmations, Marriages, Deaths)
+  - NLA BU, S 8, Petzen Abschr. Nr. 5
+```  
 :::::
