@@ -17,7 +17,7 @@ pastor in 1850.
 
 This page contains several tables:
 
-1. a [table](#cfk-family-record-table) displaying the information found on the "Family record of the emigrant Carl
+1. a [table](#cfk-family-record-table) displaying the information found in the "Family record of the emigrant Carl
    Friedrich Krückeberg”.
 2. a [table](#cfgk-family-event-table) displaying correlated information found in the Petzen records we have to date for
    the family of origin of Carl Friedrich Krückeberg. This includes the information from any additional
