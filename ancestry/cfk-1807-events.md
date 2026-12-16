@@ -233,11 +233,14 @@ is dated 23 September 1850. The information it contains is shown below.
   - 
 ```
 
+## TODO: Get confirming Petzen records that verify Familienschein
+
 {sup}`*` The **Bleeken** surname for Phlippine Leonore is in error. See
 [Proof Argument: The Identity of Philippine Eleonore, Wife of Carl Friedrich Gottlieb Krückeberg](proof-arg-philippine-eleonore-werkmeister.md).
 
 ## Petzen Records Event Table for the Family of Origin of Carl Friedrich Krückeberg
 
+<!--
 (cfgk-frequency)=
 ### Frequency of Krückebergs in the Petzen Records
 
@@ -266,6 +269,10 @@ her future marriage and burial and death dates as well as her father’s exact b
 father’s baptism dates allows us to immediately locate his birth record and determine who his parents are,
 where they lived—​not to mention other details his baptism record might have. It provides the connecting
 link to the prior generation, the proof of who his parent’s are.
+-->
+
+
+**TDODO:** Describe linking the family record to this table.
 
 (cfgk-family-event-table)=
 ### Event Table
