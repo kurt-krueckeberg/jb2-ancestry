@@ -442,6 +442,10 @@ link to the prior generation, the proof of who his parent’s are.
   - *record not yet examined*
 ```
 
+{sup}`*` an **Einlieger** was a lodger, someone who did have a house of his own, so he and his
+family resided on the holding of another family.\
+{sup}`**` The **Bleeken** surname for Phlippine Leonore is in error. See
+[Proof Argument: The Identity of Philippine Eleonore, Wife of Carl Friedrich Gottlieb Krückeberg](proof-arg-philippine-eleonore-werkmeister.md).\
 **record not yet examined**: the event is known only from a Nachtrag written on another record;
 the church record of the event itself has not yet been examined. The kirchenbuch containing the
 church record of the event itself is not available on [archion.de](https://www.archion.de), the
