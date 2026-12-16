@@ -452,15 +452,15 @@ This table correlates the information found in the Immanuel Lutheran
 ```
 
 **record not yet examined**: the event is known only from a Nachtrag written on another record; the
-church record of the event itself is not on [Archion.de](https://www.archion.de), the
+Kirchenbuch containing the church record of the event itself is not available on [Archion.de](https://www.archion.de), the
 Protestant church records portal. It is also not available in the Bückeberg regional department of
 the Lower Saxony State Archives, according to [Archives in Niedersachsen and Bremen > Nds. Landesarchiv, Abt. Bückeburg > S 8 Kirchenbücher der Ev. Gemeinden in Schaumburg ](https://www.arcinsys.niedersachsen.de/arcinsys/showItemsList.action?nodeId=g214650),
-which show that the Petzen Kirchenbücher aonlz go up to 1827. 
+which show that the Petzen Kirchenbücher only go up to 1827. 
 
 However, there are Petuen Kirchbücher Abscriften, parish registers transcripts, in the
-Bückeburg regional department:
+Bückeburg regional department that should contain the record. See the table below:
 
-```{flat-table}
+```{flat-table} Petzen Kirchenbücher Transcripts for 1828-1850
 :header-rows: 1
 
 * - Title
