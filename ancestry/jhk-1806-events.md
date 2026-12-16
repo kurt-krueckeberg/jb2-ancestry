@@ -452,30 +452,30 @@ This table correlates the information found in the Immanuel Lutheran
 ```
 
 **record not yet examined**: the event is known only from a Nachtrag written on another record; the
-Kirchenbuch containing the church record of the event itself is not available on [Archion.de](https://www.archion.de), the
-Protestant church records portal. It is also not available in the Bückeberg regional department of
-the Lower Saxony State Archives, according to [Archives in Niedersachsen and Bremen > Nds. Landesarchiv, Abt. Bückeburg > S 8 Kirchenbücher der Ev. Gemeinden in Schaumburg ](https://www.arcinsys.niedersachsen.de/arcinsys/showItemsList.action?nodeId=g214650),
-which lists Petzen Kirchenbücher only up to 1827. 
+kirchenbuch containing the church record of the event itself is not available on [archion.de](https://www.archion.de), the
+protestant church records portal. it is also not available in the bückeberg regional department of
+the lower saxony state archives, according to [archives in niedersachsen and bremen > nds. landesarchiv, abt. bückeburg > s 8 kirchenbücher der ev. gemeinden in schaumburg ](https://www.arcinsys.niedersachsen.de/arcinsys/showitemslist.action?nodeid=g214650),
+which lists petzen kirchenbücher only up to 1827. 
 
-However, there are Petuen Kirchbücher Abscriften, parish registers transcripts, in the
-Bückeburg regional department that should contain the record. See the table below:
+However, there are Petzen Kirchbücher Abscriften, parish registers transcripts, in the
+Bückeburg regional archive that should contain the record. see the table below:
 
-```{flat-table} Petzen Kirchenbücher Transcripts for 1828-1850
+```{flat-table} petzen kirchenbücher transcripts for 1828-1850
 :header-rows: 1
 
-* - Title
-  - Life span
-  - Includes 
-  - Identifier
-* - Kirchenbuch der ev. luth. Kirche Petzen
+* - title
+  - life span
+  - includes 
+  - identifier
+* - kirchenbuch der ev. luth. kirche petzen
   - 1828-1840
-  - Abschrift der Kirchenbücher der ev.-luth. Kirche Petzen; Taufen, Konfirmationen, Heiraten, Sterbefälle\
-    (Transcript of the church books of the ev.-luth. Church of Petzen; Baptisms, Confirmations, Marriages, Deaths)
-  - NLA BU, S 8, Petzen Abschr. Nr. 4
-* - Kirchenbuch der ev. luth. Kirche Petzen
+  - abschrift der kirchenbücher der ev.-luth. kirche petzen; taufen, konfirmationen, heiraten, sterbefälle\
+    (transcript of the church books of the ev.-luth. church of petzen; baptisms, confirmations, marriages, deaths)
+  - nla bu, s 8, petzen abschr. nr. 4
+* - kirchenbuch der ev. luth. kirche petzen
   - 1841 - 1868
-  - Abschrift der Kirchenbücher der ev.-luth. Kirche Petzen; Taufen, Konfirmationen, Heiraten, Sterbefälle\
-    (Transcript of the church books of the ev.-luth. Church of Petzen; Baptisms, Confirmations, Marriages, Deaths)
-  - NLA BU, S 8, Petzen Abschr. Nr. 5
+  - abschrift der kirchenbücher der ev.-luth. kirche petzen; taufen, konfirmationen, heiraten, sterbefälle\
+    (transcript of the church books of the ev.-luth. church of petzen; baptisms, confirmations, marriages, deaths)
+  - nla bu, s 8, petzen abschr. nr. 5
 ```  
 :::::

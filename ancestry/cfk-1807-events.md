@@ -261,7 +261,7 @@ that is sometime occurred in the margins of a record that references past of fut
 ceremonies involving a individual and sometimes their parents. These Nachträge are included in the
 event table below: each Nachtrag is shown in the Nachtrag (cross-link) column with its original German, a translation, the record
 it is written on, and the row it confirms. It is not part of the record of the event or ceremony
-itself. An event known only from a Nachtrag has its own row, marked "record not yet found".
+itself. An event known only from a Nachtrag has its own row, marked "record not yet examined".
 
 (nachtraege)=
 The baptism record for Caroline Dorothee Krückeberg contains Nachträge, mariginal addenda, that lists
@@ -417,7 +417,7 @@ link to the prior generation, the proof of who his parent’s are.
   - 
   - On her [1812 baptism record](xref:genealogy/petzen/pet-b-1812a):\
     "cop. 25.10.35" (married 25 Oct. 1835), see the 2 and 6 Dec. 1812 rows above.
-  - *record not yet found*
+  - *record not yet examined*
 * - D
   - 13 May 1838
   - Carl Friedrich Gottlieb Krückeberg
@@ -428,7 +428,7 @@ link to the prior generation, the proof of who his parent’s are.
   - 
   - On his [1803 marriage record](xref:genealogy/petzen/pet-m-1803a):\
     "gest. 13.5.38" (died 13 May 1838), see the 13 Mar. 1803 row above.
-  - *record not yet found*
+  - *record not yet examined*
 * - D
   - 14 Dec. 1869
   - Caroline Dorothee Krückeberg
@@ -439,10 +439,43 @@ link to the prior generation, the proof of who his parent’s are.
   - 
   - On her [1812 baptism record](xref:genealogy/petzen/pet-b-1812a):\
     "gest.14.12.69" (died 14 Dec. 1869), see the 2 and 6 Dec. 1812 rows above.
-  - *record not yet found*
+  - *record not yet examined*
 ```
 
-*record not yet found*: the event is known only from a Nachtrag written on another record; the church record of the event itself has not yet been located.\
+**record not yet examined**: the event is known only from a Nachtrag written on another record;
+the church record of the event itself has not yet been examined. The kirchenbuch containing the
+church record of the event itself is not available on [archion.de](https://www.archion.de), the
+protestant church records portal. it is also not available in the bückeberg regional department
+of the lower saxony state archives, according to [archives in niedersachsen and bremen > nds.
+landesarchiv, abt. bückeburg > s 8 kirchenbücher der ev. gemeinden in schaumburg
+](https://www.arcinsys.niedersachsen.de/arcinsys/showitemslist.action?nodeid=g214650), which
+lists petzen kirchenbücher only up to 1827. 
+
+However, there are Petzen Kirchbücher Abscriften, parish registers transcripts, in the
+Bückeburg regional archive that should contain the record. see the table below:
+
+```{flat-table} petzen kirchenbücher transcripts for 1828-1850
+:header-rows: 1
+
+* - title
+  - life span
+  - includes 
+  - identifier
+* - kirchenbuch der ev. luth. kirche petzen
+  - 1828-1840
+  - abschrift der kirchenbücher der ev.-luth. kirche petzen; taufen, konfirmationen, heiraten, sterbefälle\
+    (transcript of the church books of the ev.-luth. church of petzen; baptisms, confirmations, marriages, deaths)
+  - nla bu, s 8, petzen abschr. nr. 4
+* - kirchenbuch der ev. luth. kirche petzen
+  - 1841 - 1868
+  - abschrift der kirchenbücher der ev.-luth. kirche petzen; taufen, konfirmationen, heiraten, sterbefälle\
+    (transcript of the church books of the ev.-luth. church of petzen; baptisms, confirmations, marriages, deaths)
+  - nla bu, s 8, petzen abschr. nr. 5
+```  
+
+
+
+\
 {sup}`*` an **Einlieger** was a lodger, someone who did have a house of his own, so he and his
 family resided on the holding of another family.\
 {sup}`**` The **Bleeken** surname for Phlippine Leonore is in error. See
