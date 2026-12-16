@@ -417,7 +417,7 @@ link to the prior generation, the proof of who his parent’s are.
   - 
   - On her [1812 baptism record](xref:genealogy/petzen/pet-b-1812a):\
     "cop. 25.10.35" (married 25 Oct. 1835), see the 2 and 6 Dec. 1812 rows above.
-  - *record not yet examined{sup}`†`*
+  - *record not yet examined†*
 * - D
   - 13 May 1838
   - Carl Friedrich Gottlieb Krückeberg
@@ -428,7 +428,7 @@ link to the prior generation, the proof of who his parent’s are.
   - 
   - On his [1803 marriage record](xref:genealogy/petzen/pet-m-1803a):\
     "gest. 13.5.38" (died 13 May 1838), see the 13 Mar. 1803 row above.
-  - *record not yet examined{sup}`†`*
+  - *record not yet examined†*
 * - D
   - 14 Dec. 1869
   - Caroline Dorothee Krückeberg
@@ -439,14 +439,14 @@ link to the prior generation, the proof of who his parent’s are.
   - 
   - On her [1812 baptism record](xref:genealogy/petzen/pet-b-1812a):\
     "gest.14.12.69" (died 14 Dec. 1869), see the 2 and 6 Dec. 1812 rows above.
-  - *record not yet examined{sup}`†`*
+  - *record not yet examined†*
 ```
 
 {sup}`*` an **Einlieger** was a lodger, someone who did have a house of his own, so he and his
 family resided on the holding of another family.\
 {sup}`**` The **Bleeken** surname for Phlippine Leonore is in error. See
 [Proof Argument: The Identity of Philippine Eleonore, Wife of Carl Friedrich Gottlieb Krückeberg](proof-arg-philippine-eleonore-werkmeister.md).\
-† **record not yet examined{sup}`†`**: the event is known only from a Nachtrag written on another record;
+† **record not yet examined**: the event is known only from a Nachtrag written on another record;
 the church record of the event itself has not yet been examined. The kirchenbuch containing the
 church record of the event itself is not available on [archion.de](https://www.archion.de), the
 protestant church records portal. it is also not available in the bückeberg regional department

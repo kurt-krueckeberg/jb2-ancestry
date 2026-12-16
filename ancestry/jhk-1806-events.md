@@ -420,7 +420,7 @@ This table correlates the information found in the Immanuel Lutheran
 
     On her [1812 marriage record](xref:genealogy/petzen/pet-m-1812b):\
     "2. Cop. 11.5.34" (married 2nd time 11 May 1834), see the 1812 row above.
-  - *record not yet examined{sup}`†`*
+  - *record not yet examined†*
 * - D
   - 8 [May?] 1849
   - Philippine Christine Eleonore Krückeberg née Tegtmeier
@@ -434,7 +434,7 @@ This table correlates the information found in the Immanuel Lutheran
 
     On her husband's [1822 death record](xref:genealogy/petzen/pet-d-1822b):\
     "die Witve starb d 8. [Mai?] 1849" (the widow died 8 [May?] 1849), see the 21 Oct. 1822 row above.
-  - *record not yet examined{sup}`†`*
+  - *record not yet examined†*
 * - D
   - 26 Oct. 1870
   - Philippine Caroline Christine Krückeberg
