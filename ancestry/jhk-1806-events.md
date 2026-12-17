@@ -53,6 +53,8 @@ This table correlates the information found in the Immanuel Lutheran
   - **M**
 * - **Death / Burial**
   - **D**
+* - **Petition before Rentkammer**
+  - **P**
 ```
 
 ### Information Found in Immanuel Lutheran Founder's Biography
@@ -284,6 +286,21 @@ This table correlates the information found in the Immanuel Lutheran
   - 
   - 
   - [1798 Anne Christine Eleonore Krückeberg Birth](xref:genealogy/petzen/pet-b-1798a)
+* - P
+  - 29 May 1798
+    to 1810
+  - 
+  - 
+  - 
+  - 
+  - 
+  - On the case file cover and in its documents, Jobst Heinrich is **Colon** of no.
+    10 Berenbusch. He is the holder of the Stätte.
+    
+    Document 2 in the case file tells us the Stätte was a Brinksitzt,
+    a small edge-of-village holding. It tells us:
+  - 
+  - [nla:1237:doc1](xref:nla/1237/doc1)
 * - B
   - 24 Jan. 1803
   - Sophie Wilhelmine Krückeberg
@@ -341,6 +358,18 @@ This table correlates the information found in the Immanuel Lutheran
   - 4th child, 1st son
   - 
   - [1806 Johann Heinrich Krückeberg Baptism](xref:genealogy/petzen/pet-b-1806a)
+* - P
+  - Sep. 1808
+  - Jobst Heinrich
+  - 
+  - 
+  - Evesen, #11
+  - 
+  - Jobst Heinrich is an Einlieger (lodger) at Wilharms, #11 in Evesen.\ 
+    His occupation: tailor\
+    He petitions to purchase a new holding in Berenbusch
+  - 
+  - [nla:146:doc1](xref:nla/146/doc1)
 * - C
   - 21 April 1811
   - Anne Christine Leonore Krückeberg
