@@ -219,7 +219,7 @@ This table correlates the information found in the Immanuel Lutheran
   - Record Page(s)
 * - M
   - October 12, 1790
-  - Jobst Heinrich Krückeberg & Philippine Christine Eleonore Tegtmeier
+  - Jobst Heinrich Krückeberg, shoemaker, & Philippine Christine Eleonore Tegtmeier
   - not given
   - not given
   - Groom: Berenbusch no. 10
