@@ -471,11 +471,22 @@ Bückeburg regional archive that should contain the record. see the table below:
   - 1828-1840
   - Abschrift der Kirchenbücher der Ev.-Luth. Kirche Petzen; Taufen, Konfirmationen, Heiraten, Sterbefälle\
     (Transcript of the church books of the Ev.-Luth. Church of Petzen; Baptisms, Confirmations, Marriages, Deaths)
-  - nla bu, s 8, petzen abschr. nr. 4
+  - NLA BU, S 8, Petzen Abschr. Nr. 4
 * - Kirchenbuch der Ev. Luth. Kirche Petzen
   - 1841 - 1868
   - Abschrift der Kirchenbücher der Ev.-Luth. Kirche Petzen; Taufen, Konfirmationen, Heiraten, Sterbefälle\
     (Transcript of the church books of the Ev.-Luth. Church of Petzen; Baptisms, Confirmations, Marriages, Deaths)
   - NLA BU, S 8, Petzen Abschr. Nr. 5
 ```  
+
+According to the *Additional Information* in the parent collection
+[NLA BU, S 8 – Kirchenbücher der Ev. Gemeinden in Schaumburg](https://www.arcinsys.niedersachsen.de/arcinsys/showFondsDetails.action?fondsId=821\&utm_source=chatgpt.com)
+
+the archive explicitly states:
+
+> Sofortige Bereitstellung auf Microfiches im Lesesaal. Eine Bestellung entfällt!
+
+Translation:
+
+> Immediately available on microfiche in the reading room. No order is necessary!
 :::::
