@@ -33,7 +33,7 @@ project:
         - file: ancestry/jhk-1806-events.md  
           children:
 #           - file: ancestry/jhk-1806-events.md
-              title: 'Event Table: Johann Heinrich (1806–1879)'
+#             title: 'Event Table: Johann Heinrich (1806–1879)'
             - file: ancestry/jobst-hk-1765-events.md
               title: 'Event Table: Jobst Heinrich (1765–1822)'
             - file: ancestry/jhk-1767-events.md
