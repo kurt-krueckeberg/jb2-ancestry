@@ -467,15 +467,15 @@ Bückeburg regional archive that should contain the record. see the table below:
   - life span
   - includes 
   - identifier
-* - kirchenbuch der ev. luth. kirche petzen
+* - Kirchenbuch der ev. Luth. Kirche Petzen
   - 1828-1840
-  - abschrift der kirchenbücher der ev.-luth. kirche petzen; taufen, konfirmationen, heiraten, sterbefälle\
-    (transcript of the church books of the ev.-luth. church of petzen; baptisms, confirmations, marriages, deaths)
+  - Abschrift der Kirchenbücher der Ev.-Luth. Kirche Petzen; Taufen, Konfirmationen, Heiraten, Sterbefälle\
+    (Transcript of the church books of the Ev.-Luth. Church of Petzen; Baptisms, Confirmations, Marriages, Deaths)
   - nla bu, s 8, petzen abschr. nr. 4
-* - kirchenbuch der ev. luth. kirche petzen
+* - Kirchenbuch der Ev. Luth. Kirche Petzen
   - 1841 - 1868
-  - abschrift der kirchenbücher der ev.-luth. kirche petzen; taufen, konfirmationen, heiraten, sterbefälle\
-    (transcript of the church books of the ev.-luth. church of petzen; baptisms, confirmations, marriages, deaths)
-  - nla bu, s 8, petzen abschr. nr. 5
+  - Abschrift der Kirchenbücher der Ev.-Luth. Kirche Petzen; Taufen, Konfirmationen, Heiraten, Sterbefälle\
+    (Transcript of the church books of the Ev.-Luth. Church of Petzen; Baptisms, Confirmations, Marriages, Deaths)
+  - NLA BU, S 8, Petzen Abschr. Nr. 5
 ```  
 :::::
