@@ -10,6 +10,10 @@ site:
 
 # Analysis I: Pedigree of Carl Friedrich Krückeberg (b. 1807) 
 
+```{important} Records still to be examined
+Three church records cited on this page have not yet been examined. Each is known only from a Nachtrag on another record. See [Volumes to examine at NLA Bückeburg](#cfk-volumes-to-examine) for the archive volume that should contain each one.
+```
+
 Carl Friedrich was born in the village of Berenbusch in the principality of Schaumburg-Lippe,
 and he emigrated with his family in 1850. The starting point in tracing his ancestry is his
 [family record](xref:genealogy/derived-church-records/fs-cfk) certified by the Petzen acting
@@ -442,23 +446,54 @@ link to the prior generation, the proof of who his parent’s are.
   - *record in Bückeburg†*
 ```
 
-{sup}`*` an **Einlieger** was a lodger, someone who did have a house of his own, so he and his
+{sup}`*` an **Einlieger** was a lodger, someone who did not have a house of his own, so he and his
 family resided on the holding of another family.\
 {sup}`**` The **Bleeken** surname for Phlippine Leonore is in error. See
 [Proof Argument: The Identity of Philippine Eleonore, Wife of Carl Friedrich Gottlieb Krückeberg](proof-arg-philippine-eleonore-werkmeister.md).\
-† **record in Bückeburg**: the event is known only from a Nachtrag written on another record;
-the church record of the event itself has not yet been examined. The kirchenbuch containing the
+† **record in Bückeburg**: the event is known only from a Nachtrag written on another record; the church record of the event itself has not yet been examined. See [Volumes to examine at NLA Bückeburg](#cfk-volumes-to-examine).
+
+```{note}
+Caroline Dorothee Krückeberg’s confirmation record seems not to have been recorded. She would have been confirmed
+around age 13 or 14, in 1826 or 1827; however, no confirmations after 1824 are listed despite the fact that the
+church register covers the years 1784-1827.
+```
+
+(cfk-volumes-to-examine)=
+### Volumes to examine at NLA Bückeburg
+
+Each row marked *record in Bückeburg†* in the event table above is listed here with the volume that should contain its record. The death after 1868 falls outside both transcript volumes, so another source is needed for it.
+
+```{flat-table} Records to look up
+:header-rows: 1
+
+* - Event Type
+  - Event Date
+  - Name of Subject
+  - Volume (NLA BU, S 8)
+* - M
+  - 25 Oct. 1835
+  - Caroline Dorothee Krückeberg
+  - Petzen Abschr. Nr. 4 (1828-1840)
+* - D
+  - 13 May 1838
+  - Carl Friedrich Gottlieb Krückeberg
+  - Petzen Abschr. Nr. 4 (1828-1840)
+* - D
+  - 14 Dec. 1869
+  - Caroline Dorothee Krückeberg
+  - **not covered: Nr. 5 ends in 1868**
+```
+
+The Kirchenbuch containing the
 church record of the event itself is not available on [archion.de](https://www.archion.de), the
-protestant church records portal. it is also not available in the bückeberg regional department
-of the lower saxony state archives, according to [archives in niedersachsen and bremen > nds.
-landesarchiv, abt. bückeburg > s 8 kirchenbücher der ev. gemeinden in schaumburg
-](https://www.arcinsys.niedersachsen.de/arcinsys/showitemslist.action?nodeid=g214650), which
-lists petzen kirchenbücher only up to 1827. 
+Protestant church records portal. It is also not available in the Bückeburg regional department
+of the Lower Saxony State Archives, according to [Archives in Niedersachsen and Bremen > Nds. Landesarchiv, Abt. Bückeburg > S 8 Kirchenbücher der ev. Gemeinden in Schaumburg](https://www.arcinsys.niedersachsen.de/arcinsys/showitemslist.action?nodeid=g214650), which
+lists Petzen Kirchenbücher only up to 1827. 
 
-However, there are Petzen Kirchbücher Abscriften, parish registers transcripts, in the
-Bückeburg regional archive that should contain the record. see the table below:
+However, there are Petzen Kirchenbücher-Abschriften, parish registers transcripts, in the
+Bückeburg regional archive that should contain the record. See the table below:
 
-```{flat-table} Petzen Kirchenbücher transcripts for 1828-1850
+```{flat-table} Petzen Kirchenbücher transcripts for 1828-1868
 :header-rows: 1
 
 * - title
@@ -478,7 +513,7 @@ Bückeburg regional archive that should contain the record. see the table below:
 ```  
 
 **Note**: According to the *Additional Information* in the parent collection
-[NLA BU, S 8 – Kirchenbücher der Ev. Gemeinden in Schaumburg](https://www.arcinsys.niedersachsen.de/arcinsys/showFondsDetails.action?fondsId=821\&utm_source=chatgpt.com)
+[NLA BU, S 8 – Kirchenbücher der Ev. Gemeinden in Schaumburg](https://www.arcinsys.niedersachsen.de/arcinsys/showFondsDetails.action?fondsId=821)
 
 the archive explicitly states:
 
@@ -487,18 +522,6 @@ the archive explicitly states:
 Translation:
 
 > Immediately available on microfiche in the reading room. No order is necessary!
-
-
-{sup}`*` an **Einlieger** was a lodger, someone who did have a house of his own, so he and his
-family resided on the holding of another family.\
-{sup}`**` The **Bleeken** surname for Phlippine Leonore is in error. See
-[Proof Argument: The Identity of Philippine Eleonore, Wife of Carl Friedrich Gottlieb Krückeberg](proof-arg-philippine-eleonore-werkmeister.md).
-
-```{note}
-Caroline Dorothee Krückeberg’s confirmation record seems not to have been recorded. She would have been confirmed
-around age 13 or 14, in 1826 or 1827; however, no confirmations after 1824 are listed despite the fact that the
-church register covers the years 1784-1827.
-```
 
 ### Observations
 
