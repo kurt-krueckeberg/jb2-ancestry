@@ -265,7 +265,7 @@ This table correlates the information found in the Immanuel Lutheran
     "gest. 26.10.70" (died 26 Oct. 1870), see the 1870 row below.
   - [1792 Philippine Caroline Christine Krückeberg Baptism](xref:genealogy/petzen/pet-b-1792a)
 * - B
-  - 14 Feb. 1798
+  - 14 Jan. 1798
   - Anne Christine Eleonore Krückeberg
   - Jobst Heinrich Krückeberg
   - Anna Christine Philippine Eleonore Tegtmeÿer
@@ -275,7 +275,7 @@ This table correlates the information found in the Immanuel Lutheran
   - 
   - [1798 Anne Christine Eleonore Krückeberg Birth](xref:genealogy/petzen/pet-b-1798a)
 * - Ba
-  - 18 Feb. 1798
+  - 18 Jan. 1798
   - Anne Christine Eleonore Krückeberg
   - Jobst Heinrich Krückeberg
   - Anna Christine Philippine Eleonore Tegtmeÿer
