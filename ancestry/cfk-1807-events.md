@@ -10,6 +10,10 @@ site:
 
 # Analysis I: Pedigree of Carl Friedrich Krückeberg (b. 1807) 
 
+```{important} Records still to be examined
+Three church records cited on this page have not yet been examined. Each is known only from a Nachtrag on another record. See [Volumes to examine at NLA Bückeburg](#cfk-volumes-to-examine) for the archive volume that should contain each one.
+```
+
 Carl Friedrich was born in the village of Berenbusch in the principality of Schaumburg-Lippe,
 and he emigrated with his family in 1850. The starting point in tracing his ancestry is his
 [family record](xref:genealogy/derived-church-records/fs-cfk) certified by the Petzen acting

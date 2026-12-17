@@ -10,6 +10,10 @@ site:
 
 # Johann Heinrich Krückeberg (1806-1879) Family Event Table
 
+```{important} Records still to be examined
+Three church records cited on this page have not yet been examined. Each is known only from a Nachtrag on another record. See [Volumes to examine at NLA Bückeburg](#jhk-volumes-to-examine) for the archive volume that should contain each one.
+```
+
 Johann Heinrich Krückeberg was born at no. 10 Berenbusch in Schaumburg-lippe, and he emigrated
 with his family in 1850. The starting point in tracing his ancestry is his Immanuel Lutheran,
 Decatur, Indiana, founder's biography.
