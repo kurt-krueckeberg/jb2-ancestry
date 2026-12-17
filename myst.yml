@@ -28,8 +28,9 @@ project:
         - file: ancestry/nachtraege-explained.md
           title: Nachträge Explained
         - file: ancestry/cfk-1807-events.md
-        - file: ancestry/jhk-branch.md
-          title: 'Analysis II: Johann Heinrich Krückeberg (b. 1806)'
+#        - file: ancestry/jhk-branch.md
+#          title: 'Analysis II: Johann Heinrich Krückeberg (b. 1806)'
+        - file: ancestry/jhk-1806-events.md  
           children:
             - file: ancestry/jhk-1806-events.md
               title: 'Event Table: Johann Heinrich (1806–1879)'
