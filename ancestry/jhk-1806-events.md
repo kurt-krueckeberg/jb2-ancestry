@@ -451,16 +451,43 @@ This table correlates the information found in the Immanuel Lutheran
   - *record in Bückeburg†*
 ```
 
-† **record in Bückeburg**: the event is known only from a Nachtrag written on another record; the
-kirchenbuch containing the church record of the event itself is not available on [archion.de](https://www.archion.de), the
-protestant church records portal. it is also not available in the bückeberg regional department of
-the lower saxony state archives, according to [archives in niedersachsen and bremen > nds. landesarchiv, abt. bückeburg > s 8 kirchenbücher der ev. gemeinden in schaumburg ](https://www.arcinsys.niedersachsen.de/arcinsys/showitemslist.action?nodeid=g214650),
-which lists petzen kirchenbücher only up to 1827. 
+† **record in Bückeburg**: the event is known only from a Nachtrag written on another record; the church record of the event itself has not yet been examined. See [Volumes to examine at NLA Bückeburg](#jhk-volumes-to-examine).
 
-However, there are Petzen Kirchbücher Abscriften, parish registers transcripts, in the
-Bückeburg regional archive that should contain the record. see the table below:
+(jhk-volumes-to-examine)=
+### Volumes to examine at NLA Bückeburg
 
-```{flat-table} Petzen Kirchenbücher transcripts for 1828-1850
+Each row marked *record in Bückeburg†* in the event table above is listed here with the volume that should contain its record. The death after 1868 falls outside both transcript volumes, so another source is needed for it.
+
+```{flat-table} Records to look up
+:header-rows: 1
+
+* - Event Type
+  - Event Date
+  - Name of Subject
+  - Volume (NLA BU, S 8)
+* - M
+  - 11 May 1834
+  - Philippine Caroline Christine Krückeberg (2nd marriage)
+  - Petzen Abschr. Nr. 4 (1828-1840)
+* - D
+  - 8 [May?] 1849
+  - Philippine Christine Eleonore Krückeberg née Tegtmeier
+  - Petzen Abschr. Nr. 5 (1841-1868)
+* - D
+  - 26 Oct. 1870
+  - Philippine Caroline Christine Krückeberg
+  - **not covered: Nr. 5 ends in 1868**
+```
+
+The Kirchenbuch containing the church record of the event itself is not available on [archion.de](https://www.archion.de), the
+Protestant church records portal. It is also not available in the Bückeburg regional department of
+the Lower Saxony State Archives, according to [Archives in Niedersachsen and Bremen > Nds. Landesarchiv, Abt. Bückeburg > S 8 Kirchenbücher der ev. Gemeinden in Schaumburg ](https://www.arcinsys.niedersachsen.de/arcinsys/showitemslist.action?nodeid=g214650),
+which lists Petzen Kirchenbücher only up to 1827. 
+
+However, there are Petzen Kirchenbücher-Abschriften, parish registers transcripts, in the
+Bückeburg regional archive that should contain the record. See the table below:
+
+```{flat-table} Petzen Kirchenbücher transcripts for 1828-1868
 :header-rows: 1
 
 * - title
@@ -480,7 +507,7 @@ Bückeburg regional archive that should contain the record. see the table below:
 ```  
 
 According to the *Additional Information* in the parent collection
-[NLA BU, S 8 – Kirchenbücher der Ev. Gemeinden in Schaumburg](https://www.arcinsys.niedersachsen.de/arcinsys/showFondsDetails.action?fondsId=821\&utm_source=chatgpt.com)
+[NLA BU, S 8 – Kirchenbücher der Ev. Gemeinden in Schaumburg](https://www.arcinsys.niedersachsen.de/arcinsys/showFondsDetails.action?fondsId=821)
 
 the archive explicitly states:
 
