@@ -493,7 +493,7 @@ which lists Petzen Kirchenbücher only up to 1827.
 However, there are Petzen Kirchenbücher-Abschriften, parish registers transcripts, in the
 Bückeburg regional archive that should contain the record. See the table below:
 
-```{flat-table} Petzen Kirchenbücher transcripts for 1828-1868
+```{flat-table} Petzen Kirchenbücher Abschriften (transcripts) for 1828-1868
 :header-rows: 1
 
 * - title
