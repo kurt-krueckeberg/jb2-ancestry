@@ -179,10 +179,8 @@ sponsor. She is still alive! Who would this be?
   - Christine Philippine Eleonore Tegtmeyer
   - Berenbusch, No 10
   - Shoemaker
-  -                     the old Krückeberg being a grandmother.
-                      
-                      
-                        the wife of Fahlsing of the shepards from Evesen
+  - - the old Krückeberg being a grandmother.
+    - the wife of Fahlsing of the shepards from Evesen
   - We are not told if they are tenants.
   - [1792 Philippine Caroline Christine Kruckeberg Baptism](xref:genealogy/petzen/pet-b-1792a)
 * - B
@@ -283,10 +281,8 @@ sponsor. She is still alive! Who would this be?
   - 
   - 
   - Evesen, #11
-  - Jobst Heinrich is an Einlieger (lodger) at Wilharms, #11 in Evesen.
-    
-    His occupation: tailor
-    
+  - Jobst Heinrich is an Einlieger (lodger) at Wilharms, #11 in Evesen.\ 
+    His occupation: tailor\
     He petitions to purchase a new holding in Berenbusch
   - [nla:146:doc1](xref:nla/146/doc1)
 * - C
