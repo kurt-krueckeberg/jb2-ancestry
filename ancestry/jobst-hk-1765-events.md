@@ -145,8 +145,7 @@ sponsor. She is still alive! Who would this be?
   - Name of Subject
   - Father
   - Mother
-  - Residence / Village
-  - House Number
+  - Place
   - Work
   - Sponsors
   - Notes
@@ -156,8 +155,7 @@ sponsor. She is still alive! Who would this be?
   - Jobst Heinrich Krückeberg & Christine Philippine Eleonore Tegtmeyer from Menssen (Meinsen) # 41
   - 
   - 
-  - Berenbusch
-  - # 10
+  - Berenbusch, # 10
   - cobbler/shoemaker
   - 
   - **Wife:** from Menssen (Meinsen) # 41
@@ -169,8 +167,7 @@ sponsor. She is still alive! Who would this be?
   - Philippine Caroline Christine
   - Jobst Heinrich Krückeberg
   - Christine Philippine Eleonore Tegtmeyer
-  - Berenbusch
-  - No 10
+  - Berenbusch, No 10
   - Shoemaker
   - 
   - We are not told if they are tenants.
@@ -180,8 +177,7 @@ sponsor. She is still alive! Who would this be?
   - Philippine Caroline Christine
   - Jobst Heinrich Krückeberg
   - Christine Philippine Eleonore Tegtmeyer
-  - Berenbusch
-  - No 10
+  - Berenbusch, No 10
   - Shoemaker
   -                     the old Krückeberg being a grandmother.
                       
@@ -194,16 +190,13 @@ sponsor. She is still alive! Who would this be?
   - Anne Christine Eleonore Krückeberg
   - Jobst Heinrich Krückeberg
   - Anne Christine Philippine Eleonore Tegtmeÿer
-  - Bärenbusch
-  - # 10
-  - 
+  - Bärenbusch, #10
   - 
   - 
   - [1798 Anne Christine Eleonore Krückeberg Birth](xref:genealogy/petzen/pet-b-1798a)
 * - P
   - 29 May 1798
     to 1810
-  - 
   - 
   - 
   - 
@@ -221,9 +214,7 @@ sponsor. She is still alive! Who would this be?
   - Anne Christine Eleonore Krückeberg
   - Jobst Heinrich Krückeberg
   - Anne Christine Philippine Eleonore Tegtmeÿer
-  - Bärenbusch
-  - # 10
-  - 
+  - Bärenbusch, #10
   - 
   - - Ilse Margarethe Weiland, No. 1 Bärenbusch
     - Elisabeth Aldag, No. 1 Evesen
@@ -247,9 +238,7 @@ sponsor. She is still alive! Who would this be?
   - Jobst Heinrich Krückeberg
   - Christine Philippine Techtmeÿer
     from Meinsen
-  - Berenbusch
-  - No. 10
-  - 
+  - Berenbusch, No. 10
   - Ms. Caroline Aldag, n. 4 Evesen
   - **Father’s Stand is Hausherr**
   - [1803 Sophie Wilhelmine Krückeberg Birth](xref:genealogy/petzen/pet-b-1803a)
@@ -261,7 +250,6 @@ sponsor. She is still alive! Who would this be?
   - Bärenbusch
   - 
   - 
-  - 
   - The birthdate given of 9 Sep. 1791 is incorrect
   - [1805 Philippine Caroline Christine Krückeberg Confirmation](xref:genealogy/petzen/pet-c-1805a)
 * - B
@@ -269,8 +257,7 @@ sponsor. She is still alive! Who would this be?
   - Johann Heinrich Krückeberg
   - Jobst Heinrich Krückeberg
   - Christine Philippine Leonore Tegtmeier, from Evesen
-  - Bärenbusch
-  - 10
+  - Bärenbusch, #10
   - Schuster Amtsmeister (Shoemaker Guild Master)
   - 
   - 4th child, 1st son
@@ -282,8 +269,7 @@ sponsor. She is still alive! Who would this be?
   - Johann Heinrich Krückeberg
   - Jobst Heinrich Krückeberg
   - Christine Philippine Leonore Tegtmeier, from Evesen
-  - Bärenbusch
-  - 10
+  - Bärenbusch, #10
   - Schuster Amtsmeister (Shoemaker Guild Master)
   - - Carl Friedrich Gottlieb Krückeberg, Einlieger in Bärenbush
     - C Friedrich Tegtmeier from Meinsen
@@ -296,8 +282,7 @@ sponsor. She is still alive! Who would this be?
   - 
   - 
   - 
-  - Evesen
-  - 11
+  - Evesen, #11
   - Jobst Heinrich is an Einlieger (lodger) at Wilharms, #11 in Evesen.
     
     His occupation: tailor
@@ -309,8 +294,7 @@ sponsor. She is still alive! Who would this be?
   - Anne Christine Lenore Krückeberg
   - Jobst Heinrch Kruckeberg
   - Anna Christine Philippine nee Tegtmeier
-  - Bärenbusch
-  - # 10
+  - Bärenbusch, #10
   - 
   - 
   - Birthdate: 14 Jan. 1798
@@ -320,8 +304,7 @@ sponsor. She is still alive! Who would this be?
   - Philippine Caroline Krückeberg & Friedrich Wilhelm Watermann, #11 Nordholz
   - Jobst Heinrich Kruckeberg, n. 10 in Bärenbusch
   - not given
-  - Berenbusch
-  - #10
+  - Berenbusch, #10
   - not given
   - 
   - **Bride:**
@@ -331,8 +314,7 @@ sponsor. She is still alive! Who would this be?
   - Sophie Wilhelmine Krückeberg
   - not given
   - not given
-  - Bärenbusch
-  - # 10
+  - Bärenbusch, #10
   - 
   - 
   - Confimed on Quasimodigeniti
@@ -344,7 +326,6 @@ sponsor. She is still alive! Who would this be?
   - not given
   - Bärenbusch
   - not given
-  - not given
   - 
   - Quasimodigeniti win 1818 was 2 Apr. 1818
   - [1820 Johann Heinrich Krückeberg Confirmation](xref:genealogy/petzen/pet-c-1820a)
@@ -353,8 +334,7 @@ sponsor. She is still alive! Who would this be?
   - Jobst Heinrich Krückeberg
   - 
   - 
-  - Berenbusch
-  - 10
+  - Berenbusch, #10
   - Schusteramtsmeister
   - 
   - age 58
