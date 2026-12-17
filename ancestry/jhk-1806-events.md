@@ -488,6 +488,79 @@ This table correlates the information found in the Immanuel Lutheran
 
 † **record in Bückeburg**: the event is known only from a Nachtrag written on another record; the church record of the event itself has not yet been examined. See [Volumes to examine at NLA Bückeburg](#jhk-volumes-to-examine).
 
+### Observations
+
+Using these details as our guide, we look for all records of Johann
+Heinrich Krückeberg’s family of origin.
+
+We find that his father, Jobst Heinrich Krückeberg (1806-1879), had four
+children. His [death and burial record](xref:genealogy/petzen/pet-d-1822b) of Oct.
+1822 states that his survivors were: **"a widow and four children, namely
+three daughters and one son".** The birth record of his last child and first
+son, Johann Heinrich, states that he is the **"fourth child and the first
+son"**. The four children documented children of Jobst Heinrich in the
+Petzen church records are:
+
+1. [Philippine Carolina Christine, born 1 Feb. 1792](xref:genealogy/petzen/pet-b-1792a)
+2. [Anne Christina Eleonore, born 14 Feb. 1798](xref:genealogy/petzen/pet-b-1798a)
+3. [Sophie Wilhelmine, born 24 Jan 1803](xref:genealogy/petzen/pet-b-1803a)
+4. [Johann Heinrich, born 12 Aug 1806](xref:genealogy/petzen/pet-b-1806a)
+
+**Question:** In the birth record of the first child, Philippine Caroline Christine, her Krückeberg grandmother is a baptismal
+sponsor. She is still alive! Who would this be?
+
+### Open questions
+
+We know from the [second document](xref:nla/146/doc2) in the Rentkammer
+(fiscal chamber) case file
+[NLA
+BU K 2 B Nr. 146](https://www.arcinsys.niedersachsen.de/arcinsys/detailAction?detailid=v4979522) found in the Bückeburg regional archive that Jobst Heinrich’s
+father was an **Ackervogt**, a **local agricultural supervisory official** appointed by
+the territorial administration or manor to **oversee the use and management of arable
+land** within a village or district. He was the official who made sure that **fields
+were used correctly, agricultural rules were followed, and land-related obligations
+were met** by those who held or used farmland.
+
+The reference to Jobst Heinrich Krückeberg’s father as an Ackervogt indicates that he
+was a mature and experienced agricultural practitioner, entrusted with supervisory
+responsibilities over farming activities. While this does not establish the scale of
+his own holdings, it strongly suggests long-term practical experience in agriculture
+and local land management.
+
+We know that by 1808 Jobst Heinrich was the holder, the Colon, of no. 10
+Berenbusch. His father is mentioned as a Leibzüchter in his
+[1802 remarriage](xref:genealogy/petzen/pet-m-1802b) and in his
+[1822 burial record](xref:genealogy/petzen/pet-d-1822a). On May 29, 1808, Jobst
+Heinrich petitioned the Rentkammer to enlarge his yard and garden with
+adjacent land. He is described as a Colon on the
+[case file cover](xref:nla/1237/cover) and in several document (like
+[document 2](xref:nla/1237/doc2)). His Stätte was a Brinksitzt.
+
+#### Contradictions Involving no. 18 Berenbusch?
+
+There is a problem. Who ultimately will live at no. 18 Berenbusch, the new homesite that
+the Rentkammer has allocated for Jobst Heinrich to purchase tenancy rights, who is    According to the [nla:146:doc1](xref:nla/146/doc1), **Schneider Krückeberg**
+has "bisher als Einlieger beÿ Wilharm No 11 in Evesen gewohnt ('up to now resided as a
+tenant with Wilharms, no. 11 Evesen')". Who is **Schneider Krückeberg**?  It is **Jobst
+Heinrich**, who is mentioned by name in these documents from the case file:
+
+- [nla:146:doc2](xref:nla/146/doc2)
+- [nla:146:doc6](xref:nla/146/doc6)
+- [nla:146:doc7](xref:nla/146/doc7)
+- [nla:146:doc10](xref:nla/146/doc10)
+- [nla:146:doc11](xref:nla/146/doc11)
+
+Again, if the first document in the case file, [document 1](xref:nla/146/doc1), states he has
+"bisher als Einlieger beÿ Wilharm No 11 in Evesen gewohnt", then why do all the baptism
+and confirmation records for Jobst Heinrich’s family continue to reference **No. 10 Berenbusch**?
+
+He would have continued to live elsewhere until he had built a house at no. 18 Berenbusch
+and move in. **TODO:** When did this occur?
+
+Why **PROBLEM:** No. 18 Berenbusch is first mentioned starting in 1812 in conjunction with Carl
+Friedrich Gottlieb Krückeberg? Search ~/gen/m/petzen/p for rg "18.*busch" *.adoc and for
+rg ".*busch.*18" *.adoc.
+
 (jhk-volumes-to-examine)=
 ### Volumes to examine at NLA Bückeburg
 
