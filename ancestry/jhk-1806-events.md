@@ -8,7 +8,7 @@ site:
 ::::{div}
 :class: col-page wide-page
 
-#  Analysis I: Pedigree of Johann Heinrich Krückeberg (1806-1879)
+#  Analysis II: Pedigree of Johann Heinrich Krückeberg (1806-1879)
 
 ```{important} Records still to be examined
 Three church records cited on this page have not yet been examined. Each is known only from a
