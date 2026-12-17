@@ -115,7 +115,7 @@ sponsor. She is still alive! Who would this be?
 
 ### Event Codes
 
-```{list-table}
+```{flat-table}
 :header-rows: 1
 
 * - Event
