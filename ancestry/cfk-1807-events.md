@@ -32,7 +32,7 @@ Nachtrag (addendum) on another record. See [Volumes to examine at NLA Bückeburg
 for the archive volume that should contain each one.
 ```
 
-## Carl Fridrich Krückeberg (born 1807)
+## Carl Friedrich Krückeberg (born 1807)
 
 Carl Friedrich was born in the village of Berenbusch in the principality of Schaumburg-Lippe,
 and he emigrated with his family in 1850. The starting point in tracing his ancestry is his
