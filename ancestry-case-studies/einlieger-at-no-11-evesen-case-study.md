@@ -2,8 +2,8 @@
 
 The explantion that Jobst Heinrich Krückeberg, who petitions the Rentkammer in
 Rentkammer case file **Die Stätte Nr. 18 zu Berenbusch**, is actually Carl Friedrich Gottlieb
-Krückeberg is explained briefly in [index.md page](xref:nla/146/index) in the jb2-nla project's
-[](xref:nla/146/index). That material should be moved here and elaborated upon.
+Krückeberg is explained briefly in [index.md page](xref:nla/146) in the jb2-nla project's
+[](xref:nla/146). That material should be moved here and elaborated upon.
 
 What is below was written earlier before I becamse convinced that Jobst Heinrich Krückeberg is
 actually Carl Friedrich Gottlieb Krückeberg.
