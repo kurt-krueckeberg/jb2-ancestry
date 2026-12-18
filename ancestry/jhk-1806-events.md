@@ -509,8 +509,9 @@ Petzen church records are:
 3. [Sophie Wilhelmine, born 24 Jan 1803](xref:genealogy/petzen/pet-b-1803a)
 4. [Johann Heinrich, born 12 Aug 1806](xref:genealogy/petzen/pet-b-1806a)
 
-**Question:** In the birth record of the first child, Philippine Caroline Christine, her Krückeberg grandmother is a baptismal
-sponsor. She is still alive! Who would this be?
+**Question:** In the birth record of the first child, Philippine Caroline Christine, her
+Krückeberg grandmother is a baptismal sponsor. Thus her Krückeberg grandmother is still
+alive! Who would this be?
 
 ### Open questions
 
