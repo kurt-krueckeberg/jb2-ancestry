@@ -1,5 +1,15 @@
 # Case Study of the Einlieger at no. 11 Evesen
 
+The explantion that Jobst Heinrich Krückeberg, who petitions the Rentkammer in
+Rentkammer case file **Die Stätte Nr. 18 zu Berenbusch**, is actually Carl Friedrich Gottlieb
+Krückeberg is explained briefly in [index.md page](xref:nla/146/index) in the jb2-nla project's
+[](xref:nla/146/index). That material should be moved here and elaborated upon.
+
+What is below was written earlier before I becamse convinced that Jobst Heinrich Krückeberg is
+actually Carl Friedrich Gottlieb Krückeberg.
+
+## Earlier Thoughts
+
 **TODO:** Examine `PET-?-*.md` files with Einlieger:
 - petzen/PET-M-1763a.md
 - petzen/PET-M-1811a.md
@@ -19,7 +29,7 @@
 - petzen/PET-B-1758a.md
 - petzen/PET-B-1790b.md
 
-**TODO:** Use NLA 1291  Einlieger -> Klon examples.
+**TODO:** Use NLA 1291  Einlieger -> Kolon examples.
 
 ## Introduction
 
