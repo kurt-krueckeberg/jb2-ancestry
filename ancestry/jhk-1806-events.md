@@ -59,7 +59,7 @@ This table correlates the information found in the Immanuel Lutheran
 
 ### Information Found in Immanuel Lutheran Founder's Biography for Johann Heinrich Krückeberg
 
-```{flat-table} Information from the [Immanuel Lutheran Biography of Johann Heinrich Krückeberg](xref:immanuel/immanuel/dec-bio-krueckeberg-01)
+```{flat-table} Information from [Immanuel Lutheran Biography of Johann Heinrich Krückeberg](xref:immanuel/immanuel/dec-bio-krueckeberg-01)
 :header-rows: 1
 :class: wide-table
 :widths: 3 7 15 18 12 5 20 20
