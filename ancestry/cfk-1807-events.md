@@ -14,8 +14,8 @@ site:
 
 This page contains several tables:
 
-1. a [table](#cfk-family-record-table) displaying the information found in the "Family record of the emigrant Carl
-   Friedrich Krückeberg”.
+1. a [table](#cfk-family-record-table) displaying the information found in the [Family record of the emigrant Carl
+   Friedrich Krückeberg](xref:genealogy/derived-church-records/fs-cfk)
 2. a [table](#cfgk-family-event-table) displaying correlated information found in the Petzen records we have to date for
    the family of origin of Carl Friedrich Krückeberg. This includes the information from any additional
    records referenced in the Nachträge found in these records.
@@ -279,8 +279,9 @@ where they lived—​not to mention other details his baptism record might have
 link to the prior generation, the proof of who his parent’s are.
 -->
 
-
-**TDODO:** Describe linking the family record to this table.
+Using the information in the table above taken from the [family record of the emigrant Carl Friedrich Krückeberg](xref:genealogy/derived-church-records/fs-cfk)
+as a guide, we can look for Petzen church records that involve the family of origin of Carl
+Friedrich Krückeberg (born 1807). The event table below does this.
 
 (cfgk-family-event-table)=
 ### Event Table
