@@ -54,6 +54,7 @@ project:
       children:
         - file: ancestry-case-studies/johann-heinrich-krueckeberg-identity-problem.md
         - file: ancestry-case-studies/soldier-weiland.md
+        - file: ancestry-case-studies/einlieger-at-no-11-evesen-case-study.md
 # The files below exist and are IMPORTANT! But for now the first section needs to 
 # be completed properly.
 #   - title: Federal Land Records
