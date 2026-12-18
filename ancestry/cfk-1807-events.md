@@ -10,16 +10,7 @@ site:
 
 # Analysis I: Pedigree of Carl Friedrich Krückeberg (b. 1807) 
 
-```{important} Records still to be examined
-Three church records cited on this page have not yet been examined. Each is known only from a
-Nachtrag (addendum) on another record. See [Volumes to examine at NLA Bückeburg](#cfk-volumes-to-examine)
-for the archive volume that should contain each one.
-```
-
-Carl Friedrich was born in the village of Berenbusch in the principality of Schaumburg-Lippe,
-and he emigrated with his family in 1850. The starting point in tracing his ancestry is his
-[family record](xref:genealogy/derived-church-records/fs-cfk) certified by the Petzen acting
-pastor in 1850.
+## Overview 
 
 This page contains several tables:
 
@@ -35,11 +26,26 @@ This page contains several tables:
 **This is work in progress:** the tables assemble evidence for the hypothesis that Carl Friedrich Gottlieb
 was the father of Carl Friedrich (b. 1807); they do not yet prove it.
 
-(cfk-family-record-table)=
-## Event Table for Family of Carl Friedrich Krückeberg (1807-185?)
+```{important} Records still to be examined
+Three church records cited on this page have not yet been examined. Each is known only from a
+Nachtrag (addendum) on another record. See [Volumes to examine at NLA Bückeburg](#cfk-volumes-to-examine)
+for the archive volume that should contain each one.
+```
 
-This event table is based exclusively on the information found in the
-[Family Record of the Emigrant Carl Friedrich Krückeberg](xref:genealogy/derived-church-records/fs-cfk).
+## Carl Fridrich Krückeberg (born 1807)
+
+Carl Friedrich was born in the village of Berenbusch in the principality of Schaumburg-Lippe,
+and he emigrated with his family in 1850. The starting point in tracing his ancestry is his
+[family record](xref:genealogy/derived-church-records/fs-cfk) certified by the Petzen acting
+pastor in 1850.
+
+(cfk-family-record-table)=
+## Family Record of Emigrant Carl Friedrich Krückeberg Event Table
+
+This table below correlates the information found in the 
+[Family Record of the Emigrant Carl Friedrich
+Krückeberg](xref:genealogy/derived-church-records/fs-cfk), whose
+events and facts come from the Petzen Kirchbücher (church registers). 
 
 ### Event Codes
 
@@ -62,11 +68,6 @@ The event codes below are used to save space in the event table that follows.
 * - **Death / Burial**
   - **D**
 ```
-
-### Information Found in Family Record of Emigrant Carl Friedrich Krückeberg
-
-The [Family Record of the Emigrant Carl Friedrich Krückeberg](xref:genealogy/derived-church-records/fs-cfk)
-is dated 23 September 1850. The information it contains is shown below.
 
 ```{flat-table} "Family Record of Immigrant" Event Table for Carl Friedrich Krückeberg Family
 :header-rows: 1
@@ -239,12 +240,13 @@ is dated 23 September 1850. The information it contains is shown below.
   - 
 ```
 
-## TODO: Get confirming Petzen records that verify Familienschein
-
 {sup}`*` The **Bleeken** surname for Phlippine Leonore is in error. See
 [Proof Argument: The Identity of Philippine Eleonore, Wife of Carl Friedrich Gottlieb Krückeberg](proof-arg-philippine-eleonore-werkmeister.md).
 
-## Petzen Records Event Table for the Family of Origin of Carl Friedrich Krückeberg
+**TODO:** List here the Bückeburg Archive Petzen Kirchenbücher Abschriften that verify the Familienschein
+information.
+
+## Petzen Church Records Event Table for the Family of Origin of Carl Friedrich Krückeberg
 
 <!--
 (cfgk-frequency)=
