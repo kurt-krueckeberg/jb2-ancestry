@@ -486,7 +486,9 @@ This table correlates the information found in the Immanuel Lutheran
   - *record in Bückeburg†*
 ```
 
-† **record in Bückeburg**: the event is known only from a Nachtrag written on another record; the church record of the event itself has not yet been examined. See [Volumes to examine at NLA Bückeburg](#jhk-volumes-to-examine).
+† **record in Bückeburg**: the church ceremony is known only from a Nachtrag (Addendum) written
+on another record; the church record of the event itself has not yet been examined. See
+[Volumes to examine at NLA Bückeburg](#jhk-volumes-to-examine).
 
 ### Observations
 
