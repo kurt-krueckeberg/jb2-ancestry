@@ -52,8 +52,8 @@ project:
       title: Navigation not Displayed
     - title: Case Studies
       children:
-        - file: ancestry-studies/johann-heinrich-krueckeberg-identity-problem.md
-        - file: ancestry-studies/soldier-weiland.md
+        - file: ancestry-case-studies/johann-heinrich-krueckeberg-identity-problem.md
+        - file: ancestry-case-studies/soldier-weiland.md
 # The files below exist and are IMPORTANT! But for now the first section needs to 
 # be completed properly.
 #   - title: Federal Land Records

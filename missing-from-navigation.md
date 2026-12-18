@@ -3,7 +3,7 @@
 Currently many files and sections of this website and project are not display because
 this section of the table of contents in `myst.yml` has been commented out:
 
-```{code}
+```{code} yaml
     - title: Federal Land Records
       children:
         - file: federal-land-records/index.md
