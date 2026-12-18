@@ -562,8 +562,8 @@ He would have continued to live elsewhere until he had built a house at no. 18 B
 and move in. **TODO:** When did this occur?
 
 Why **PROBLEM:** No. 18 Berenbusch is first mentioned starting in 1812 in conjunction with Carl
-Friedrich Gottlieb Krückeberg? Search ~/gen/m/petzen/p for rg "18.*busch" *.adoc and for
-rg ".*busch.*18" *.adoc.
+Friedrich Gottlieb Krückeberg? Search `~/gen/petzen/*.md` for `rg "18.*busch" *.md` and for
+`rg ".*busch.*18" *.md`.
 
 (jhk-volumes-to-examine)=
 ### Volumes to examine at NLA Bückeburg
