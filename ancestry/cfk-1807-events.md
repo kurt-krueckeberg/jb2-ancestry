@@ -521,7 +521,8 @@ Bückeburg regional archive that should contain the record. See the table below:
   - [NLA BU, S 8, Petzen Abschr. Nr. 6]((https://www.arcinsys.niedersachsen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=11615015) 
 ```  
 
-**Note**: According to the *Additional Information* in the parent collection
+**Note**: These volumes are available on microfiche in the reading room. No order is necessary!
+According to the *Additional Information* in the parent collection
 [NLA BU, S 8 – Kirchenbücher der Ev. Gemeinden in Schaumburg](https://www.arcinsys.niedersachsen.de/arcinsys/showFondsDetails.action?fondsId=821)
 the archive explicitly states:
 
