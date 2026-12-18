@@ -48,6 +48,8 @@ project:
             - file: ancestry/jhk-1744-events.md
               title: 'Event Table: Johann Heinrich (1744–1822)'
         - file: ancestry/proof-arg-philippine-eleonore-werkmeister.md
+    - file: missing-from-navigation.md     
+      title: Navigation not Displayed
     - title: Case Studies
       children:
         - file: ancestry-studies/johann-heinrich-krueckeberg-identity-problem.md
