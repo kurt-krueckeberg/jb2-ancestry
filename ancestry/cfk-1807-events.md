@@ -477,15 +477,15 @@ Each row marked *record in Bückeburg†* in the event table above is listed her
 * - M
   - 25 Oct. 1835
   - Caroline Dorothee Krückeberg
-  - Petzen Abschr. Nr. 4 (1828-1840)
+  - [Petzen Abschr. Nr. 4 (1828-1840)](https://www.arcinsys.niedersachsen.de/arcinsys/detailAction?detailid=v11615005)
 * - D
   - 13 May 1838
   - Carl Friedrich Gottlieb Krückeberg
-  - Petzen Abschr. Nr. 4 (1828-1840)
+  - [Petzen Abschr. Nr. 4 (1828-1840)](https://www.arcinsys.niedersachsen.de/arcinsys/detailAction?detailid=v11615005)
 * - D
   - 14 Dec. 1869
   - Caroline Dorothee Krückeberg
-  - **not covered: Nr. 5 ends in 1868**
+  - [Petzen Abscrhr. Nr. 6 (1869-1891)](https://www.arcinsys.niedersachsen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=11615015) 
 ```
 
 The Kirchenbuch containing the

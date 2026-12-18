@@ -580,15 +580,15 @@ Each row marked *record in Bückeburg†* in the event table above is listed her
 * - M
   - 11 May 1834
   - Philippine Caroline Christine Krückeberg (2nd marriage)
-  - Petzen Abschr. Nr. 4 (1828-1840)
+  - [Petzen Abschr. Nr. 4 (1828-1840)](https://www.arcinsys.niedersachsen.de/arcinsys/detailAction?detailid=v11615005)
 * - D
   - 8 [May?] 1849
   - Philippine Christine Eleonore Krückeberg née Tegtmeier
-  - Petzen Abschr. Nr. 5 (1841-1868)
+  - [Petzen Abschr. Nr. 5 (1841-1868)](https://www.arcinsys.niedersachsen.de/arcinsys/detailAction?detailid=v11615005)
 * - D
   - 26 Oct. 1870
   - Philippine Caroline Christine Krückeberg
-  - **not covered: Nr. 5 ends in 1868**
+  - [Petzen Abschr. Nr. 6 (1869-1891)](https://www.arcinsys.niedersachsen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=11615015)
 ```
 
 The Kirchenbuch containing the church record of the event itself is not available on [archion.de](https://www.archion.de), the
