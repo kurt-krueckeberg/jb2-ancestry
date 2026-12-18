@@ -466,7 +466,8 @@ church register covers the years 1784-1827.
 (cfk-volumes-to-examine)=
 ### Volumes to examine at NLA Bückeburg
 
-Each row marked *record in Bückeburg†* in the event table above is listed here with the volume that should contain its record. The death after 1868 falls outside both transcript volumes, so another source is needed for it.
+Each row marked *record in Bückeburg†* in the event table above is listed here along with the volume
+that should contain its record. 
 
 ```{flat-table} Records to look up
 :header-rows: 1
