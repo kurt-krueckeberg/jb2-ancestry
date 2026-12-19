@@ -14,17 +14,15 @@ site:
 
 This page contains several tables:
 
-1. a [table](#cfk-family-record-table) displaying the information found in the [Family record of the emigrant Carl
+1. [information](#cfk-family-record-table) found in the [Family record of the emigrant Carl
    Friedrich Krückeberg](xref:genealogy/derived-church-records/fs-cfk)
-2. a [table](#cfgk-family-event-table) displaying correlated information found in the Petzen records we have to date for
+2. [correlated information](#cfgk-family-event-table) found in the Petzen records we have to date for
    the family of origin of Carl Friedrich Krückeberg. This includes the information from any additional
    records referenced in the Nachträge found in these records.
-3. a [table](#cfk-cfgk-correlation): that shows the specific points where the records agree or disagree.
-
-**TODO**: Does this page contain anything else?
+3. a [table](#cfk-cfgk-correlation) that shows the specific points where the records agree or disagree.
 
 **This is work in progress:** the tables assemble evidence for the hypothesis that Carl Friedrich Gottlieb
-was the father of Carl Friedrich (b. 1807); they do not yet prove it.
+was the father of Carl Friedrich (b. 1807); they do not yet prove it--or do they?
 
 ```{important} Records still to be examined
 Three church records cited on this page have not yet been examined. Each is known only from a
@@ -246,9 +244,47 @@ The event codes below are used to save space in the event table that follows.
 **TODO:** List here the Bückeburg Archive Petzen Kirchenbücher Abschriften that verify the Familienschein
 information.
 
-## Confirmation of Family Record of Emigrant
+## Record Confirmation of Family Record of Emigrant
 
-These church record transcripts needed to be examined to confirm the information in the Family record of the Immigrant Carl Friedrich Krückeberg born 1807.
+These church record transcripts needed to be examined to confirm the information in the
+[Family record of the Immigrant Carl Friedrich Krückeberg](xref:genealogy/derived-church-records/fs-cfk)
+born 1807.
+
+The Kirchenbuch containing the church record of the event itself is not available on
+[archion.de](https://www.archion.de), the Protestant church records portal. It is also not
+available in the Bückeburg regional department of the Lower Saxony State Archives, according to
+[Archives in Niedersachsen and Bremen > Nds. Landesarchiv, Abt. Bückeburg > S 8 Kirchenbücher
+der ev. Gemeinden in
+Schaumburg](https://www.arcinsys.niedersachsen.de/arcinsys/showitemslist.action?nodeid=g214650),
+which lists Petzen Kirchenbücher only up to 1827. 
+
+However, there are Petzen Kirchenbücher-Abschriften, parish registers transcripts, in the
+Bückeburg regional archive that should contain the record. See the table below:
+
+(cfk-volumes-to-examine)=
+### Volumes to examine at NLA Bückeburg
+
+```{flat-table} Records to look up
+:header-rows: 1
+
+* - Event Type
+  - Event Date
+  - Name of Subject
+  - Volume (NLA BU, S 8)
+* - M
+  - 25 Oct. 1835
+  - Caroline Dorothee Krückeberg
+  - [Petzen Abschr. Nr. 4 (1828-1840)](https://www.arcinsys.niedersachsen.de/arcinsys/detailAction?detailid=v11615005)
+* - D
+  - 13 May 1838
+  - Carl Friedrich Gottlieb Krückeberg
+  - [Petzen Abschr. Nr. 4 (1828-1840)](https://www.arcinsys.niedersachsen.de/arcinsys/detailAction?detailid=v11615005)
+* - D
+  - 14 Dec. 1869
+  - Caroline Dorothee Krückeberg
+  - [Petzen Abscrhr. Nr. 6 (1869-1891)](https://www.arcinsys.niedersachsen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=11615015) 
+```
+
 
 ## Petzen Church Records Event Table for the Family of Origin of Carl Friedrich Krückeberg
 
