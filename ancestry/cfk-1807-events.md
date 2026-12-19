@@ -238,27 +238,26 @@ The event codes below are used to save space in the event table that follows.
 **TODO:** List here the Bückeburg Archive Petzen Kirchenbücher Abschriften that verify the Familienschein
 information.
 
-## Record Confirmation of Family Record of Emigrant
+## Confirmation of Family Record of Emigrant
 
-These church record transcripts needed to be examined to confirm the information in the
+To confirm the information in the
 [Family record of the Immigrant Carl Friedrich Krückeberg](xref:genealogy/derived-church-records/fs-cfk)
-born 1807.
-
-The Kirchenbuch containing the church record of the event itself is not available on
-[archion.de](https://www.archion.de), the Protestant church records portal. It is also not
-available in the Bückeburg regional department of the Lower Saxony State Archives, according to
+born 1807, the volumes of church record transcripts below to be examined. It is the only
+source of confirmation. The Petzen Kirchenbücher on
+[archion.de](https://www.archion.de), the Protestant church records portal, end in 1827.
+The Bückeburg regional department of the Lower Saxony State Archives, according to
 [Archives in Niedersachsen and Bremen > Nds. Landesarchiv, Abt. Bückeburg > S 8 Kirchenbücher
 der ev. Gemeinden in
 Schaumburg](https://www.arcinsys.niedersachsen.de/arcinsys/showitemslist.action?nodeid=g214650),
-which lists Petzen Kirchenbücher only up to 1827. 
+also does not have Petzen Kirchenbücher past 1827. 
 
-However, there are Petzen Kirchenbücher-Abschriften, parish registers transcripts, in the
-Bückeburg regional archive that should contain the record. See the table below:
+It does however, have Petzen Kirchenbücher-Abschriften, parish registers transcripts, for the
+years after 1827 as shown below.
 
 (cfk-volumes-to-examine)=
 ### Volumes to examine at NLA Bückeburg
 
-```{flat-table} Records to look up
+```{flat-table} Volumes in Bückeburg to consult
 :header-rows: 1
 
 * - Event Type
@@ -278,7 +277,6 @@ Bückeburg regional archive that should contain the record. See the table below:
   - Caroline Dorothee Krückeberg
   - [Petzen Abscrhr. Nr. 6 (1869-1891)](https://www.arcinsys.niedersachsen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=11615015) 
 ```
-
 
 ## Petzen Church Records Event Table for the Family of Origin of Carl Friedrich Krückeberg
 
