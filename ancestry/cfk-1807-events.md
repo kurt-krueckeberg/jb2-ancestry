@@ -242,7 +242,7 @@ information.
 
 To confirm the information in the
 [Family record of the Immigrant Carl Friedrich Krückeberg](xref:genealogy/derived-church-records/fs-cfk)
-born 1807, the volumes of church record transcripts below to be examined. It is the only
+born 1807, the volumes of church record transcripts below to be examined. Teht are the only
 source of confirmation. The Petzen Kirchenbücher on
 [archion.de](https://www.archion.de), the Protestant church records portal, end in 1827.
 The Bückeburg regional department of the Lower Saxony State Archives, according to
