@@ -12,7 +12,7 @@ site:
 
 ## Overview 
 
-This page contains several tables:
+This page contains:
 
 1. [information](#cfk-family-record-table) found in the [Family record of the emigrant Carl
    Friedrich Krückeberg](xref:genealogy/derived-church-records/fs-cfk)
