@@ -246,6 +246,10 @@ The event codes below are used to save space in the event table that follows.
 **TODO:** List here the Bückeburg Archive Petzen Kirchenbücher Abschriften that verify the Familienschein
 information.
 
+## Confirmation of Family Record of Emigrant
+
+These church record transcripts needed to be examined to confirm the information in the Family record of the Immigrant Carl Friedrich Krückeberg born 1807.
+
 ## Petzen Church Records Event Table for the Family of Origin of Carl Friedrich Krückeberg
 
 <!--
