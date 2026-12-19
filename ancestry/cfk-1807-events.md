@@ -251,7 +251,7 @@ der ev. Gemeinden in
 Schaumburg](https://www.arcinsys.niedersachsen.de/arcinsys/showitemslist.action?nodeid=g214650),
 also does not have Petzen Kirchenbücher past 1827. 
 
-It does however, have Petzen Kirchenbücher-Abschriften, parish registers transcripts, for the
+Bückeburg regional archive does, however, have Petzen Kirchenbücher-Abschriften, parish registers transcripts, for the
 years after 1827 as shown below.
 
 (cfk-volumes-to-examine)=
