@@ -257,6 +257,11 @@ years after 1827 as shown below.
 (cfk-volumes-to-examine)=
 ### Volumes to examine at NLA Bückeburg
 
+**TODO** I need to change the data in the first three columns to reference only the events and
+dates in the family record of the emigrant that need to be confirmed. What is present in these
+columns now are post-1827 events found in the Nachträge for the e[vent table for the family of
+origin of Carl Friedrich Krückeberg (born 1807)](#cfk-family-of-origin).
+ 
 ```{flat-table} Volumes in Bückeburg to consult
 :header-rows: 1
 
@@ -278,6 +283,7 @@ years after 1827 as shown below.
   - [Petzen Abscrhr. Nr. 6 (1869-1891)](https://www.arcinsys.niedersachsen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=11615015) 
 ```
 
+(cfk-family-of-origin)=
 ## Petzen Church Records Event Table for the Family of Origin of Carl Friedrich Krückeberg
 
 <!--
