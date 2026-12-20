@@ -235,9 +235,6 @@ The event codes below are used to save space in the event table that follows.
 {sup}`*` The **Bleeken** surname for Phlippine Leonore is in error. See
 [Proof Argument: The Identity of Philippine Eleonore, Wife of Carl Friedrich Gottlieb Krückeberg](proof-arg-philippine-eleonore-werkmeister.md).
 
-**TODO:** List here the Bückeburg Archive Petzen Kirchenbücher Abschriften that verify the Familienschein
-information.
-
 ## Confirmation of Family Record of Emigrant
 
 To confirm the information in the
