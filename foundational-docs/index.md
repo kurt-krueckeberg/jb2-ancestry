@@ -13,7 +13,7 @@ township, Adams county. She had arrived with her husband Christian Friederich Bl
 seven children in 1844. 
 
 As we will see, Johann Heinrich was prevented from arriving early because of financial
-debts that he had to pay off before he and his family were allow to emigrate.
+debts that he had to pay off before he and his family were allowed to emigrate.
 
 The following year his second half cousin, Carl Friedrich Krückeberg, emigrated, and arrived
 with his family in New York City on November 19, 1850, whence they proceded to Indiana.
