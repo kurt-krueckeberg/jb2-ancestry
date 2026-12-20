@@ -1,4 +1,4 @@
-# Crucial Genealogical Documents
+# Crucial Starting Documents
 
 There are three crucial documents that tell us the place of origin of the two Krückeberg families who
 settled in Union township, Adams County, Indiana, in the years 1849 and 1850, respectively.
