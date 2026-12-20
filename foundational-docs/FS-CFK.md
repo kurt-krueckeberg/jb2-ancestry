@@ -162,8 +162,8 @@ L. Schwerdtmann of Bergkirchen.
 Ernest Thode’s *German-English Genealogical Dictionary*, defines **Familenschein** as **family record**.
 "Familienschein des Auswanderers" thus translates as: **Emigrant’s Family Record**.
 
-At the bottom of the document is the name of an official who is "von Bergkirchen" ("from Bergkirchen"). Bergkirchen is
-22 miles distant from Petzen.
+At the bottom of the document is the name of an official who is "von Bergkirchen" ("from
+Bergkirchen"). Bergkirchen is 22 miles distant from Petzen.
 
 (FS-CHK-footnote)=
 
