@@ -2,16 +2,17 @@
 
 Two related Krückeberg families settled in Union township, Adams County, Indiana, in the years
 1849 and 1850. Both were from the same small village of Berenbusch, in the principality of
-Schaumburg-Lippe, which was part of the larger Deutsches Bund (German Confederacy), which had
-38 member states in 1849 and 36 in 1850. It would not be until 1871 that the modern nation
-state of Germany would come into existence.
+Schaumburg-Lippe, which then was part of the larger Deutsches Bund (German Confederacy), which
+had 38 member states in 1849 and 36 in 1850. It would another 20 years before the modern nation
+state of Germany would come into existence in 1871.
 
 ## Chain Migration
 
 The family of Johann Heinrich Krückeberg (1806-1879) was the first to arrive to arrive. Their
-ship the Orion departed Spetember 13, 1849[^jhk-departure], from Bremen arrived in New York City on November 5, 1849[^jhk-arrival]. However, Johann Heinrich's sister, Christine
-Luise Eleonore née Krückeberg Bleeke, was already living in Union township, Adams county. She
-had arrived with her husband Christian Friederich Bleeke and their seven children in 1844. 
+ship the Orion departed Spetember 13, 1849[^jhk-departure], from Bremen arrived in New York
+City on November 5, 1849[^jhk-arrival]. However, Johann Heinrich's sister, Christine Luise
+Eleonore née Krückeberg Bleeke, was already living in Union township, Adams county. She had
+arrived with her husband Christian Friederich Bleeke and their seven children in 1844. 
 
 As we will see, Johann Heinrich was prevented from arriving early because of financial debts
 he had to pay off before he was allowed to emigrate.
@@ -20,8 +21,9 @@ The following year his second half cousin, Carl Friedrich Krückeberg, emigrated
 with his family in New York City on November 19, 1850, whence they proceded to Indiana.  Johann
 Heinrich's sister was already living in Adams County...
 
-**TODO:** Quote from "Peopling Indiana" about chain migration. And mention and create a graphic
-showing the chain of migration.
+**TODO:** Add alient quote(s)e from "Peopling Indiana" about chain migration or from the publication
+that I recently that concerned German Immigration Studies. And create a graphic
+showing the precise chain of migration: Bleeke -> to Krückeberg.
 
 ## Key Documents
 
