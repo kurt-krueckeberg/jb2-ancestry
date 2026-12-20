@@ -6,8 +6,8 @@ which was part of the larger Deutsches Bund (German Confederacy), which had 38 m
 
 ## Chain Migration
 
-The first Krückeberg family to arrive in Adams County, Indiana, was the family of Johann
-Heinrich Krückeberg (1806-1879) who arrived by ship in New York City on ???. However, Johann
+The family of Johann
+Heinrich Krückeberg (1806-1879) was the first to arrive to arrive. Their shi from Bremen arrived in New York City on ???. However, Johann
 Heinrich's sister, Christine Luise Eleonore née Krückeberg Bleeke, was already living in Union
 township, Adams county. She had arrived with her husband Christian Friederich Bleeke and their
 seven children in 1844. 
