@@ -22,7 +22,7 @@ project:
     - file: index.md
     - file: foundational-docs/index.md
       children:
-        - file: foundational-docs/FS-CSK.md
+        - file: foundational-docs/FS-CFK.md
     - file: ancestry/index.md
       title: 'Krückeberg Ancestry (Work in Progress)'
       children:
