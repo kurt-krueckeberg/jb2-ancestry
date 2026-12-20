@@ -165,8 +165,6 @@ Ernest Thode’s *German-English Genealogical Dictionary*, defines **Familensche
 At the bottom of the document is the name of an official who is "von Bergkirchen" ("from
 Bergkirchen"). Bergkirchen is 22 miles distant from Petzen.
 
-(FS-CHK-footnote)=
-
 [^melvin-p4]: Melvin E. W. Krueckeberg, The Union Township Krueckebergs (Krückeberg) from Germany to Adams
 County, Indiana, 1850 to June 29, 2008 ([no place of publication]: privately printed, 2008), 4;
 spiral-bound volume made available at the Krueckeberg family reunion, Union Township Hall,
