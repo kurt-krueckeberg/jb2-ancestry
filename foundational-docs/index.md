@@ -2,7 +2,7 @@
 
 Two related Krückeberg families settled in Union township, Adams County, Indiana, in the years
 1849 and 1850. Both were from the same small village of Berenbusch, in the principality of Schaumburg-Lippe,
-which was part of the Deutsches Bund (German Confederacy).
+which was part of the larger Deutsches Bund (German Confederacy).
 
 ## Chain Migration
 
