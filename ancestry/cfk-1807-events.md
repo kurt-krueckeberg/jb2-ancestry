@@ -501,7 +501,7 @@ around age 13 or 14, in 1826 or 1827; however, no confirmations after 1824 are l
 church register covers the years 1784-1827.
 ```
 
-(cfk-volumes-to-examine)=
+(cfk-volumes-to-examine2)=
 ### Volumes to examine at NLA Bückeburg
 
 Each row marked *record in Bückeburg†* in the event table above is listed here along with the volume
