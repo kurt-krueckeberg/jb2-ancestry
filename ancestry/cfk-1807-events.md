@@ -498,6 +498,12 @@ around age 13 or 14, in 1826 or 1827; however, no confirmations after 1824 are l
 church register covers the years 1784-1827.
 ```
 
+## Confirmation of Records after 1827
+
+The last three rows of the Petzen Parish Records Event Table for Carl Friedrich Krückeberg Family of Origin list
+events mentioned in the Nachträge found in those records. These need to be confirmed by the
+volumes below.
+
 (cfk-volumes-to-examine2)=
 ### Volumes to examine at NLA Bückeburg
 
@@ -524,15 +530,6 @@ that should contain its record.
   - Caroline Dorothee Krückeberg
   - [Petzen Abscrhr. Nr. 6 (1869-1891)](https://www.arcinsys.niedersachsen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=11615015) 
 ```
-
-The Kirchenbuch containing the
-church record of the event itself is not available on [archion.de](https://www.archion.de), the
-Protestant church records portal. It is also not available in the Bückeburg regional department
-of the Lower Saxony State Archives, according to [Archives in Niedersachsen and Bremen > Nds. Landesarchiv, Abt. Bückeburg > S 8 Kirchenbücher der ev. Gemeinden in Schaumburg](https://www.arcinsys.niedersachsen.de/arcinsys/showitemslist.action?nodeid=g214650), which
-lists Petzen Kirchenbücher only up to 1827. 
-
-However, there are Petzen Kirchenbücher-Abschriften, parish registers transcripts, in the
-Bückeburg regional archive that should contain the record. See the table below:
 
 ```{flat-table} Petzen Kirchenbücher Abschriften (transcripts) for 1828-1868
 :header-rows: 1
