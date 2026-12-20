@@ -4,14 +4,25 @@ Two related Krückeberg families settled in Union township, Adams County, Indian
 1849 and 1850. Both were from the small village of Berenbusch, in the principality of Schaumburg-Lippe,
 which was part of the Deutsches Bund (German Confederacy).
 
-The first Krückeberg family to arrive in Adams County, Indiana, was the family of Johann Heinrich Krückeberg (1806-1879)
-who arrived by ship in New York City on ...
-
 ## Chain Migration
 
+The first Krückeberg family to arrive in Adams County, Indiana, was the family of Johann
+Heinrich Krückeberg (1806-1879) who arrived by ship in New York City on ???. However, Johann
+Heinrich's sister, Christine Luise Eleonore née Krückeberg Bleeke, was already living in Union
+township, Adams county. She had arrived with her husband Christian Friederich Bleeke and their
+seven children in 1844. 
+
+As we will see, Johann Heinrich was prevented from arriving early because of financial
+debts that he had to pay off before he and his family were allow to emigrate.
+
+The following year his second half cousin, Carl Friedrich Krückeberg, emigrated, and arrived
+with his family in New York City on November 19, 1850, whence they proceded to Indiana.
 Johann Heinrich's sister was alread living in Adams County...
 
-**TODO:** Quote from "Peopling Indiana" about chain migration.
+**TODO:** Quote from "Peopling Indiana" about chain migration. And mention and create a graphic
+showing the chain of migration.
+
+## Key Documents
 
 There are three crucial documents that tell us the place of origin of these two Krückeberg families who
 settled in Union township, Adams County, Indiana, in the years 1849 and 1850, respectively:
