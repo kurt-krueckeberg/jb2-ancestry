@@ -1,23 +1,24 @@
 # Crucial Key Documents
 
 Two related Krückeberg families settled in Union township, Adams County, Indiana, in the years
-1849 and 1850. Both were from the same small village of Berenbusch, in the principality of Schaumburg-Lippe,
-which was part of the larger Deutsches Bund (German Confederacy), which had 38 member states in 1849 and 36 in 1850. It would not be until 1871 that the modern nation state of Germany would come into existence.
+1849 and 1850. Both were from the same small village of Berenbusch, in the principality of
+Schaumburg-Lippe, which was part of the larger Deutsches Bund (German Confederacy), which had
+38 member states in 1849 and 36 in 1850. It would not be until 1871 that the modern nation
+state of Germany would come into existence.
 
 ## Chain Migration
 
-The family of Johann
-Heinrich Krückeberg (1806-1879) was the first to arrive to arrive. Their shi from Bremen arrived in New York City on ???. However, Johann
-Heinrich's sister, Christine Luise Eleonore née Krückeberg Bleeke, was already living in Union
-township, Adams county. She had arrived with her husband Christian Friederich Bleeke and their
-seven children in 1844. 
+The family of Johann Heinrich Krückeberg (1806-1879) was the first to arrive to arrive. Their
+ship the Orion departed Spetember 13, 1849[^jhk-departure], from Bremen arrived in New York City on November 5, 1849[^jhk-arrival]. However, Johann Heinrich's sister, Christine
+Luise Eleonore née Krückeberg Bleeke, was already living in Union township, Adams county. She
+had arrived with her husband Christian Friederich Bleeke and their seven children in 1844. 
 
-As we will see, Johann Heinrich was prevented from arriving early because of financial
-debts that he had to pay off before he and his family were allowed to emigrate.
+As we will see, Johann Heinrich was prevented from arriving early because of financial debts
+he had to pay off before he was allowed to emigrate.
 
 The following year his second half cousin, Carl Friedrich Krückeberg, emigrated, and arrived
-with his family in New York City on November 19, 1850, whence they proceded to Indiana.
-Johann Heinrich's sister was alread living in Adams County...
+with his family in New York City on November 19, 1850, whence they proceded to Indiana.  Johann
+Heinrich's sister was already living in Adams County...
 
 **TODO:** Quote from "Peopling Indiana" about chain migration. And mention and create a graphic
 showing the chain of migration.
@@ -35,3 +36,8 @@ settled in Union township, Adams County, Indiana, in the years 1849 and 1850, re
 
 **TODO:** Complete this page.
 
+[^jhk-departure]: **TODO:** source of information is the JHK bio from Immanuel Lutheran 
+
+[^jhk-arrival]: "New York, Passenger Lists, 1820-1920", FamilySearch
+    (https://www.familysearch.org/ark:/61903/1:1:27PC-NX8 : Sun Jul 12 15:29:03 UTC 2026), Joh
+Krickeberg, 1850
