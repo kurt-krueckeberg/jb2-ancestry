@@ -27,6 +27,13 @@ emigrated in 1834, settling first the Cincinatti area, where he was joined by hi
 brother, Carl Friedrich Bleeke, in 1836. By December of 1840, the brothers had purchased land
 in Union township, Adams county.
 
+
+**TODO:** 
+
+- Clarify the marriages of Friderich Wilhelm Weiland.
+- Then mention/confirm that the wives of Johann Heinrich and Carl Friedrich were sisters.
+- Mention the Weilands on the timeline.
+
 <!-- Generate timeline showing chain migration -->
 
 ```{code-cell} python
