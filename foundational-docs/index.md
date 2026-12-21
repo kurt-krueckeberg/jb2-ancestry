@@ -21,10 +21,11 @@ husband Christian Friederich Bleeke and their seven children in 1844. Christian 
 Bleeke was from the village of Leteln, which was 3.1 miles from Berenbusch in a straight line
 and about four miles by road.
 
-Two older brothers of Christian Friedrich Bleeke had settled in union township, Adams County by
-1840???. His brother Johann Heinrich Philip Bleeke, who was born in 1797, had emigrated in
-1834, settling first the Cincinatti area, where he was joined by his older brother in 1836. By
-December of 1840, the brothers had purchased land in Union township, Adams county.
+A few years earler, the two older brothers of Christian Friedrich Bleeke had settled in union
+township, Adams County. His brother Johann Heinrich Philip Bleeke, who was born in 1797, had
+emigrated in 1834, settling first the Cincinatti area, where he was joined by his older
+brother, Carl Friedrich Bleeke, in 1836. By December of 1840, the brothers had purchased land
+in Union township, Adams county.
 
 <!-- Generate timeline showing chain migration -->
 
