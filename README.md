@@ -6,6 +6,20 @@ research into the Krückeberg ancestry.
 
 All configuration, including the table of contents and the PDF export, is in `myst.yml`.
 
+## Installation Steps
+
+- MyST, installed in a Python virtual environment:
+
+  ```bash
+  python3 -m venv .venv
+  source .venv/bin/activate
+  pip install --upgrade pip
+  pip install mystmd jupyter-server ipykernel matplotlib
+  ```
+
+- Node.js 18 or later: `sudo dnf install nodejs`
+- Typst, for the PDF: `sudo dnf install typst`
+
 ## Plugins
 
 `myst.yml` loads two plugins from the repository root. They are the same files
@@ -46,19 +60,6 @@ A link to a page is `xref:SITE/PAGE-URL`, with a slash, where PAGE-URL is the
 page's URL path on that site. A folder's `index.md` page has the folder name as
 its URL, so `2713/index.md` is `xref:nla/2713`. The form `xref:SITE#NAME` is for
 labels, such as `(my-label)=`, not for pages.
-
-## Requirements
-
-- MyST, installed in a Python virtual environment:
-
-  ```bash
-  python3 -m venv .venv
-  source .venv/bin/activate
-  pip install mystmd
-  ```
-
-- Node.js 18 or later: `sudo dnf install nodejs`
-- Typst, for the PDF: `sudo dnf install typst`
 
 ## Build
 

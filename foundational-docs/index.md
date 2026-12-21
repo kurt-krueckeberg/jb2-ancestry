@@ -1,3 +1,9 @@
+---
+kernelspec:
+  name: python3
+  display_name: Python 3
+---
+
 # Chain Migration
 
 Two related Krückeberg families settled in Union township, Adams County, Indiana, in 1849 and
@@ -19,6 +25,22 @@ Two older brothers of Christian Friedrich Bleeke had settled in union township, 
 1840???. His brother Johann Heinrich Philip Bleeke, who was born in 1797, had emigrated in
 1834, settling first the Cincinatti area, where he was joined by his older brother in 1836. By
 December of 1840, the brothers had purchased land in Union township, Adams county.
+
+<!-- Generate timeline showing chain migration -->
+
+```{code-cell} python
+:tags: [remove-input]
+%run ../code/timeline.py
+timeline([
+    (1826, "Christian Friedrich Bleeke marries Christine Luise Eleonore Krückeberg, the sister of Johann Heinrich Krückeberg"),
+    (1834, "Johann Heinrich Philip Bleeke emigrates from Leteln and settles in the Cincinatti area"),
+    (1836, "His older brother Carl Friedrich Bleeke emigrates and joins him"),
+    (1840, "Johann Heinrich Philip Bleeke and Carl Friedrich Bleeke purchase land in Union twp, Adams CO IN),
+    (1844, "The Christian Friedrich Bleeke family emigrates and settle and join his brothers), 
+    (1849, "The family of Johann Heinrich Krückeberg emigrate and join the Bleekes in Adams CO IN),
+    (1850, "The family of Carl Friedrich Krückeberg emigrate and join this group in Adams CO IN)
+])
+```
 
 Comment on this pattern of chain migration...
 
