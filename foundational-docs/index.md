@@ -13,18 +13,21 @@ Orion departed Spetember 13, 1849[^jhk-departure], from Bremen and arrived in Ne
 November 5, 1849[^jhk-arrival]. Johann Heinrich's sister, Christine Luise Eleonore née
 Krückeberg Bleeke, was already living in Union township, Adams county. She had arrived with her
 husband Christian Friederich Bleeke and their seven children in 1844. Christian Friedrich
-Bleeke in turn was preceded by his two older brothers who were among the first settlers
-of Adams County.
+Bleeke's two older brothers had preceded them. One had emigrated in 1836 (???), settling first
+in the Cincinatti area, where he was joined by his brother in (???), before they purchased
+land in 1838 (???) in Union township, Adams County, Indiana.
 
-As we will see, Johann Heinrich was prevented from arriving early because of financial debts
-he had to first pay off before he was allowed to emigrate.
-
-The following year his second half cousin, Carl Friedrich Krückeberg, emigrated, and arrived
-with his family in New York City on November 19, 1850, whence they proceded to Indiana. 
+This pattern of chain migration...
 
 **TODO:** Add alient quote(s)e from "Peopling Indiana" about chain migration or from the publication
 that I recently that concerned German Immigration Studies. And create a graphic
 showing the precise chain of migration: Bleeke -> to Krückeberg.
+
+As we will later see, Johann Heinrich was prevented from arriving early because of financial debts
+he had to first pay off before he was allowed to emigrate.
+
+The following year his second half cousin, Carl Friedrich Krückeberg, emigrated, and arrived
+with his family in New York City on November 19, 1850, whence they proceded to Indiana. 
 
 ## Key Documents
 
