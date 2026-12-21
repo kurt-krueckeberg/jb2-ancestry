@@ -43,7 +43,6 @@ timeline([
 ```
 
 ```{figure} chain-migration-timeline.svg
-:width: 100%
 
 Chain migration from Leteln and Berenbusch to Adams County, Indiana
 ```
