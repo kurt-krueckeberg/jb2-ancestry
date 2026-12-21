@@ -8,18 +8,19 @@ nation of Germany would come into existence in 1871.
 
 ## Chain Migration
 
-The family of Johann Heinrich Krückeberg (1806-1879) was the first to arrive to arrive. Their
-ship the Orion departed Spetember 13, 1849[^jhk-departure], from Bremen arrived in New York
-City on November 5, 1849[^jhk-arrival]. However, Johann Heinrich's sister, Christine Luise
-Eleonore née Krückeberg Bleeke, was already living in Union township, Adams county. She had
-arrived with her husband Christian Friederich Bleeke and their seven children in 1844. 
+The family of Johann Heinrich Krückeberg (1806-1879) was the first to arrive. Their ship the
+Orion departed Spetember 13, 1849[^jhk-departure], from Bremen and arrived in New York City on
+November 5, 1849[^jhk-arrival]. Johann Heinrich's sister, Christine Luise Eleonore née
+Krückeberg Bleeke, was already living in Union township, Adams county. She had arrived with her
+husband Christian Friederich Bleeke and their seven children in 1844. Christian Friedrich
+Bleeke in turn had been preceded by his two older brothers, who were among the first settlers
+of Adams County.
 
 As we will see, Johann Heinrich was prevented from arriving early because of financial debts
-he had to pay off before he was allowed to emigrate.
+he had to first pay off before he was allowed to emigrate.
 
 The following year his second half cousin, Carl Friedrich Krückeberg, emigrated, and arrived
-with his family in New York City on November 19, 1850, whence they proceded to Indiana.  Johann
-Heinrich's sister was already living in Adams County...
+with his family in New York City on November 19, 1850, whence they proceded to Indiana. 
 
 **TODO:** Add alient quote(s)e from "Peopling Indiana" about chain migration or from the publication
 that I recently that concerned German Immigration Studies. And create a graphic
@@ -28,15 +29,13 @@ showing the precise chain of migration: Bleeke -> to Krückeberg.
 ## Key Documents
 
 There are three crucial documents that tell us the place of origin of these two Krückeberg families who
-settled in Union township, Adams County, Indiana, in the years 1849 and 1850, respectively:
+settled in Union township, Adams County, Indiana, in the years 1849 and 1850.
 
 - "The family record of the emigrant Carl Friedrich Krückeberg of no. 18 Berenbusch" 
 - The founder's biography of Johann Heinrich Krückeberg from the church register of Immanuel
   Lutheran Church of Decatur, Indiana, for the years 1850-1905.
 - The founder's biography of Carl Heinrich Wilhelm Krückeberg also found in the church register
   of Immanuel Lutheran Church of Decatur, Indiana, for the years 1850-1905.
-
-**TODO:** Complete this page.
 
 [^jhk-departure]: **TODO:** source of information is the JHK bio from Immanuel Lutheran 
 
