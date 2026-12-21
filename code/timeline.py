@@ -9,11 +9,13 @@ matplotlib.rcParams["svg.hashsalt"] = "timeline"
 matplotlib.rcParams["font.family"] = "DejaVu Sans"
 
 
-def timeline(events, filename, width=45, fontsize=11):
+def timeline(events, filename, width=45, fontsize=10):
     """Draw a vertical timeline of (year, description) pairs.
 
     Saves it as an SVG file next to the Markdown page. Show it on the page with
-    a {figure} directive that names the same file.
+    a {figure} directive that names the same file, with no :width: option, so
+    it is shown at its natural size and the text stays near body-text size on
+    the website and in the PDF.
     """
     fig, ax = plt.subplots(figsize=(6, 0.9 * len(events)))
     ax.axvline(0, color="gray")

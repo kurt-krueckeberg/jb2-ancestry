@@ -159,9 +159,3 @@ table.flat-table :is(td, th) > :is(ul, ol):first-child { margin-top: 0; }
 /* flat-table cells: separate paragraphs within a cell (e.g. one Nachtrag per paragraph) */
 table.flat-table td > p + p { margin-top: 0.75em; }
 
-/* Timelines (code/timeline.py): the figure's :width: sizes them for the PDF;
-   on the website show the SVG at natural size so its text matches body text. */
-figure.timeline img,
-.timeline img {
-  width: auto !important;
-}
