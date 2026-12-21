@@ -27,8 +27,7 @@ emigrated in 1834, settling first the Cincinatti area, where he was joined by hi
 brother, Carl Friedrich Bleeke, in 1836. By December of 1840, the brothers had purchased land
 in Union township, Adams county.
 
-
-**TODO:** 
+**TODO-1:** 
 
 - Clarify the marriages of Friderich Wilhelm Weiland.
 - Then mention/confirm that the wives of Johann Heinrich and Carl Friedrich were sisters.
@@ -56,9 +55,10 @@ timeline([
 Chain migration from Leteln and Berenbusch to Adams County, Indiana
 ```
 
-Comment on this pattern of chain migration...
+**TODO-2:**  Add prospective genealogical chart showing these basic relationships.
 
-**TODO:** Add salient quote(s)e from "Peopling Indiana" about chain migration or from the publication
+
+**TODO-3:** Add salient quote(s)e from "Peopling Indiana" about chain migration or from the publication
 that I recently that concerned German Immigration Studies. And create a graphic
 showing the precise chain of migration: Bleeke -> to Krückeberg.
 

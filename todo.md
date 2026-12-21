@@ -2,8 +2,15 @@
 
 ## For the "Starting Point"...
 
-I think the best approach might be very long pagebecause this will match the book format that
-is the end goal.
+I think the best approach might be very long combined page for both cfk (born 1806) and is son
+chwk (born 1835) because this will match the book format that is the end goal. It will
+have images of both the bio of chwk and the family record of cfk.
+
+There will be another page (long of short) for jhk (born 1806).
+
+## Add Genelaogical Chart
+
+Provide a genealogicl graphix/chart that show the relationship described in index.md.
 
 ## Corrlated Related Nachträge 
 
