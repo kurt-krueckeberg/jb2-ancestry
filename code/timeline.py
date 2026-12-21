@@ -14,7 +14,7 @@ matplotlib.rcParams["font.family"] = "DejaVu Sans"
 # In the PDF, 100% width shrinks it to the text width, which brings the text
 # down to about the body-text size there too.
 COLUMN_WIDTH_IN = 562.5 / 72
-TEXT_COLOR = "#44403c"   # the website's body-text gray
+TEXT_COLOR = "black"
 
 
 def timeline(events, filename, width=70, fontsize=11.5):
