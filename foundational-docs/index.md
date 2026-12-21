@@ -32,13 +32,13 @@ December of 1840, the brothers had purchased land in Union township, Adams count
 :tags: [remove-cell]
 %run ../code/timeline.py
 timeline([
-    (1826, "Christian Friedrich Bleeke marries Christine Luise Eleonore Krückeberg, the sister of Johann Heinrich Krückeberg"),
-    (1834, "Johann Heinrich Philip Bleeke emigrates from Leteln and settles in the Cincinatti area"),
-    (1836, "His older brother Carl Friedrich Bleeke emigrates and joins him"),
-    (1840, "Johann Heinrich Philip Bleeke and Carl Friedrich Bleeke purchase land in Union twp, Adams CO IN, where they settle"),
-    (1844, "The Christian Friedrich Bleeke family emigrates and join the two brothers in Union twp, Adams CO IN"), 
-    (1849, "The family of Johann Heinrich Krückeberg emigrate and join the Bleekes"),
-    (1850, "The family of Carl Friedrich Krückeberg emigrate and also join this group")
+    (1826, "Christian Friedrich Bleeke marries Christine Luise Eleonore Krückeberg, the sister of Johann Heinrich Krückeberg", "Bleeke"),
+    (1834, "Johann Heinrich Philip Bleeke emigrates from Leteln and settles in the Cincinatti area", "Bleeke"),
+    (1836, "His older brother Carl Friedrich Bleeke emigrates and joins him", "Bleeke"),
+    (1840, "Johann Heinrich Philip Bleeke and Carl Friedrich Bleeke purchase land in Union twp, Adams CO IN, where they settle", "Bleeke"),
+    (1844, "The Christian Friedrich Bleeke family emigrates and join the two brothers in Union twp, Adams CO IN", "Bleeke"), 
+    (1849, "The family of Johann Heinrich Krückeberg emigrate and join the Bleekes", "Krückeberg"),
+    (1850, "The family of Carl Friedrich Krückeberg emigrate and also join this group", "Krückeberg")
 ], "chain-migration-timeline.svg")
 ```
 
