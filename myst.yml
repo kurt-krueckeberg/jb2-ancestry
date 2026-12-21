@@ -20,8 +20,8 @@ project:
       id: book-pdf
   toc:
     - file: index.md
-      title: The Starting Point
     - file: foundational-docs/index.md
+      title: The Starting Point
       children:
         - file: foundational-docs/FS-CFK.md
     - file: ancestry/index.md
