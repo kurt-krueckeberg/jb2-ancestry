@@ -13,7 +13,7 @@ Orion departed Spetember 13, 1849[^jhk-departure], from Bremen and arrived in Ne
 November 5, 1849[^jhk-arrival]. Johann Heinrich's sister, Christine Luise Eleonore née
 Krückeberg Bleeke, was already living in Union township, Adams county. She had arrived with her
 husband Christian Friederich Bleeke and their seven children in 1844. Christian Friedrich
-Bleeke in turn had been preceded by his two older brothers, who were among the first settlers
+Bleeke in turn was preceded by his two older brothers who were among the first settlers
 of Adams County.
 
 As we will see, Johann Heinrich was prevented from arriving early because of financial debts
