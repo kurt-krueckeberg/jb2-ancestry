@@ -37,8 +37,9 @@ six children and three sons.
 
 ## Crucial Key Documents
 
-There are three crucial documents that tell us the place of origin of these two Krückeberg families who
-settled in Union township, Adams County, Indiana, in the years 1849 and 1850:
+There are two sets of crucial documents that tell us the place of origin of these two
+Krückeberg families who settled in Union township, Adams County, Indiana, in the years 1849 and
+1850:
 
 - A German document: The family record of the emigrant Carl Friedrich Krückeberg of no. 18 Berenbusch. 
 - The founder's biography of Johann Heinrich Krückeberg from the church register of Immanuel

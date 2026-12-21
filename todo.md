@@ -1,9 +1,9 @@
 # Plan
 
-## Finish Nachtraege Examples
+## For the "Starting Point"...
 
-Add text to go with wnd and third example in ancestry/nachtraege-explained.md
-
+I think the best approach might be very long pagebecause this will match the book format that
+is the end goal.
 
 ## Corrlated Related Nachträge 
 
