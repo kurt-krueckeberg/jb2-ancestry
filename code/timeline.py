@@ -1,15 +1,29 @@
+import textwrap
+import matplotlib
+matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
+# Same input -> byte-identical SVG, so rebuilding does not show up as a git change.
+matplotlib.rcParams["svg.hashsalt"] = "timeline"
 
-def timeline(events):
-    """Draw a vertical timeline from a list of (year, description) pairs."""
-    fig, ax = plt.subplots(figsize=(4, 0.6 * len(events) + 1))
+
+def timeline(events, filename, width=45, fontsize=12):
+    """Draw a vertical timeline of (year, description) pairs.
+
+    Saves it as an SVG file next to the Markdown page. Show it on the page with
+    a {figure} directive that names the same file.
+    """
+    fig, ax = plt.subplots(figsize=(6, 0.9 * len(events)))
     ax.axvline(0, color="gray")
-    for year, text in events:
-        ax.plot(0, year, "o", color="navy")
-        ax.text(-0.1, year, str(year), ha="right", va="center", fontweight="bold")
-        ax.text(0.1, year, text, ha="left", va="center")
-    ax.set_xlim(-1, 2)
-    ax.invert_yaxis()
+    for row, (year, text) in enumerate(events):
+        ax.plot(0, row, "o", color="navy")
+        ax.text(-0.1, row, str(year), ha="right", va="center",
+                fontweight="bold", fontsize=fontsize)
+        ax.text(0.1, row, textwrap.fill(text, width), ha="left", va="center",
+                fontsize=fontsize)
+    ax.set_xlim(-1, 4)
+    ax.set_ylim(len(events) - 0.5, -0.5)
     ax.axis("off")
-    plt.show()
+    fig.savefig(filename, format="svg", bbox_inches="tight",
+                metadata={"Date": None})
+    plt.close(fig)

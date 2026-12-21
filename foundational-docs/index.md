@@ -29,7 +29,7 @@ December of 1840, the brothers had purchased land in Union township, Adams count
 <!-- Generate timeline showing chain migration -->
 
 ```{code-cell} python
-:tags: [remove-input]
+:tags: [remove-cell]
 %run ../code/timeline.py
 timeline([
     (1826, "Christian Friedrich Bleeke marries Christine Luise Eleonore Krückeberg, the sister of Johann Heinrich Krückeberg"),
@@ -39,7 +39,13 @@ timeline([
     (1844, "The Christian Friedrich Bleeke family emigrates and settle and join his brothers"), 
     (1849, "The family of Johann Heinrich Krückeberg emigrate and join the Bleekes in Adams CO IN"),
     (1850, "The family of Carl Friedrich Krückeberg emigrate and join this group in Adams CO IN")
-])
+], "chain-migration-timeline.svg")
+```
+
+```{figure} chain-migration-timeline.svg
+:width: 100%
+
+Chain migration from Leteln and Berenbusch to Adams County, Indiana
 ```
 
 Comment on this pattern of chain migration...
