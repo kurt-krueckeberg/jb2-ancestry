@@ -23,6 +23,7 @@ project:
     - file: foundational-docs/index.md
       title: The Starting Point
       children:
+        - file: foundational-docs/jhk-bio.md
         - file: foundational-docs/FS-CFK.md
     - file: ancestry/index.md
       title: 'Krückeberg Ancestry (Work in Progress)'
