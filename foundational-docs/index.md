@@ -31,13 +31,13 @@ showing the precise chain of migration: Bleeke -> to Krückeberg.
 There are three crucial documents that tell us the place of origin of these two Krückeberg families who
 settled in Union township, Adams County, Indiana, in the years 1849 and 1850.
 
-- "The family record of the emigrant Carl Friedrich Krückeberg of no. 18 Berenbusch" 
+- A German document: The family record of the emigrant Carl Friedrich Krückeberg of no. 18 Berenbusch. 
 - The founder's biography of Johann Heinrich Krückeberg from the church register of Immanuel
   Lutheran Church of Decatur, Indiana, for the years 1850-1905.
 - The founder's biography of Carl Heinrich Wilhelm Krückeberg also found in the church register
   of Immanuel Lutheran Church of Decatur, Indiana, for the years 1850-1905.
 
-[^jhk-departure]: **TODO:** source of information is the JHK bio from Immanuel Lutheran 
+[^jhk-departure]: **TODO:** add that the source of information is the JHK bio from Immanuel Lutheran 
 
 [^jhk-arrival]: "New York, Passenger Lists, 1820-1920", FamilySearch
     (https://www.familysearch.org/ark:/61903/1:1:27PC-NX8 : Sun Jul 12 15:29:03 UTC 2026), Joh
