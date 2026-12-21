@@ -1,9 +1,5 @@
 # Krückeberg Ancestry Research (Jupyter Book 2)
 
-Jupyter Book 2 (MyST) version of the
-[sphinx-ancestry](https://github.com/kurt-krueckeberg/sphinx-ancestry) Jupyter Book 1 project:
-research into the Krückeberg ancestry.
-
 All configuration, including the table of contents and the PDF export, is in `myst.yml`.
 
 ## Installation Steps
