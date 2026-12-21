@@ -36,9 +36,9 @@ timeline([
     (1834, "Johann Heinrich Philip Bleeke emigrates from Leteln and settles in the Cincinatti area"),
     (1836, "His older brother Carl Friedrich Bleeke emigrates and joins him"),
     (1840, "Johann Heinrich Philip Bleeke and Carl Friedrich Bleeke purchase land in Union twp, Adams CO IN, where they settle"),
-    (1844, "The Christian Friedrich Bleeke family emigrates and settle and join his brothers"), 
-    (1849, "The family of Johann Heinrich Krückeberg emigrate and join the Bleekes in Adams CO IN"),
-    (1850, "The family of Carl Friedrich Krückeberg emigrate and join this group in Adams CO IN")
+    (1844, "The Christian Friedrich Bleeke family emigrates and join the two brothers in Union twp, Adams CO IN"), 
+    (1849, "The family of Johann Heinrich Krückeberg emigrate and join the Bleekes"),
+    (1850, "The family of Carl Friedrich Krückeberg emigrate and also join this group")
 ], "chain-migration-timeline.svg")
 ```
 
