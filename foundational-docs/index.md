@@ -1,4 +1,4 @@
-# Crucial Key Documents
+# Chain Migration
 
 Two related Krückeberg families settled in Union township, Adams County, Indiana, in 1849 and
 1850\, respectively. Both were from the same small village of Berenbusch located in the
@@ -7,30 +7,35 @@ Confederacy) composed of 38 member states in 1849, but only 36 in 1850 (when two
 became part of Prussia). It would be another 20 years before the modern nation of Germany would come
 into existence in 1871.
 
-## Chain Migration
-
 The family of Johann Heinrich Krückeberg (1806-1879) was the first to arrive. Their ship the
-Orion departed Spetember 13, 1849[^jhk-departure], from Bremen and arrived in New York City on
+Orion departed September 13, 1849[^jhk-departure], from Bremen and arrived in New York City on
 November 5, 1849[^jhk-arrival]. Johann Heinrich's sister, Christine Luise Eleonore née
 Krückeberg Bleeke, was already living in Union township, Adams county. She had arrived with her
 husband Christian Friederich Bleeke and their seven children in 1844. Christian Friedrich
-Bleeke's two older brothers had preceded them. One had emigrated in 1836 (???), settling first
-in the Cincinatti area, where he was joined by his brother in (???), before they purchased
-land in 1838 (???) in Union township, Adams County, Indiana.
+Bleeke was from the village of Leteln, which was 3.1 miles from Berenbusch in a straight line
+and about four miles by road.
 
-This pattern of chain migration...
+Two older brothers of Christian Friedrich Bleeke had settled in union township, Adams County by
+1840???. His brother Johann Heinrich Philip Bleeke, who was born in 1797, had emigrated in
+1834, settling first the Cincinatti area, where he was joined by his older brother in 1836. By
+December of 1840, the brothers had purchased land in Union township, Adams county.
+
+Comment on this pattern of chain migration...
 
 **TODO:** Add alient quote(s)e from "Peopling Indiana" about chain migration or from the publication
 that I recently that concerned German Immigration Studies. And create a graphic
 showing the precise chain of migration: Bleeke -> to Krückeberg.
 
-As we will later see, Johann Heinrich was prevented from arriving early because of financial debts
-he had to first pay off before he was allowed to emigrate.
+As we will later see, Johann Heinrich Krückeberg was prevented from arriving early because of
+financial debts he had to first pay off before he was allowed to emigrate.
 
 The following year his second half cousin, Carl Friedrich Krückeberg, emigrated, and arrived
 with his family in New York City on November 19, 1850, whence they proceded to Indiana. 
 
-## Key Documents
+Johann Heinrich Krückeberg had three children, all daughters. Carl Friedrich Krückeberg had
+six children and three sons.
+
+## Crucial Key Documents
 
 There are three crucial documents that tell us the place of origin of these two Krückeberg families who
 settled in Union township, Adams County, Indiana, in the years 1849 and 1850:
