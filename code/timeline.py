@@ -5,9 +5,11 @@ import matplotlib.pyplot as plt
 
 # Same input -> byte-identical SVG, so rebuilding does not show up as a git change.
 matplotlib.rcParams["svg.hashsalt"] = "timeline"
+# DejaVu Sans ships with matplotlib, so every machine draws the same timeline.
+matplotlib.rcParams["font.family"] = "DejaVu Sans"
 
 
-def timeline(events, filename, width=45, fontsize=12):
+def timeline(events, filename, width=45, fontsize=11):
     """Draw a vertical timeline of (year, description) pairs.
 
     Saves it as an SVG file next to the Markdown page. Show it on the page with
