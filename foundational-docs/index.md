@@ -9,7 +9,7 @@ kernelspec:
 Two related Krückeberg families settled in Union township, Adams County, Indiana, in 1849 and
 1850\, respectively. Both were from the same small village of Berenbusch located in the
 principality of Schaumburg-Lippe, then part of the larger Deutsches Bund (German Confederacy),
-which was composed of 38 member states in 1849 (but only 36 in 1850, whenn two member states
+which was composed of 38 member states in 1849 (but only 36 in 1850, when two member states
 became part of Prussia). It would be another 20 years before the modern nation of Germany would
 come into existence in 1871.
 
