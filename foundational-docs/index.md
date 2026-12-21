@@ -22,7 +22,7 @@ December of 1840, the brothers had purchased land in Union township, Adams count
 
 Comment on this pattern of chain migration...
 
-**TODO:** Add alient quote(s)e from "Peopling Indiana" about chain migration or from the publication
+**TODO:** Add salient quote(s)e from "Peopling Indiana" about chain migration or from the publication
 that I recently that concerned German Immigration Studies. And create a graphic
 showing the precise chain of migration: Bleeke -> to Krückeberg.
 
