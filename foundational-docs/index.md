@@ -4,7 +4,7 @@ kernelspec:
   display_name: Python 3
 ---
 
-# Bleeke, Weiland and Krückeberg Chain of Migration
+# The Bleeke, Weiland and Krückeberg Chain of Migration
 
 Two related Krückeberg families settled in Union township, Adams County, Indiana, in 1849 and
 1850\, respectively. Both were from the same small village of Berenbusch located in the
