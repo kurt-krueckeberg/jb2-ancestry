@@ -4,7 +4,7 @@ kernelspec:
   display_name: Python 3
 ---
 
-# Chain Migration
+# Bleeke, Weiland and Krückeberg Chain of Migration
 
 Two related Krückeberg families settled in Union township, Adams County, Indiana, in 1849 and
 1850\, respectively. Both were from the same small village of Berenbusch located in the
@@ -21,15 +21,15 @@ husband Christian Friederich Bleeke and their seven children in 1844. Christian 
 Bleeke was from the village of Leteln, which was 3.1 miles from Berenbusch in a straight line
 and about four miles by road.
 
-A few years earler, the two older brothers of Christian Friedrich Bleeke had settled in union
+A few years earler, his two older brothers of Christian Friedrich Bleeke had settled in Union
 township, Adams County. His brother Johann Heinrich Philip Bleeke, who was born in 1797, had
 emigrated in 1834, settling first the Cincinatti area, where he was joined by his older
 brother, Carl Friedrich Bleeke, in 1836. By December of 1840, the brothers had purchased land
-in Union township, Adams county.
+in Union township, Adams county, and moved there from Cincinnatti.
 
 **TODO-1:** 
 
-- Clarify the marriages of Friderich Wilhelm Weiland.
+- Clarify the sole marriage of Friderich Wilhelm Weiland.
 - Then mention/confirm that the wives of Johann Heinrich and Carl Friedrich were sisters.
 - Mention the Weilands on the timeline.
 
@@ -61,6 +61,8 @@ Chain migration from Leteln and Berenbusch to Adams County, Indiana
 **TODO-3:** Add salient quote(s)e from "Peopling Indiana" about chain migration or from the publication
 that I recently that concerned German Immigration Studies. And create a graphic
 showing the precise chain of migration: Bleeke -> to Krückeberg.
+
+**TODO-4:** Add map of Leteln and Berenbusch
 
 As we will later see, Johann Heinrich Krückeberg was prevented from arriving early because of
 financial debts he had to first pay off before he was allowed to emigrate.
