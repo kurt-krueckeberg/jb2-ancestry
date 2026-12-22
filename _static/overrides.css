@@ -274,6 +274,20 @@ article.article-grid { --body-width: calc(60ch + 2rem + 7 * 0.75rem); }
   body:has(.myst-navbar-end .nav-toggle[open]) article :is(figure.fig-figure, img) { max-width: var(--body-width); }
 }
 
+/* Safari only: when it always shows scroll bars, it can leave a table one scroll bar
+   too tall after the navigation comes back. Switching the table's scrolling off for an
+   instant makes Safari measure it again. */
+@supports (font: -apple-system-body) {
+  @media screen and (min-width: 1280px) {
+    body:not(:has(.myst-navbar-end .nav-toggle[open])) article [aria-label="table content"] {
+      animation: nav-toggle-remeasure 0.1s;
+    }
+  }
+}
+@keyframes nav-toggle-remeasure {
+  from, to { overflow: hidden; }
+}
+
 /* line up with the content on large screens, where the theme's margins are wider */
 @media screen and (min-width: 1536px) {
   .myst-navbar-end .nav-toggle { left: 19rem; }
