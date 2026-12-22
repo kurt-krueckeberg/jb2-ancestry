@@ -2,7 +2,7 @@ import textwrap
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from matplotlib.patches import FancyBboxPatch
+from matplotlib.patches import FancyBboxPatch, Wedge
 
 # Same input -> byte-identical SVG, so rebuilding does not show up as a git change.
 matplotlib.rcParams["svg.hashsalt"] = "timeline"
@@ -20,22 +20,32 @@ TEXT_COLOR = "black"
 FAMILY_COLORS = ["#1f77b4", "#d62728", "#2ca02c", "#9467bd", "#ff7f0e", "#8c564b"]
 
 
+def _as_list(family):
+    """Return an event's family, list of families, or None as a list."""
+    if family is None:
+        return []
+    return [family] if isinstance(family, str) else list(family)
+
+
 def timeline(events, filename, width=72, fontsize=11.5, colors=None):
     """Draw a vertical timeline and save it as an SVG.
 
     `events` is a list of (year, description, family) tuples. Each family gets
     its own color for its dots and card edges, with a key at the top. The
     family can be left out, as (year, description), for a single-color timeline.
+    An event shared by several families takes a list, e.g. ["Bleeke", "Weiland"],
+    and its dot and card edge are split between their colors.
     `colors` can map a family name to a color, e.g. {"Bleeke": "blue"}.
 
     Show the SVG with a {figure} directive that names the same file and has
     `:width: 100%`.
     """
-    events = [tuple(e) + (None,) * (3 - len(e)) for e in events]
+    events = [(e[0], e[1], _as_list(e[2] if len(e) > 2 else None)) for e in events]
     families = []
-    for _, _, fam in events:
-        if fam is not None and fam not in families:
-            families.append(fam)
+    for _, _, fams in events:
+        for fam in fams:
+            if fam not in families:
+                families.append(fam)
     palette = dict(zip(families, FAMILY_COLORS))
     palette.update(colors or {})
 
@@ -67,17 +77,25 @@ def timeline(events, filename, width=72, fontsize=11.5, colors=None):
     card_w = COLUMN_WIDTH_IN - card_x - 0.05
     ax.plot([x_line, x_line], [key_h, total], color="#cbd5e1", lw=2)
     y = key_h + gap
-    for (year, _, fam), text, h in zip(events, wrapped, card_h):
-        color = palette.get(fam, "navy")
+    for (year, _, fams), text, h in zip(events, wrapped, card_h):
+        event_colors = [palette[fam] for fam in fams] or ["navy"]
+        n = len(event_colors)
         mid = y + h / 2
         ax.add_patch(FancyBboxPatch((card_x, y), card_w, h,
                      boxstyle="round,pad=0,rounding_size=0.07",
                      fc="#f3f4f6", ec="#d1d5db", lw=0.8))
-        ax.add_patch(FancyBboxPatch((card_x, y), 0.05, h,
-                     boxstyle="round,pad=0,rounding_size=0.025",
-                     fc=color, ec="none"))
+        for i, color in enumerate(event_colors):
+            ax.add_patch(FancyBboxPatch((card_x, y + h * i / n), 0.05, h * (n - i) / n,
+                         boxstyle="round,pad=0,rounding_size=0.025",
+                         fc=color, ec="none"))
         ax.plot([x_line, card_x], [mid, mid], color="#cbd5e1", lw=1)
-        ax.plot(x_line, mid, "o", color=color, ms=8)
+        if n == 1:
+            ax.plot(x_line, mid, "o", color=event_colors[0], ms=8)
+        else:
+            # The y axis points down, so 180 to 360 degrees is the top half.
+            for i, color in enumerate(event_colors):
+                ax.add_patch(Wedge((x_line, mid), 4.5 / 72, 180 + 360 * i / n,
+                             180 + 360 * (i + 1) / n, fc=color, ec="none", zorder=3))
         ax.text(x_line - 0.14, mid, str(year), ha="right", va="center",
                 fontweight="bold", fontsize=fontsize, color=TEXT_COLOR)
         ax.text(card_x + 0.15, mid, text, ha="left", va="center",
