@@ -26,14 +26,15 @@ def timeline(events, filename, width=72, fontsize=11.5, colors=None):
     `events` is a list of (year, description, family) tuples. Each family gets
     its own color for its dots and card edges, with a key at the top. The
     family can be left out, as (year, description), for a single-color timeline.
-    `colors` can map a family name to a color, e.g. {"Bleeke": "blue"}.
+    `colors` can map a family name to a color, e.g. {"Bleeke": "blue"}. A
+    family named there is in the key even if no event belongs to it.
 
     Show the SVG with a {figure} directive that names the same file and has
     `:width: 100%`.
     """
     events = [tuple(e) + (None,) * (3 - len(e)) for e in events]
     families = []
-    for _, _, fam in events:
+    for fam in [e[2] for e in events] + list(colors or {}):
         if fam is not None and fam not in families:
             families.append(fam)
     palette = dict(zip(families, FAMILY_COLORS))
