@@ -10,10 +10,10 @@ represent proven conclusions.
 This section analyzes the family relationships of two Krückeberg immigrants to Union
 Township, Adams County, Indiana:
 
-| | Subject | Born | Emigrated |
-|---|---|---|---|
-| [Analysis I](cfk-branch.md) | Carl Friedrich Krückeberg | 21 May 1807, Berenbusch | 1850 |
-| [Analysis II](jhk-branch.md) | Johann Heinrich Krückeberg | 12 Aug 1806, No. 10 Berenbusch | 1849 |
+| Subject | Born | Emigrated |
+|---|---|---|
+| Carl Friedrich Krückeberg | 21 May 1807, Berenbusch | 1850 |
+| Johann Heinrich Krückeberg | 12 Aug 1806, No. 10 Berenbusch | 1849 |
 
 The method is to build two kinds of tables from the Petzen parish registers
 ([explained here](event-tables.md)):
