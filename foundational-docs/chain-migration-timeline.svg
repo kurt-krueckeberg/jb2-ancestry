@@ -185,6 +185,19 @@ z
 " clip-path="url(#pc311a3fa70)" style="fill: #d62728"/>
    </g>
    <g id="patch_14">
+    <path d="M 73.8 297.275 
+L 73.8 297.275 
+Q 75.6 297.275 75.6 299.075 
+L 75.6 316.175 
+Q 75.6 317.975 73.8 317.975 
+L 73.8 317.975 
+Q 72 317.975 72 316.175 
+L 72 299.075 
+Q 72 297.275 73.8 297.275 
+z
+" clip-path="url(#pc311a3fa70)" style="fill: #2ca02c"/>
+   </g>
+   <g id="patch_15">
     <path d="M 77.04 326.6 
 L 553.86 326.6 
 Q 558.9 326.6 558.9 331.64 
@@ -197,7 +210,7 @@ Q 72 326.6 77.04 326.6
 z
 " clip-path="url(#pc311a3fa70)" style="fill: #f3f4f6; stroke: #d1d5db; stroke-width: 0.8; stroke-linejoin: miter"/>
    </g>
-   <g id="patch_15">
+   <g id="patch_16">
     <path d="M 73.8 326.6 
 L 73.8 326.6 
 Q 75.6 326.6 75.6 328.4 
@@ -325,16 +338,11 @@ L 72 297.275
 " clip-path="url(#pc311a3fa70)" style="fill: none; stroke: #cbd5e1; stroke-linecap: square"/>
    </g>
    <g id="line2d_16">
-    <g clip-path="url(#pc311a3fa70)">
-     <use xlink:href="#m6af591afd4" x="54" y="297.275" style="fill: #d62728; stroke: #d62728"/>
-    </g>
-   </g>
-   <g id="line2d_17">
     <path d="M 54 347.3 
 L 72 347.3 
 " clip-path="url(#pc311a3fa70)" style="fill: none; stroke: #cbd5e1; stroke-linecap: square"/>
    </g>
-   <g id="line2d_18">
+   <g id="line2d_17">
     <g clip-path="url(#pc311a3fa70)">
      <use xlink:href="#m6af591afd4" x="54" y="347.3" style="fill: #d62728; stroke: #d62728"/>
     </g>
@@ -1926,6 +1934,26 @@ z
      <use xlink:href="#DejaVuSans-2c" transform="translate(1697.359375 0)"/>
      <use xlink:href="#DejaVuSans-31" transform="translate(1726.859375 0)"/>
     </g>
+   </g>
+   <g id="patch_17">
+    <path d="M 49.5 297.275 
+C 49.5 296.081984 49.974429 294.93661 50.818019 294.093019 
+C 51.66161 293.249429 52.806984 292.775 54 292.775 
+C 55.193016 292.775 56.33839 293.249429 57.181981 294.093019 
+C 58.025571 294.93661 58.5 296.081984 58.5 297.275 
+L 54 297.275 
+z
+" clip-path="url(#pc311a3fa70)" style="fill: #d62728"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 58.5 297.275 
+C 58.5 298.468016 58.025571 299.61339 57.181981 300.456981 
+C 56.33839 301.300571 55.193016 301.775 54 301.775 
+C 52.806984 301.775 51.66161 301.300571 50.818019 300.456981 
+C 49.974429 299.61339 49.5 298.468016 49.5 297.275 
+L 54 297.275 
+z
+" clip-path="url(#pc311a3fa70)" style="fill: #2ca02c"/>
    </g>
    <g id="text_14">
     <!-- 1849 -->
