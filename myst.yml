@@ -169,3 +169,11 @@ site:
     logo_dark: _static/dark-krueckeberg-ancestry.svg
     logo_alt: Krückeberg Ancestry
   template: book-theme
+  # The button that hides or shows the left navigation, as in Jupyter Book 1.
+  # _static/overrides.css (section "Navigation toggle") makes it work.
+  parts:
+    footer: |
+      :::{dropdown} Hide or show navigation
+      :class: nav-toggle
+      Navigation hidden
+      :::
