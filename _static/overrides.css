@@ -258,12 +258,20 @@ table.flat-table td > p + p { margin-top: 0.75em; }
 
 /* Text and tables take the extra room, but pictures keep the size they have with the
    navigation showing: the theme would otherwise stretch them, blurring scans and
-   enlarging the lettering of the timelines. (The body is 45.1rem wide, then 46.85rem.) */
-@media screen and (min-width: 1280px) {
-  body:has(.myst-navbar-end .nav-toggle[open]) article :is(figure.fig-figure, img) { max-width: 45.1rem; }
+   enlarging the lettering of the timelines. --body-width is the body's normal width,
+   its columns plus the gaps between them. It is declared as a length so that ch is
+   measured in the article's font, as the columns are, and not in the picture's. */
+@property --body-width {
+  syntax: "<length>";
+  inherits: true;
+  initial-value: 722px;
 }
+article.article-grid { --body-width: calc(60ch + 2rem + 7 * 0.75rem); }
 @media screen and (min-width: 1536px) {
-  body:has(.myst-navbar-end .nav-toggle[open]) article :is(figure.fig-figure, img) { max-width: 46.85rem; }
+  article.article-grid { --body-width: calc(60ch + 2rem + 7 * 1rem); }
+}
+@media screen and (min-width: 1280px) {
+  body:has(.myst-navbar-end .nav-toggle[open]) article :is(figure.fig-figure, img) { max-width: var(--body-width); }
 }
 
 /* line up with the content on large screens, where the theme's margins are wider */
