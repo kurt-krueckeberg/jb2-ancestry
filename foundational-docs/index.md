@@ -55,14 +55,13 @@ timeline([
 Chain migration from Leteln and Berenbusch to Adams County, Indiana
 ```
 
-**TODO-2:**  Add prospective genealogical chart showing these basic relationships.
+**TODO-1:** Add map of Leteln and Berenbusch, perhaps after the 2nd paragraph.
 
+**TODO-2:**  Add prospective genealogical chart showing these basic relationships.
 
 **TODO-3:** Add salient quote(s)e from "Peopling Indiana" about chain migration or from the publication
 that I recently that concerned German Immigration Studies. And create a graphic
 showing the precise chain of migration: Bleeke -> to Krückeberg.
-
-**TODO-4:** Add map of Leteln and Berenbusch
 
 As we will later see, Johann Heinrich Krückeberg was prevented from arriving early because of
 financial debts he had to first pay off before he was allowed to emigrate.
@@ -73,7 +72,7 @@ with his family in New York City on November 19, 1850, whence they proceded to I
 Johann Heinrich Krückeberg had three children, all daughters. Carl Friedrich Krückeberg had
 six children and three sons.
 
-## Crucial Key Documents
+## Crucial Key Documents 
 
 There are two sets of crucial documents that tell us the place of origin of these two
 Krückeberg families who settled in Union township, Adams County, Indiana, in the years 1849 and
