@@ -172,7 +172,7 @@ site:
   # The button that hides or shows the left navigation, as in Jupyter Book 1.
   # _static/overrides.css (section "Navigation toggle") makes it work.
   parts:
-    navbar_end: |
+    footer: |
       :::{dropdown} Hide or show navigation
       :class: nav-toggle
       Navigation hidden
