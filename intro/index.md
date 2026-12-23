@@ -30,11 +30,11 @@ Rumsey Map Collection](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~
 Village outlines added.
 ``` 
 
-A few years earler, his two older brothers of Christian Friedrich Bleeke had settled in Union
-township, Adams County. His brother Johann Heinrich Philip Bleeke, who was born in 1797, had
-emigrated in 1834, settling first the Cincinatti area, where he was joined by his older
-brother, Carl Friedrich Bleeke, in 1836. By December of 1840, the brothers had purchased land
-in Union township, Adams county, and moved there from Cincinnatti.
+A few years earler, the families of the two older brothers of Christian Friedrich Bleeke had
+already settled in Union township, Adams County. His brother Johann Heinrich Philip Bleeke, who
+was born in 1797, had emigrated in 1834, settling first the Cincinatti area, where he was
+joined by his older brother, Carl Friedrich Bleeke, in 1836. By December of 1840, the brothers
+had purchased land in Union township, Adams county, and moved there from Cincinnatti.
 
 <!-- Generate timeline showing chain migration -->
 
