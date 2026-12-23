@@ -20,7 +20,7 @@ project:
       id: book-pdf
   toc:
     - file: index.md
-    - file: foundational-docs/index.md
+    - file: intro/index.md
       title: The Starting Point
       children:
         - file: foundational-docs/jhk-biography.md

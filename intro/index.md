@@ -21,6 +21,15 @@ husband Christian Friederich Bleeke and their seven children in 1844. Christian 
 Bleeke was from the village of Leteln, which was 3.1 miles from Berenbusch in a straight line
 and about four miles by road.
 
+```{figure} images/leteln-berenbusch-marked.jpg
+:class: image-override:
+
+Excerpt from Sheet 87, "Minden", of Reymann's *Special-Karte* of Germany, about 1:200,000.
+Engraved 1821–25; this printing about 1847–1855, estimated from the railways shown. [David
+Rumsey Map Collection](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~333650~90101776).
+Village outlines added.
+``` 
+
 A few years earler, his two older brothers of Christian Friedrich Bleeke had settled in Union
 township, Adams County. His brother Johann Heinrich Philip Bleeke, who was born in 1797, had
 emigrated in 1834, settling first the Cincinatti area, where he was joined by his older
