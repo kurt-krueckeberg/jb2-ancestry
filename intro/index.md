@@ -42,7 +42,7 @@ had purchased land in Union township, Adams county, and moved there from Cincinn
 :tags: [remove-cell]
 %run ../code/timeline.py
 timeline([
-    (1826, "Christian Friedrich Bleeke marries Christine Luise Eleonore Krückeberg, the sister of Johann Heinrich Krückeberg", "Bleeke"),
+    (1826, "Christian Friedrich Bleeke of Leteln marries Christine Luise Eleonore Krückeberg of Berenbusch, the sister of Johann Heinrich Krückeberg", "Bleeke"),
     (1834, "Johann Heinrich Philip Bleeke emigrates from Leteln and settles in the Cincinatti area", "Bleeke"),
     (1836, "His older brother Carl Friedrich Bleeke emigrates and joins him", "Bleeke"),
     (1840, "Johann Heinrich Philip Bleeke and Carl Friedrich Bleeke purchase land in Union twp, Adams CO IN, where they settle", "Bleeke"),
