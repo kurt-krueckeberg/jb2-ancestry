@@ -5,7 +5,7 @@
 Finish the intro/familes-chart.yml and have claude generation a genealogial chart/graphic
 showing the relationships between the families. See: this [Clude thread](https://claude.ai/code/project/chan_016rNjyCbv6YrUSq9EwriLW5).
 
-## For the "Foundationalk Documents..."
+## For the "Foundational Documents..."
 
 I think the best approach might be very long combined page for both cfk (born 1806) and is son
 chwk (born 1835) because this will match the book format that is the end goal. It will
