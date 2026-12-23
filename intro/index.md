@@ -63,7 +63,7 @@ showing the precise chain of migration: Bleeke -> to Krückeberg.
 
 ## The Family Relationships
 
-**TODO**: Mention thw relatships and introducce the Weilands.
+**TODO**: Mention the relatships and introducce the Weilands.
 
 As we will later see, Johann Heinrich Krückeberg was prevented from arriving early because of
 financial debts he had to first pay off before he was allowed to emigrate.
