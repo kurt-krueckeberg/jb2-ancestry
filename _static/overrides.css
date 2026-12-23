@@ -41,6 +41,18 @@ img.image-override,
   }
 }
 
+/* thin border with a shadow, for maps */
+.map-image img {
+  border: 1px solid #999;
+  border-radius: 2px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+}
+
+/* the same in dark mode */
+.dark .map-image img {
+  border-color: #666;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.7);
+}
 /* style literal text with an attractive border */
 .highlight-text.notranslate {
   box-shadow: 0 0 4px rgba(0, 0, 0, 0.15);

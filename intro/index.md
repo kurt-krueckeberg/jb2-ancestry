@@ -22,7 +22,7 @@ Bleeke was from the village of Leteln, which was 3.1 miles from Berenbusch in a 
 and about four miles by road.
 
 ```{figure} images/leteln-berenbusch-marked.jpg
-:class: image-override
+:class: map-image 
 
 Excerpt from Sheet 87, "Minden", of Reymann's *Special-Karte* of Germany, about 1:200,000.
 Engraved 1821–25; this printing about 1847–1855, estimated from the railways shown. [David
