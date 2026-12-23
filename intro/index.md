@@ -66,7 +66,8 @@ showing the precise chain of migration: Bleeke -> to Krückeberg.
 **TODO**: Mention the relatships and introducce the Weilands.
 
 As we will later see, Johann Heinrich Krückeberg was prevented from arriving early because of
-financial debts he had to first pay off before he was allowed to emigrate.
+financial debts he had to first pay off before he was allowed to emigrate. Also his mohter
+didn't died until 1849, which may also have also been a factor.
 
 The following year his second half cousin, Carl Friedrich Krückeberg, emigrated, and arrived
 with his family in New York City on November 19, 1850, whence they proceded to Indiana. 

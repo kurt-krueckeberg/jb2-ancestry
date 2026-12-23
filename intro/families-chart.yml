@@ -3,11 +3,17 @@ people:
     name: Jobst Heinrich Krückeberg
     family: Krückeberg
     born: 1765
+    died: 1822
+
+  tegtmeier-1764:
+    name: Philippine Christine Eleonore Tegtmeier
+    born: 1764
+    died: 1849
 
   jhk-1806:
     name: Johann Heinrich Krückeberg
     family: Krückeberg
-    born: 12 Aug 1806
+    born: 1806
     birthplace: No. 10 Berenbusch
     emigrated: 1849
 
@@ -16,22 +22,46 @@ people:
     family: Krückeberg
     born: 1796
 
-  cf-bleeke:
+  cf-bleeke-1800:
     name: Christian Friedrich Bleeke
     family: Bleeke
+    born: 1800
+
+  jhp-bleeke-1797:
+    name: Johann Heinrich Philipp Bleeke
+    family: Bleeke
+    born: 1797
+
+  weiland-1777:
+    name: Friedrich Wilhelm Weiland
+    family: Weiland
+    born: 1777  
+
+  drinckuth-1778:
+    name: Anne Cathrine Margarthea Drinckuth
+    born: 1778
+    family: Drinckuth
   
-  ldw-1811:
+  weiland-1811:
     name: Lousie Dorothee Weiland
     born: 2 January 1811
     family: Weiland
     birthplace: no. 20 Evesen
     emigrated: 1850
-       
+   
+  weiland-1815:
+    name: Heinrich Wilhelm Weiland
+    born: 11 December 1815
+    family: Weiland
+    birthplace: no. 20 Evesen
+    emigrated: 1849
 
 families:
   - husband: jobst-1765
+    wife: tegtmeier-1764
+    married: 1790
     children:
-      - jhk-1806
+      - id: jhk-1806
       - id: christine-1796
         proven: false
 
