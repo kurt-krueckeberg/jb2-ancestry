@@ -10,27 +10,47 @@ people:
     born: 1764
     died: 1849
 
+  cl-krueckeberg-1796:
+    name: Christine Luise Krückeberg
+    family: Krückeberg
+    born: 1796
+
   jhk-1806:
     name: Johann Heinrich Krückeberg
     family: Krückeberg
     born: 1806
     birthplace: No. 10 Berenbusch
     emigrated: 1849
+  cf-bleeke-1800:
+    name: Christian Friedrich Bleeke
+    family: Bleeke
+    born: 1800
 
-  christine-1796:
-    name: Christine Luise Krückeberg
-    family: Krückeberg
-    born: 1796
+  cf-bleeke-1763:
+    name: Christain Friedrich Bleeke
+    born: 1763
+    family: Bleeke
+
+  amv-volckening-1770:
+    name: Anne Margaretha Volckening
+    born: 1770
+    family: Volckening
+  
+  cf-bleeke-1794:
+    name: Carl Friedrich Bleeke
+    family: Bleeke
+    born: 1794
+
+  jhp-bleeke-1797:
+    name: Johann Heinrich Philipp Bleeke
+    family: Bleeke
+    born: 1797
 
   cf-bleeke-1800:
     name: Christian Friedrich Bleeke
     family: Bleeke
     born: 1800
 
-  jhp-bleeke-1797:
-    name: Johann Heinrich Philipp Bleeke
-    family: Bleeke
-    born: 1797
 
   weiland-1777:
     name: Friedrich Wilhelm Weiland
@@ -61,9 +81,8 @@ families:
     wife: tegtmeier-1764
     married: 1790
     children:
+      - id: cl-krueckeberg-1796
       - id: jhk-1806
-      - id: christine-1796
-        proven: false
 
   - husband: cf-bleeke
     wife: christine-1796
