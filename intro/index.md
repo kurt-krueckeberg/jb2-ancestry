@@ -58,11 +58,9 @@ timeline([
 Chain migration from Leteln and Berenbusch to Adams County, Indiana
 ```
 
-**TODO-1:** Add map of Leteln and Berenbusch, perhaps after the 2nd paragraph.
+**TODO:**  Add prospective genealogical chart showing these basic relationships.
 
-**TODO-2:**  Add prospective genealogical chart showing these basic relationships.
-
-**TODO-3:** Add salient quote(s)e from "Peopling Indiana" about chain migration or from the publication
+**TODO:** Add salient quote(s)e from "Peopling Indiana" about chain migration or from the publication
 that I recently that concerned German Immigration Studies. And create a graphic
 showing the precise chain of migration: Bleeke -> to Krückeberg.
 
