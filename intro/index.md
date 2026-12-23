@@ -57,12 +57,13 @@ timeline([
 
 Chain migration from Leteln and Berenbusch to Adams County, Indiana
 ```
-
-**TODO:**  Add prospective genealogical chart showing these basic relationships.
-
 **TODO:** Add salient quote(s)e from "Peopling Indiana" about chain migration or from the publication
 that I recently that concerned German Immigration Studies. And create a graphic
 showing the precise chain of migration: Bleeke -> to Krückeberg.
+
+## The Family Relationships
+
+**TODO**: Mention thw relatships and introducce the Weilands.
 
 As we will later see, Johann Heinrich Krückeberg was prevented from arriving early because of
 financial debts he had to first pay off before he was allowed to emigrate.
