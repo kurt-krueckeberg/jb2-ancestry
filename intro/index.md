@@ -25,8 +25,7 @@ and about four miles by road.
 :class: map-image
 
 
-Home villages (purple: Leteln, Berenbusch, Evesen) and parish villages (green: Frille, the
-parish of the Bleekes; Petzen, the parish of the Krückebergs and Weilands), outlined on an
+Home villages in purple and parish villages in green outlined on an
 excerpt from Reymann's *Special-Karte*, sheet 87, "Minden", 1:200,000 (engraved 1821–25; this
 printing about 1847–55). Modified from the original: outlines added, and the spellings
 "Bernbusch", "Ebesen" and "Peetzen" changed to Berenbusch, Evesen and Petzen. Source: [David
