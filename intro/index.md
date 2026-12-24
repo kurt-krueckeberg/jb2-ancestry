@@ -27,8 +27,7 @@ and about four miles by road.
 
 Home villages in purple and parish villages in green outlined on an
 excerpt from Reymann's *Special-Karte*, sheet 87, "Minden", 1:200,000 (engraved 1821–25; this
-printing about 1847–55). Modified from the original: outlines added, and the spellings
-"Bernbusch", "Ebesen" and "Peetzen" changed to Berenbusch, Evesen and Petzen. Source: [David
+printing about 1847–55). Modified from the original. Source: [David
 Rumsey Map Collection](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~333650~90101776),
 David Rumsey Map Center, Stanford Libraries. This modified version is licensed under 
 [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/).
