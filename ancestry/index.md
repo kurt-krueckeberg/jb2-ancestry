@@ -49,11 +49,10 @@ bottom of the document, which is shown below:
 
 :::{admonition} Certification of the Petzen pastor, 1850
 :icon: false
-The accuracy of the above information, as verified against the local church records, is hereby certified to the emigrants with the invocation of God’s blessing, upon my pastoral word of honor.
+The conformity of the foregoing statements with the local church registers is hereby certified
+to the emigrants, with the expression of divine blessing — under pastoral authority.
 
-Petzen, 23 September 1850.\
-The parish being vacant,\
-the acting pastor.
+Petzen, 23 September 1850 the parish being vacant the acting (substitute) pastor
 
 Principality of Schaumburg-Lippe.
 
