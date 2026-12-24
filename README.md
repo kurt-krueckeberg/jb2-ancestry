@@ -1,6 +1,9 @@
 # Krückeberg Ancestry Research (Jupyter Book 2)
 
-All configuration, including the table of contents and the PDF export, is in `myst.yml`.
+## IMPORTANT!
+
+You must clone this repo this way:
+`git clone --recurse-submodules https://github.com/kurt-krueckeberg/jb2-ancestry`
 
 ## Installation Steps
 
