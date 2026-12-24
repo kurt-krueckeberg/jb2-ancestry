@@ -21,7 +21,7 @@ husband Christian Friederich Bleeke and their seven children in 1844. Christian 
 Bleeke was from the village of Leteln, which was 3.1 miles from Berenbusch in a straight line
 and about four miles by road.
 
-```{figure} images/reyman-four-villages.jpg
+```{figure} images/reymann-four-villages.jpg
 :class: map-image 
 
 Leteln, Berenbusch, Evesen and Petzen, outlined on an excerpt from Reymann's
