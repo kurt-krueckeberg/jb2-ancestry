@@ -55,7 +55,7 @@ timeline([
 ```{figure} chain-migration-timeline.svg
 :width: 100%
 
-Chain migration from Leteln and Berenbusch to Adams County, Indiana
+Chain migration from Leteln, Berenbusch and Evesen to Adams County, Indiana
 ```
 **TODO:** Add salient quote(s)e from "Peopling Indiana" about chain migration or from the publication
 that I recently that concerned German Immigration Studies. And create a graphic

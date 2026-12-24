@@ -5,6 +5,9 @@
 Finish the intro/familes-chart.yml and have claude generation a genealogial chart/graphic
 showing the relationships between the families. See: this [Clude thread](https://claude.ai/code/project/chan_016rNjyCbv6YrUSq9EwriLW5).
 
+
+**TODO:** Add Evesen to David Rumsy map!
+
 ## For the "Foundational Documents..."
 
 I think the best approach might be very long combined page for both cfk (born 1806) and is son
