@@ -10,17 +10,33 @@ people:
     born: 1764
     died: 1849
 
-  cl-krueckeberg-1796:
+  pcc-k-1792:
+    name: Philippiune Caroline Chritine Krückeberg
+    born: 1792
+    family: Krückeberg
+
+  cl-k-1796:
     name: Christine Luise Krückeberg
     family: Krückeberg
     born: 1796
 
-  jhk-1806:
+  ac-k-1798:
+    name: Anne Christine Krückeberg
+    born: 1798
+    family: Krückeberg
+  
+  sw-k-1803:
+    name: Sophie Wilhelmine Krückeberg
+    born: 1803
+    family: Krückeberg
+
+  jh-k-1806:
     name: Johann Heinrich Krückeberg
     family: Krückeberg
     born: 1806
     birthplace: No. 10 Berenbusch
     emigrated: 1849
+
   cf-bleeke-1800:
     name: Christian Friedrich Bleeke
     family: Bleeke
