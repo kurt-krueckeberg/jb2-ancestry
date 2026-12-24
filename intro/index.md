@@ -45,6 +45,13 @@ had purchased land in Union township, Adams county, and relocated there from Cin
 :tags: [remove-cell]
 %run ../code/timeline.py
 timeline([
+    (1794, "Carl Friedrich Bleeke is born at No. 13 Leteln", "Bleeke"),
+    (1796, "Christine Luise Eleonore Krückeberg is born", "Krückeberg"),
+    (1797, "Johann Heinrich Philip Bleeke is born at No. 13 Leteln", "Bleeke"),
+    (1800, "Christian Friedrich Bleeke is born", "Bleeke"),
+    (1806, "Johann Heinrich Krückeberg is born on 12 August at No. 10 Berenbusch", "Krückeberg"),
+    (1807, "Carl Friedrich Krückeberg is born on 21 May in Berenbusch", "Krückeberg"),
+    (1815, "Heinrich Wilhelm Weiland is born on 11 December at No. 20 Evesen", "Weiland"),
     (1826, "Christian Friedrich Bleeke of Leteln marries Christine Luise Eleonore Krückeberg of Berenbusch, the sister of Johann Heinrich Krückeberg", "Bleeke"),
     (1834, "Johann Heinrich Philip Bleeke emigrates from Leteln and settles in the Cincinatti area", "Bleeke"),
     (1836, "His older brother Carl Friedrich Bleeke emigrates and joins him", "Bleeke"),
