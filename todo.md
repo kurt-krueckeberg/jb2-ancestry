@@ -1,5 +1,8 @@
 # Plan
 
+## Incoporate NLA document's information
+
+But we first need to organize and rationalize its contents nad any issues that ther are.
 
 ## Timeline update
 
@@ -7,16 +10,21 @@ Add birth of each of individuals and their marriage dates to timeline.
 
 ## For "Intro"
 
-Finish the intro/familes-chart.yml and have claude generation a genealogial chart/graphic
-showing the relationships between the families. See: this [Clude thread](https://claude.ai/code/project/chan_016rNjyCbv6YrUSq9EwriLW5).
-
-**TODO:** Add Evesen to David Rumsy map!
+Finish the intro/familes-chart.yml and have Claude generation a genealogial chart/graphic
+showing the relationships between the families. See:
+this [Clude thread](https://claude.ai/code/project/chan_016rNjyCbv6YrUSq9EwriLW5).
 
 ## For the "Foundational Documents..."
 
 I think the best approach might be very long combined page for both cfk (born 1806) and is son
 chwk (born 1835) because this will match the book format that is the end goal. It will
 have images of both the bio of chwk and the family record of cfk.
+
+## Blend in Facts from NLA Documents
+
+About the movitation for leaving. Quote from 
+
+- {ref}`JHK's Pettion to Sell <nla:146/carl-fried-supplication-to-sell
 
 There will be another page (long of short) for jhk (born 1806).
 
