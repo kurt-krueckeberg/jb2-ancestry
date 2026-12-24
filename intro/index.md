@@ -21,16 +21,18 @@ husband Christian Friederich Bleeke and their seven children in 1844. Christian 
 Bleeke was from the village of Leteln, which was 3.1 miles from Berenbusch in a straight line
 and about four miles by road.
 
-```{figure} images/reymann-four-villages.jpg
-:class: map-image 
+```{figure} images/reymann-villages-and-parishes.jpg
+:class: map-image
 
-Leteln, Berenbusch, Evesen and Petzen, outlined on an excerpt from Reymann's
-*Special-Karte*, sheet 87, "Minden", 1:200,000 (engraved 1821–25; this printing
-about 1847–55). Modified from the original: outlines added, and the spellings
-"Bernbusch", "Ebesen" and "Peetzen" changed to Berenbusch, Evesen and Petzen.
-Source: [David Rumsey Map Collection](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~333650~90101776),
-David Rumsey Map Center, Stanford Libraries. This modified version is licensed
-under [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/).
+
+Home villages (purple: Leteln, Berenbusch, Evesen) and parish villages (green: Frille, the
+parish of the Bleekes; Petzen, the parish of the Krückebergs and Weilands), outlined on an
+excerpt from Reymann's *Special-Karte*, sheet 87, "Minden", 1:200,000 (engraved 1821–25; this
+printing about 1847–55). Modified from the original: outlines added, and the spellings
+"Bernbusch", "Ebesen" and "Peetzen" changed to Berenbusch, Evesen and Petzen. Source: [David
+Rumsey Map Collection](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~333650~90101776),
+David Rumsey Map Center, Stanford Libraries. This modified version is licensed under 
+[CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/).
 ``` 
 
 A few years earler, the families of the two older brothers of Christian Friedrich Bleeke had
