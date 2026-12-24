@@ -1,10 +1,14 @@
 # Plan
 
+
+## Timeline update
+
+Add birth of each of individuals and their marriage dates to timeline.
+
 ## For "Intro"
 
 Finish the intro/familes-chart.yml and have claude generation a genealogial chart/graphic
 showing the relationships between the families. See: this [Clude thread](https://claude.ai/code/project/chan_016rNjyCbv6YrUSq9EwriLW5).
-
 
 **TODO:** Add Evesen to David Rumsy map!
 
