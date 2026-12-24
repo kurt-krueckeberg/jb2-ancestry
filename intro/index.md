@@ -37,7 +37,7 @@ A few years earler, the families of the two older brothers of Christian Friedric
 already settled in Union township, Adams County. His brother Johann Heinrich Philip Bleeke, who
 was born in 1797, had emigrated in 1834, settling first the Cincinatti area, where he was
 joined by his older brother, Carl Friedrich Bleeke, in 1836. By December of 1840, the brothers
-had purchased land in Union township, Adams county, and relocated there from Cincinnatti.
+had purchased land in Union township, Adams county, and relocated there.
 
 <!-- Generate timeline showing chain migration -->
 
