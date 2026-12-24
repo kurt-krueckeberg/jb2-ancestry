@@ -21,13 +21,16 @@ husband Christian Friederich Bleeke and their seven children in 1844. Christian 
 Bleeke was from the village of Leteln, which was 3.1 miles from Berenbusch in a straight line
 and about four miles by road.
 
-```{figure} images/leteln-berenbusch-marked.jpg
+```{figure} images/reyman-four-villages.jpg
 :class: map-image 
 
-Excerpt from Sheet 87, "Minden", of Reymann's *Special-Karte* of Germany, about 1:200,000.
-Engraved 1821–25; this printing about 1847–1855, estimated from the railways shown. [David
-Rumsey Map Collection](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~333650~90101776).
-Village outlines added.
+Leteln, Berenbusch, Evesen and Petzen, outlined on an excerpt from Reymann's
+*Special-Karte*, sheet 87, "Minden", 1:200,000 (engraved 1821–25; this printing
+about 1847–55). Modified from the original: outlines added, and the spellings
+"Bernbusch", "Ebesen" and "Peetzen" changed to Berenbusch, Evesen and Petzen.
+Source: [David Rumsey Map Collection](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~333650~90101776),
+David Rumsey Map Center, Stanford Libraries. This modified version is licensed
+under [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/).
 ``` 
 
 A few years earler, the families of the two older brothers of Christian Friedrich Bleeke had
@@ -61,7 +64,13 @@ Chain migration from Leteln, Berenbusch and Evesen to Adams County, Indiana
 that I recently that concerned German Immigration Studies. And create a graphic
 showing the precise chain of migration: Bleeke -> to Krückeberg.
 
-## The Family Relationships
+## The Relationships Between These Families
+
+One other family accompanied John Hrinrich Krückeberg and his family when they departed from
+Bremen on ???. This was the family of Heinrich Wilhelm Weiland (18??-18??). Heinrich Wilhelm
+Weiland was the brother-in-law of Johann Heinrich Krückeberg. Heinrich Weilhelmäs sister ???
+had married Johann Heinrich Krückeberg on ???. The Weiland's live a short distance of ??? miles
+from the Krückebergs. Both familes were members of the Lutheran parish in Petzen.
 
 **TODO**: Mention the relatships and introducce the Weilands.
 
