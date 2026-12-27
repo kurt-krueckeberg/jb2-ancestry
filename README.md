@@ -65,9 +65,8 @@ labels, such as `(my-label)=`, not for pages.
 With the virtual environment active:
 
 ```bash
-myst start          # serve the site as a MyST application (http://localhost:3000)
-myst build --html   # static HTML in _build/html
-myst build --pdf    # Typst PDF in exports/book.pdf
+myst start --execute   # static HTML in _build/html
+#??? myst build --pdf    # Typst PDF in exports/book.pdf
 ```
 
 To view the static HTML locally:
